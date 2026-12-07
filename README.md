@@ -54,6 +54,7 @@ index in `docs/index.md`; see `AGENTS.md` for the workflow of adding a paper.
 | 大模型 / 模型 / Qwen | [Qwen3.5: Towards Native Multimodal Agents](docs/paper/llm/model/qwen/qwen3-5/qwen3-5.md) | [官方博客](https://qwen.ai/blog?id=qwen3.5) |
 | 大模型 / 模型 / Qwen | [Qwen3.5-Omni Technical Report](docs/paper/llm/model/qwen/qwen3-5-omni/qwen3-5-omni.md) | [arXiv:2604.15804](https://arxiv.org/abs/2604.15804) |
 | 大模型 / 模型 / Qwen | [Qwen3.8-Max: A New Bar for Coding and Cowork](docs/paper/llm/model/qwen/qwen3-8-max/qwen3-8-max.md) | [官方博客](https://qwen.ai/blog?id=qwen3.8) |
+| 大模型 / 模型 / MiniMax | [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](docs/paper/llm/model/minimax/minimax-m4/minimax-m4.md) | [技术报告（GitHub）](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf) |
 | 大模型 / 系统 / 推理引擎 | [Efficiently Scaling Transformer Inference](docs/paper/llm/infra/engine/transformer-inference-google/transformer-inference-google.md) | [arXiv:2211.05102](https://arxiv.org/abs/2211.05102) |
 | 大模型 / 系统 / 推理引擎 | [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](docs/paper/llm/infra/engine/flashattention-stanford/flashattention-stanford.md) | [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) |
 | 大模型 / 系统 / 推理引擎 | [Orca: A Distributed Serving System for Transformer-Based Generative Models](docs/paper/llm/infra/engine/orca-snu/orca-snu.md) | [OSDI '22](https://www.usenix.org/conference/osdi22/presentation/yu) |

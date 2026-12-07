@@ -66,6 +66,8 @@ sidebar_position: 1
       - [Qwen3.5: Towards Native Multimodal Agents](./paper/llm/model/qwen/qwen3-5/qwen3-5.md)
       - [Qwen3.5-Omni Technical Report](./paper/llm/model/qwen/qwen3-5-omni/qwen3-5-omni.md)
       - [Qwen3.8-Max: A New Bar for Coding and Cowork](./paper/llm/model/qwen/qwen3-8-max/qwen3-8-max.md)
+    - **MiniMax**
+      - [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](./paper/llm/model/minimax/minimax-m4/minimax-m4.md)
   - **系统**
     - **推理引擎**
       - [Efficiently Scaling Transformer Inference](./paper/llm/infra/engine/transformer-inference-google/transformer-inference-google.md)
