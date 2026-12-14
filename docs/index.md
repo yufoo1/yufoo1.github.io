@@ -2,6 +2,7 @@
 title: 文档首页
 slug: /
 sidebar_position: 1
+hide_table_of_contents: true
 ---
 
 # 文档首页
