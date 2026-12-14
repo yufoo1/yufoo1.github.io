@@ -1,0 +1,2266 @@
+{
+  "groups": [
+    {
+      "label": "大模型 · 模型",
+      "count": 31,
+      "subGroups": [
+        {
+          "label": "DeepSeek",
+          "count": 10
+        },
+        {
+          "label": "GLM",
+          "count": 5
+        },
+        {
+          "label": "Kimi",
+          "count": 7
+        },
+        {
+          "label": "Qwen",
+          "count": 8
+        },
+        {
+          "label": "MiniMax",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "大模型 · 系统",
+      "count": 33,
+      "subGroups": [
+        {
+          "label": "推理引擎",
+          "count": 6
+        },
+        {
+          "label": "调度",
+          "count": 7
+        },
+        {
+          "label": "PD 分离",
+          "count": 5
+        },
+        {
+          "label": "长上下文并行",
+          "count": 8
+        },
+        {
+          "label": "MoE 部署",
+          "count": 2
+        },
+        {
+          "label": "强化学习",
+          "count": 5
+        }
+      ]
+    },
+    {
+      "label": "系统 · 形式化验证",
+      "count": 6,
+      "subGroups": []
+    },
+    {
+      "label": "具身智能",
+      "count": 4,
+      "subGroups": [
+        {
+          "label": "模型 · 视觉-语言-导航模型",
+          "count": 1
+        },
+        {
+          "label": "算法 · 强化学习",
+          "count": 1
+        },
+        {
+          "label": "系统 · 强化学习",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "order": 0,
+      "id": "llm/model/deepseek/deepseekmoe",
+      "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+      "shortName": "DeepSeekMoE",
+      "subtitle": "Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+      "url": "/docs/paper/llm/model/deepseek/deepseekmoe",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "DeepSeek"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "DeepSeek",
+      "venue": "ACL '24",
+      "venueType": "ACL",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2401.06066",
+      "sourceLabel": "arXiv:2401.06066",
+      "authors": "Damai Dai、Chengqi Deng、Chenggang Zhao、R.X. Xu、Huazuo Gao、Deli Chen、Jiashi Li、Wangding Zeng、Xingkai Yu、Y. Wu、Zhenda Xie、Y.K. Li、Panpan Huang、Fuli Luo、Chong Ruan、Zhifang Sui、Wenfeng Liang",
+      "institutions": [
+        "DeepSeek",
+        "北京大学",
+        "清华大学",
+        "南京大学"
+      ],
+      "rawInstitutions": [
+        "DeepSeek",
+        "北京大学",
+        "清华大学",
+        "南京大学"
+      ]
+    },
+    {
+      "order": 1,
+      "id": "llm/model/deepseek/deepseek-v2",
+      "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+      "shortName": "DeepSeek-V2",
+      "subtitle": "A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+      "url": "/docs/paper/llm/model/deepseek/deepseek-v2",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "DeepSeek"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "DeepSeek",
+      "venue": "技术报告 '24",
+      "venueType": "技术报告",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2405.04434",
+      "sourceLabel": "arXiv:2405.04434",
+      "authors": "DeepSeek-AI",
+      "institutions": [
+        "DeepSeek"
+      ],
+      "rawInstitutions": [
+        "DeepSeek-AI"
+      ]
+    },
+    {
+      "order": 2,
+      "id": "llm/model/deepseek/deepseek-v3",
+      "title": "DeepSeek-V3 Technical Report",
+      "shortName": "DeepSeek-V3 Technical Report",
+      "subtitle": "",
+      "url": "/docs/paper/llm/model/deepseek/deepseek-v3",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "DeepSeek"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "DeepSeek",
+      "venue": "技术报告 '24",
+      "venueType": "技术报告",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2412.19437",
+      "sourceLabel": "arXiv:2412.19437",
+      "authors": "DeepSeek-AI",
+      "institutions": [
+        "DeepSeek"
+      ],
+      "rawInstitutions": [
+        "DeepSeek-AI"
+      ]
+    },
+    {
+      "order": 3,
+      "id": "llm/model/deepseek/deepseek-v3-insights",
+      "title": "Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures",
+      "shortName": "Insights into DeepSeek-V3",
+      "subtitle": "Scaling Challenges and Reflections on Hardware for AI Architectures",
+      "url": "/docs/paper/llm/model/deepseek/deepseek-v3-insights",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "DeepSeek"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "DeepSeek",
+      "venue": "ISCA '25",
+      "venueType": "ISCA",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2505.09343",
+      "sourceLabel": "arXiv:2505.09343",
+      "authors": "Chenggang Zhao、Chengqi Deng、Chong Ruan、Damai Dai、Huazuo Gao、Jiashi Li、Liyue Zhang、Panpan Huang、Shangyan Zhou、Shirong Ma、Wenfeng Liang、Ying He、Yuqing Wang、Yuxuan Liu、Y.X. Wei",
+      "institutions": [
+        "DeepSeek"
+      ],
+      "rawInstitutions": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "order": 4,
+      "id": "llm/model/deepseek/deepseek-r1",
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "shortName": "DeepSeek-R1",
+      "subtitle": "Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "url": "/docs/paper/llm/model/deepseek/deepseek-r1",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "DeepSeek"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "DeepSeek",
+      "venue": "Nature '25",
+      "venueType": "Nature",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2501.12948",
+      "sourceLabel": "arXiv:2501.12948",
+      "authors": "DeepSeek-AI",
+      "institutions": [
+        "DeepSeek"
+      ],
+      "rawInstitutions": [
+        "DeepSeek-AI"
+      ]
+    },
+    {
+      "order": 5,
+      "id": "llm/model/deepseek/nsa",
+      "title": "Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention",
+      "shortName": "Native Sparse Attention",
+      "subtitle": "Hardware-Aligned and Natively Trainable Sparse Attention",
+      "url": "/docs/paper/llm/model/deepseek/nsa",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "DeepSeek"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "DeepSeek",
+      "venue": "ACL '25",
+      "venueType": "ACL",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2502.11089",
+      "sourceLabel": "arXiv:2502.11089",
+      "authors": "Jingyang Yuan、Huazuo Gao、Damai Dai、Junyu Luo、Liang Zhao、Zhengyan Zhang、Zhenda Xie、Y. X. Wei、Lean Wang、Zhiping Xiao、Yuqing Wang、Chong Ruan、Ming Zhang、Wenfeng Liang、Wangding Zeng",
+      "institutions": [
+        "DeepSeek",
+        "北京大学",
+        "UW"
+      ],
+      "rawInstitutions": [
+        "DeepSeek",
+        "北京大学",
+        "University of Washington"
+      ]
+    },
+    {
+      "order": 6,
+      "id": "llm/model/deepseek/deepseek-v3-2",
+      "title": "DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models",
+      "shortName": "DeepSeek-V3.2",
+      "subtitle": "Pushing the Frontier of Open Large Language Models",
+      "url": "/docs/paper/llm/model/deepseek/deepseek-v3-2",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "DeepSeek"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "DeepSeek",
+      "venue": "技术报告 '25",
+      "venueType": "技术报告",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2512.02556",
+      "sourceLabel": "arXiv:2512.02556",
+      "authors": "DeepSeek-AI",
+      "institutions": [
+        "DeepSeek"
+      ],
+      "rawInstitutions": [
+        "DeepSeek-AI"
+      ]
+    },
+    {
+      "order": 7,
+      "id": "llm/model/deepseek/mhc",
+      "title": "mHC: Manifold-Constrained Hyper-Connections",
+      "shortName": "mHC",
+      "subtitle": "Manifold-Constrained Hyper-Connections",
+      "url": "/docs/paper/llm/model/deepseek/mhc",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "DeepSeek"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "DeepSeek",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2512.24880",
+      "sourceLabel": "arXiv:2512.24880",
+      "authors": "Zhenda Xie、Yixuan Wei、Huanqi Cao、Chenggang Zhao、Chengqi Deng、Jiashi Li、Damai Dai、Huazuo Gao、Jiang Chang、Kuai Yu、Liang Zhao、Shangyan Zhou、Zhean Xu、Zhengyan Zhang、Wangding Zeng、Shengding Hu、Yuqing Wang、Jingyang Yuan、Lean Wang、Wenfeng Liang",
+      "institutions": [
+        "DeepSeek"
+      ],
+      "rawInstitutions": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "order": 8,
+      "id": "llm/model/deepseek/deepseek-v4",
+      "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+      "shortName": "DeepSeek-V4",
+      "subtitle": "Towards Highly Efficient Million-Token Context Intelligence",
+      "url": "/docs/paper/llm/model/deepseek/deepseek-v4",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "DeepSeek"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "DeepSeek",
+      "venue": "技术报告 '26",
+      "venueType": "技术报告",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2606.19348",
+      "sourceLabel": "arXiv:2606.19348",
+      "authors": "DeepSeek-AI",
+      "institutions": [
+        "DeepSeek"
+      ],
+      "rawInstitutions": [
+        "DeepSeek-AI"
+      ]
+    },
+    {
+      "order": 9,
+      "id": "llm/model/deepseek/deepseek-v4-1-flash",
+      "title": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression",
+      "shortName": "DeepSeek-V4.1-Flash",
+      "subtitle": "Pushing the Limits of KV Cache Compression",
+      "url": "/docs/paper/llm/model/deepseek/deepseek-v4-1-flash",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "DeepSeek"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "DeepSeek",
+      "venue": "技术报告 '26",
+      "venueType": "技术报告",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2609.19969",
+      "sourceLabel": "arXiv:2609.19969",
+      "authors": "DeepSeek-AI",
+      "institutions": [
+        "DeepSeek"
+      ],
+      "rawInstitutions": [
+        "DeepSeek-AI"
+      ]
+    },
+    {
+      "order": 10,
+      "id": "llm/model/glm/glm-130b",
+      "title": "GLM-130B: An Open Bilingual Pre-trained Model",
+      "shortName": "GLM-130B",
+      "subtitle": "An Open Bilingual Pre-trained Model",
+      "url": "/docs/paper/llm/model/glm/glm-130b",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "GLM"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "GLM",
+      "venue": "ICLR '23",
+      "venueType": "ICLR",
+      "year": 2023,
+      "sourceUrl": "https://arxiv.org/abs/2210.02414",
+      "sourceLabel": "arXiv:2210.02414",
+      "authors": "Aohan Zeng、Xiao Liu、Zhengxiao Du、Zihan Wang、Hanyu Lai、Ming Ding、Zhuoyi Yang、Yifan Xu、Wendi Zheng、Xiao Xia、Weng Lam Tam、Zixuan Ma、Yufei Xue、Jidong Zhai、Wenguang Chen、Peng Zhang、Yuxiao Dong、Jie Tang",
+      "institutions": [
+        "清华大学",
+        "智谱"
+      ],
+      "rawInstitutions": [
+        "清华大学",
+        "智谱"
+      ]
+    },
+    {
+      "order": 11,
+      "id": "llm/model/glm/glm-4-5",
+      "title": "GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models",
+      "shortName": "GLM-4.5",
+      "subtitle": "Agentic, Reasoning, and Coding (ARC) Foundation Models",
+      "url": "/docs/paper/llm/model/glm/glm-4-5",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "GLM"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "GLM",
+      "venue": "技术报告 '25",
+      "venueType": "技术报告",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2508.06471",
+      "sourceLabel": "arXiv:2508.06471",
+      "authors": "GLM-4.5 Team",
+      "institutions": [
+        "智谱",
+        "清华大学"
+      ],
+      "rawInstitutions": [
+        "智谱",
+        "清华大学"
+      ]
+    },
+    {
+      "order": 12,
+      "id": "llm/model/glm/glm-5",
+      "title": "GLM-5: from Vibe Coding to Agentic Engineering",
+      "shortName": "GLM-5",
+      "subtitle": "from Vibe Coding to Agentic Engineering",
+      "url": "/docs/paper/llm/model/glm/glm-5",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "GLM"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "GLM",
+      "venue": "技术报告 '26",
+      "venueType": "技术报告",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2602.15763",
+      "sourceLabel": "arXiv:2602.15763",
+      "authors": "GLM-5 Team",
+      "institutions": [
+        "智谱",
+        "清华大学"
+      ],
+      "rawInstitutions": [
+        "智谱",
+        "清华大学"
+      ]
+    },
+    {
+      "order": 13,
+      "id": "llm/model/glm/indexcache",
+      "title": "IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse",
+      "shortName": "IndexCache",
+      "subtitle": "Accelerating Sparse Attention via Cross-Layer Index Reuse",
+      "url": "/docs/paper/llm/model/glm/indexcache",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "GLM"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "GLM",
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2603.12201",
+      "sourceLabel": "arXiv:2603.12201",
+      "authors": "Yushi Bai、Qian Dong、Ting Jiang、Xin Lv、Zhengxiao Du、Aohan Zeng、Jie Tang、Juanzi Li",
+      "institutions": [
+        "清华大学",
+        "智谱"
+      ],
+      "rawInstitutions": [
+        "清华大学",
+        "智谱"
+      ]
+    },
+    {
+      "order": 14,
+      "id": "llm/model/glm/glm-5-2",
+      "title": "GLM-5.2: Built for Long-Horizon Tasks",
+      "shortName": "GLM-5.2",
+      "subtitle": "Built for Long-Horizon Tasks",
+      "url": "/docs/paper/llm/model/glm/glm-5-2",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "GLM"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "GLM",
+      "venue": "官方博客",
+      "venueType": "官方博客",
+      "year": null,
+      "sourceUrl": "https://z.ai/blog/glm-5.2",
+      "sourceLabel": "官方博客",
+      "authors": "Z.ai",
+      "institutions": [
+        "智谱"
+      ],
+      "rawInstitutions": [
+        "智谱"
+      ]
+    },
+    {
+      "order": 15,
+      "id": "llm/model/kimi/kimi-k1-5",
+      "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
+      "shortName": "Kimi k1.5",
+      "subtitle": "Scaling Reinforcement Learning with LLMs",
+      "url": "/docs/paper/llm/model/kimi/kimi-k1-5",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Kimi"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Kimi",
+      "venue": "技术报告 '25",
+      "venueType": "技术报告",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2501.12599",
+      "sourceLabel": "arXiv:2501.12599",
+      "authors": "Kimi Team",
+      "institutions": [
+        "月之暗面"
+      ],
+      "rawInstitutions": [
+        "月之暗面"
+      ]
+    },
+    {
+      "order": 16,
+      "id": "llm/model/kimi/muon-scalable",
+      "title": "Muon is Scalable for LLM Training",
+      "shortName": "Muon is Scalable for LLM Training",
+      "subtitle": "",
+      "url": "/docs/paper/llm/model/kimi/muon-scalable",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Kimi"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Kimi",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2502.16982",
+      "sourceLabel": "arXiv:2502.16982",
+      "authors": "Jingyuan Liu、Jianlin Su、Xingcheng Yao、Zhejun Jiang、Guokun Lai、Yulun Du、Yidao Qin、Weixin Xu、Enzhe Lu、Junjie Yan等 28 位作者",
+      "institutions": [
+        "月之暗面",
+        "UCLA"
+      ],
+      "rawInstitutions": [
+        "月之暗面",
+        "UCLA"
+      ]
+    },
+    {
+      "order": 17,
+      "id": "llm/model/kimi/kimi-k2",
+      "title": "Kimi K2: Open Agentic Intelligence",
+      "shortName": "Kimi K2",
+      "subtitle": "Open Agentic Intelligence",
+      "url": "/docs/paper/llm/model/kimi/kimi-k2",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Kimi"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Kimi",
+      "venue": "技术报告 '25",
+      "venueType": "技术报告",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2507.20534",
+      "sourceLabel": "arXiv:2507.20534",
+      "authors": "Kimi Team",
+      "institutions": [
+        "月之暗面"
+      ],
+      "rawInstitutions": [
+        "月之暗面"
+      ]
+    },
+    {
+      "order": 18,
+      "id": "llm/model/kimi/kimi-linear",
+      "title": "Kimi Linear: An Expressive, Efficient Attention Architecture",
+      "shortName": "Kimi Linear",
+      "subtitle": "An Expressive, Efficient Attention Architecture",
+      "url": "/docs/paper/llm/model/kimi/kimi-linear",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Kimi"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Kimi",
+      "venue": "技术报告 '25",
+      "venueType": "技术报告",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2510.26692",
+      "sourceLabel": "arXiv:2510.26692",
+      "authors": "Kimi Team",
+      "institutions": [
+        "月之暗面"
+      ],
+      "rawInstitutions": [
+        "月之暗面"
+      ]
+    },
+    {
+      "order": 19,
+      "id": "llm/model/kimi/kimi-k2-5",
+      "title": "Kimi K2.5: Visual Agentic Intelligence",
+      "shortName": "Kimi K2.5",
+      "subtitle": "Visual Agentic Intelligence",
+      "url": "/docs/paper/llm/model/kimi/kimi-k2-5",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Kimi"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Kimi",
+      "venue": "技术报告 '26",
+      "venueType": "技术报告",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2602.02276",
+      "sourceLabel": "arXiv:2602.02276",
+      "authors": "Kimi Team",
+      "institutions": [
+        "月之暗面"
+      ],
+      "rawInstitutions": [
+        "月之暗面"
+      ]
+    },
+    {
+      "order": 20,
+      "id": "llm/model/kimi/attention-residuals",
+      "title": "Attention Residuals",
+      "shortName": "Attention Residuals",
+      "subtitle": "",
+      "url": "/docs/paper/llm/model/kimi/attention-residuals",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Kimi"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Kimi",
+      "venue": "技术报告 '26",
+      "venueType": "技术报告",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2603.15031",
+      "sourceLabel": "arXiv:2603.15031",
+      "authors": "Kimi Team",
+      "institutions": [
+        "月之暗面"
+      ],
+      "rawInstitutions": [
+        "月之暗面"
+      ]
+    },
+    {
+      "order": 21,
+      "id": "llm/model/kimi/kimi-k3",
+      "title": "Kimi K3: Open Frontier Intelligence",
+      "shortName": "Kimi K3",
+      "subtitle": "Open Frontier Intelligence",
+      "url": "/docs/paper/llm/model/kimi/kimi-k3",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Kimi"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Kimi",
+      "venue": "技术报告 '26",
+      "venueType": "技术报告",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2607.24653",
+      "sourceLabel": "arXiv:2607.24653",
+      "authors": "Kimi Team",
+      "institutions": [
+        "月之暗面"
+      ],
+      "rawInstitutions": [
+        "月之暗面"
+      ]
+    },
+    {
+      "order": 22,
+      "id": "llm/model/qwen/qwen2-5",
+      "title": "Qwen2.5 Technical Report",
+      "shortName": "Qwen2.5 Technical Report",
+      "subtitle": "",
+      "url": "/docs/paper/llm/model/qwen/qwen2-5",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Qwen"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Qwen",
+      "venue": "技术报告 '24",
+      "venueType": "技术报告",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2412.15115",
+      "sourceLabel": "arXiv:2412.15115",
+      "authors": "Qwen Team",
+      "institutions": [
+        "阿里巴巴"
+      ],
+      "rawInstitutions": [
+        "阿里巴巴"
+      ]
+    },
+    {
+      "order": 23,
+      "id": "llm/model/qwen/qwen3",
+      "title": "Qwen3 Technical Report",
+      "shortName": "Qwen3 Technical Report",
+      "subtitle": "",
+      "url": "/docs/paper/llm/model/qwen/qwen3",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Qwen"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Qwen",
+      "venue": "技术报告 '25",
+      "venueType": "技术报告",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2505.09388",
+      "sourceLabel": "arXiv:2505.09388",
+      "authors": "Qwen Team",
+      "institutions": [
+        "阿里巴巴"
+      ],
+      "rawInstitutions": [
+        "阿里巴巴"
+      ]
+    },
+    {
+      "order": 24,
+      "id": "llm/model/qwen/gated-deltanet",
+      "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+      "shortName": "Gated Delta Networks",
+      "subtitle": "Improving Mamba2 with Delta Rule",
+      "url": "/docs/paper/llm/model/qwen/gated-deltanet",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Qwen"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Qwen",
+      "venue": "ICLR '25",
+      "venueType": "ICLR",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2412.06464",
+      "sourceLabel": "arXiv:2412.06464",
+      "authors": "Songlin Yang、Jan Kautz、Ali Hatamizadeh",
+      "institutions": [
+        "MIT",
+        "NVIDIA"
+      ],
+      "rawInstitutions": [
+        "MIT CSAIL",
+        "NVIDIA"
+      ]
+    },
+    {
+      "order": 25,
+      "id": "llm/model/qwen/gated-attention",
+      "title": "Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free",
+      "shortName": "Gated Attention for Large Language Models",
+      "subtitle": "Non-linearity, Sparsity, and Attention-Sink-Free",
+      "url": "/docs/paper/llm/model/qwen/gated-attention",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Qwen"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Qwen",
+      "venue": "NeurIPS '25",
+      "venueType": "NeurIPS",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2505.06708",
+      "sourceLabel": "arXiv:2505.06708",
+      "authors": "Zihan Qiu、Zekun Wang、Bo Zheng、Zeyu Huang、Kaiyue Wen、Songlin Yang、Rui Men、Le Yu、Fei Huang、Suozhi Huang、Dayiheng Liu、Jingren Zhou、Junyang Lin",
+      "institutions": [
+        "阿里巴巴",
+        "University of Edinburgh",
+        "Stanford",
+        "MIT",
+        "清华大学"
+      ],
+      "rawInstitutions": [
+        "阿里巴巴",
+        "University of Edinburgh",
+        "Stanford University",
+        "MIT",
+        "清华大学"
+      ]
+    },
+    {
+      "order": 26,
+      "id": "llm/model/qwen/qwen3-next",
+      "title": "Qwen3-Next: Towards Ultimate Training & Inference Efficiency",
+      "shortName": "Qwen3-Next",
+      "subtitle": "Towards Ultimate Training & Inference Efficiency",
+      "url": "/docs/paper/llm/model/qwen/qwen3-next",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Qwen"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Qwen",
+      "venue": "官方博客",
+      "venueType": "官方博客",
+      "year": null,
+      "sourceUrl": "https://www.alibabacloud.com/blog/qwen3-next-towards-ultimate-training-%26-inference-efficiency_602580",
+      "sourceLabel": "官方博客",
+      "authors": "Qwen Team",
+      "institutions": [
+        "阿里巴巴"
+      ],
+      "rawInstitutions": [
+        "阿里巴巴"
+      ]
+    },
+    {
+      "order": 27,
+      "id": "llm/model/qwen/qwen3-5",
+      "title": "Qwen3.5: Towards Native Multimodal Agents",
+      "shortName": "Qwen3.5",
+      "subtitle": "Towards Native Multimodal Agents",
+      "url": "/docs/paper/llm/model/qwen/qwen3-5",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Qwen"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Qwen",
+      "venue": "官方博客",
+      "venueType": "官方博客",
+      "year": null,
+      "sourceUrl": "https://qwen.ai/blog?id=qwen3.5",
+      "sourceLabel": "官方博客",
+      "authors": "Qwen Team",
+      "institutions": [
+        "阿里巴巴"
+      ],
+      "rawInstitutions": [
+        "阿里巴巴"
+      ]
+    },
+    {
+      "order": 28,
+      "id": "llm/model/qwen/qwen3-5-omni",
+      "title": "Qwen3.5-Omni Technical Report",
+      "shortName": "Qwen3.5-Omni Technical Report",
+      "subtitle": "",
+      "url": "/docs/paper/llm/model/qwen/qwen3-5-omni",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Qwen"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Qwen",
+      "venue": "技术报告 '26",
+      "venueType": "技术报告",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2604.15804",
+      "sourceLabel": "arXiv:2604.15804",
+      "authors": "Qwen Team",
+      "institutions": [
+        "阿里巴巴"
+      ],
+      "rawInstitutions": [
+        "阿里巴巴"
+      ]
+    },
+    {
+      "order": 29,
+      "id": "llm/model/qwen/qwen3-8-max",
+      "title": "Qwen3.8-Max: A New Bar for Coding and Cowork",
+      "shortName": "Qwen3.8-Max",
+      "subtitle": "A New Bar for Coding and Cowork",
+      "url": "/docs/paper/llm/model/qwen/qwen3-8-max",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "Qwen"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "Qwen",
+      "venue": "官方博客",
+      "venueType": "官方博客",
+      "year": null,
+      "sourceUrl": "https://qwen.ai/blog?id=qwen3.8",
+      "sourceLabel": "官方博客",
+      "authors": "Qwen Team",
+      "institutions": [
+        "阿里巴巴"
+      ],
+      "rawInstitutions": [
+        "阿里巴巴"
+      ]
+    },
+    {
+      "order": 30,
+      "id": "llm/model/minimax/minimax-m4",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "shortName": "MiniMax-M4",
+      "subtitle": "Scaling Model Intelligence Under Compute Constraints",
+      "url": "/docs/paper/llm/model/minimax/minimax-m4",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "MiniMax"
+      ],
+      "primaryGroup": "大模型 · 模型",
+      "subGroup": "MiniMax",
+      "venue": "技术报告",
+      "venueType": "技术报告",
+      "year": null,
+      "sourceUrl": "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf",
+      "sourceLabel": "GitHub",
+      "authors": "MiniMax",
+      "institutions": [
+        "MiniMax"
+      ],
+      "rawInstitutions": [
+        "MiniMax"
+      ]
+    },
+    {
+      "order": 31,
+      "id": "llm/infra/engine/transformer-inference-google",
+      "title": "Efficiently Scaling Transformer Inference",
+      "shortName": "Efficiently Scaling Transformer Inference",
+      "subtitle": "",
+      "url": "/docs/paper/llm/infra/engine/transformer-inference-google",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "推理引擎"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "推理引擎",
+      "venue": "MLSys '23",
+      "venueType": "MLSys",
+      "year": 2023,
+      "sourceUrl": "https://arxiv.org/abs/2211.05102",
+      "sourceLabel": "arXiv:2211.05102",
+      "authors": "Reiner Pope、Sholto Douglas、Aakanksha Chowdhery、Jacob Devlin、James Bradbury、Anselm Levskaya、Jonathan Heek、Kefan Xiao、Shivani Agrawal、Jeff Dean",
+      "institutions": [
+        "Google"
+      ],
+      "rawInstitutions": [
+        "Google"
+      ]
+    },
+    {
+      "order": 32,
+      "id": "llm/infra/engine/flashattention-stanford",
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "shortName": "FlashAttention",
+      "subtitle": "Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "url": "/docs/paper/llm/infra/engine/flashattention-stanford",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "推理引擎"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "推理引擎",
+      "venue": "NeurIPS '22",
+      "venueType": "NeurIPS",
+      "year": 2022,
+      "sourceUrl": "https://arxiv.org/abs/2205.14135",
+      "sourceLabel": "arXiv:2205.14135",
+      "authors": "Tri Dao、Daniel Y. Fu、Stefano Ermon、Atri Rudra、Christopher Ré",
+      "institutions": [
+        "Stanford",
+        "University at Buffalo"
+      ],
+      "rawInstitutions": [
+        "Stanford University",
+        "University at Buffalo"
+      ]
+    },
+    {
+      "order": 33,
+      "id": "llm/infra/engine/orca-snu",
+      "title": "Orca: A Distributed Serving System for Transformer-Based Generative Models",
+      "shortName": "Orca",
+      "subtitle": "A Distributed Serving System for Transformer-Based Generative Models",
+      "url": "/docs/paper/llm/infra/engine/orca-snu",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "推理引擎"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "推理引擎",
+      "venue": "OSDI '22",
+      "venueType": "OSDI",
+      "year": 2022,
+      "sourceUrl": "https://www.usenix.org/conference/osdi22/presentation/yu",
+      "sourceLabel": "OSDI '22",
+      "authors": "Gyeong-In Yu、Joo Seong Jeong、Geon-Woo Kim、Soojeong Kim、Byung-Gon Chun",
+      "institutions": [
+        "SNU",
+        "FriendliAI"
+      ],
+      "rawInstitutions": [
+        "Seoul National University",
+        "FriendliAI"
+      ]
+    },
+    {
+      "order": 34,
+      "id": "llm/infra/engine/vllm-berkeley",
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "shortName": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "subtitle": "",
+      "url": "/docs/paper/llm/infra/engine/vllm-berkeley",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "推理引擎"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "推理引擎",
+      "venue": "SOSP '23",
+      "venueType": "SOSP",
+      "year": 2023,
+      "sourceUrl": "https://arxiv.org/abs/2309.06180",
+      "sourceLabel": "arXiv:2309.06180",
+      "authors": "Woosuk Kwon、Zhuohan Li、Siyuan Zhuang、Ying Sheng、Lianmin Zheng、Cody Hao Yu、Joseph E. Gonzalez、Hao Zhang、Ion Stoica",
+      "institutions": [
+        "UC Berkeley",
+        "Stanford",
+        "独立研究者",
+        "UC San Diego"
+      ],
+      "rawInstitutions": [
+        "UC Berkeley",
+        "Stanford University",
+        "独立研究者",
+        "UC San Diego"
+      ]
+    },
+    {
+      "order": 35,
+      "id": "llm/infra/engine/sglang-berkeley",
+      "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+      "shortName": "SGLang",
+      "subtitle": "Efficient Execution of Structured Language Model Programs",
+      "url": "/docs/paper/llm/infra/engine/sglang-berkeley",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "推理引擎"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "推理引擎",
+      "venue": "NeurIPS '24",
+      "venueType": "NeurIPS",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2312.07104",
+      "sourceLabel": "arXiv:2312.07104",
+      "authors": "Lianmin Zheng、Liangsheng Yin、Zhiqiang Xie、Chuyue Sun、Jeff Huang、Cody Hao Yu、Shiyi Cao、Christos Kozyrakis、Ion Stoica、Joseph E. Gonzalez、Clark Barrett、Ying Sheng",
+      "institutions": [
+        "UC Berkeley",
+        "上海交通大学",
+        "Stanford",
+        "Texas A&M University",
+        "独立研究者"
+      ],
+      "rawInstitutions": [
+        "UC Berkeley",
+        "上海交通大学",
+        "Stanford University",
+        "Texas A&M University",
+        "独立研究者"
+      ]
+    },
+    {
+      "order": 36,
+      "id": "llm/infra/engine/flashinfer-uw",
+      "title": "FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving",
+      "shortName": "FlashInfer",
+      "subtitle": "Efficient and Customizable Attention Engine for LLM Inference Serving",
+      "url": "/docs/paper/llm/infra/engine/flashinfer-uw",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "推理引擎"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "推理引擎",
+      "venue": "MLSys '25",
+      "venueType": "MLSys",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2501.01005",
+      "sourceLabel": "arXiv:2501.01005",
+      "authors": "Zihao Ye、Lequn Chen、Ruihang Lai、Wuwei Lin、Yineng Zhang、Stephanie Wang、Tianqi Chen、Baris Kasikci、Vinod Grover、Arvind Krishnamurthy、Luis Ceze",
+      "institutions": [
+        "UW",
+        "NVIDIA",
+        "Perplexity AI",
+        "CMU",
+        "独立研究者"
+      ],
+      "rawInstitutions": [
+        "University of Washington",
+        "NVIDIA",
+        "Perplexity AI",
+        "Carnegie Mellon University",
+        "独立研究者"
+      ]
+    },
+    {
+      "order": 37,
+      "id": "llm/infra/scheduling/fastserve-pku",
+      "title": "FastServe: Iteration-Level Preemptive Scheduling for Large Language Model Inference",
+      "shortName": "FastServe",
+      "subtitle": "Iteration-Level Preemptive Scheduling for Large Language Model Inference",
+      "url": "/docs/paper/llm/infra/scheduling/fastserve-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "调度"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "调度",
+      "venue": "NSDI '26",
+      "venueType": "NSDI",
+      "year": 2026,
+      "sourceUrl": "https://www.usenix.org/conference/nsdi26/presentation/wu-bingyang",
+      "sourceLabel": "NSDI '26",
+      "authors": "Bingyang Wu、Yinmin Zhong、Zili Zhang、Shengyu Liu、Fangyue Liu、Yuanhang Sun、Gang Huang、Xuanzhe Liu、Xin Jin",
+      "institutions": [
+        "北京大学"
+      ],
+      "rawInstitutions": [
+        "北京大学"
+      ]
+    },
+    {
+      "order": 38,
+      "id": "llm/infra/scheduling/sarathi-microsoft",
+      "title": "SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills",
+      "shortName": "SARATHI",
+      "subtitle": "Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills",
+      "url": "/docs/paper/llm/infra/scheduling/sarathi-microsoft",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "调度"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "调度",
+      "venue": "arXiv '23",
+      "venueType": "arXiv",
+      "year": 2023,
+      "sourceUrl": "https://arxiv.org/abs/2308.16369",
+      "sourceLabel": "arXiv:2308.16369",
+      "authors": "Amey Agrawal、Ashish Panwar、Jayashree Mohan、Nipun Kwatra、Bhargav S. Gulavani、Ramachandran Ramjee",
+      "institutions": [
+        "Georgia Tech",
+        "Microsoft"
+      ],
+      "rawInstitutions": [
+        "Georgia Institute of Technology",
+        "Microsoft Research India"
+      ]
+    },
+    {
+      "order": 39,
+      "id": "llm/infra/scheduling/sarathi-serve-microsoft",
+      "title": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
+      "shortName": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
+      "subtitle": "",
+      "url": "/docs/paper/llm/infra/scheduling/sarathi-serve-microsoft",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "调度"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "调度",
+      "venue": "OSDI '24",
+      "venueType": "OSDI",
+      "year": 2024,
+      "sourceUrl": "https://www.usenix.org/conference/osdi24/presentation/agrawal",
+      "sourceLabel": "OSDI '24",
+      "authors": "Amey Agrawal、Nitin Kedia、Ashish Panwar、Jayashree Mohan、Nipun Kwatra、Bhargav S. Gulavani、Alexey Tumanov、Ramachandran Ramjee",
+      "institutions": [
+        "Georgia Tech",
+        "Microsoft"
+      ],
+      "rawInstitutions": [
+        "Georgia Institute of Technology",
+        "Microsoft Research India"
+      ]
+    },
+    {
+      "order": 40,
+      "id": "llm/infra/scheduling/deepspeed-fastgen-microsoft",
+      "title": "DeepSpeed-FastGen: High-throughput Text Generation for LLMs via MII and DeepSpeed-Inference",
+      "shortName": "DeepSpeed-FastGen",
+      "subtitle": "High-throughput Text Generation for LLMs via MII and DeepSpeed-Inference",
+      "url": "/docs/paper/llm/infra/scheduling/deepspeed-fastgen-microsoft",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "调度"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "调度",
+      "venue": "arXiv '24",
+      "venueType": "arXiv",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2401.08671",
+      "sourceLabel": "arXiv:2401.08671",
+      "authors": "Connor Holmes、Masahiro Tanaka、Michael Wyatt、Ammar Ahmad Awan、Jeff Rasley、Samyam Rajbhandari、Reza Yazdani Aminabadi、Heyang Qin、Arash Bakhtiari、Lev Kurilenko、Yuxiong He",
+      "institutions": [
+        "Microsoft"
+      ],
+      "rawInstitutions": [
+        "Microsoft"
+      ]
+    },
+    {
+      "order": 41,
+      "id": "llm/infra/scheduling/llumnix-alibaba",
+      "title": "Llumnix: Dynamic Scheduling for Large Language Model Serving",
+      "shortName": "Llumnix",
+      "subtitle": "Dynamic Scheduling for Large Language Model Serving",
+      "url": "/docs/paper/llm/infra/scheduling/llumnix-alibaba",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "调度"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "调度",
+      "venue": "OSDI '24",
+      "venueType": "OSDI",
+      "year": 2024,
+      "sourceUrl": "https://www.usenix.org/conference/osdi24/presentation/sun-biao",
+      "sourceLabel": "OSDI '24",
+      "authors": "Biao Sun、Ziming Huang、Hanyu Zhao、Wencong Xiao、Xinyi Zhang、Yong Li、Wei Lin",
+      "institutions": [
+        "阿里巴巴"
+      ],
+      "rawInstitutions": [
+        "阿里巴巴"
+      ]
+    },
+    {
+      "order": 42,
+      "id": "llm/infra/scheduling/alpaserve-berkeley",
+      "title": "AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving",
+      "shortName": "AlpaServe",
+      "subtitle": "Statistical Multiplexing with Model Parallelism for Deep Learning Serving",
+      "url": "/docs/paper/llm/infra/scheduling/alpaserve-berkeley",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "调度"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "调度",
+      "venue": "OSDI '23",
+      "venueType": "OSDI",
+      "year": 2023,
+      "sourceUrl": "https://www.usenix.org/conference/osdi23/presentation/li-zhouhan",
+      "sourceLabel": "OSDI '23",
+      "authors": "Zhuohan Li、Lianmin Zheng、Yinmin Zhong、Vincent Liu、Ying Sheng、Xin Jin、Yanping Huang、Zhifeng Chen、Hao Zhang、Joseph E. Gonzalez、Ion Stoica",
+      "institutions": [
+        "UC Berkeley",
+        "北京大学",
+        "University of Pennsylvania",
+        "Stanford",
+        "Google",
+        "UC San Diego"
+      ],
+      "rawInstitutions": [
+        "UC Berkeley",
+        "北京大学",
+        "University of Pennsylvania",
+        "Stanford University",
+        "Google",
+        "UC San Diego"
+      ]
+    },
+    {
+      "order": 43,
+      "id": "llm/infra/scheduling/dlora-pku",
+      "title": "dLoRA: Dynamically Orchestrating Requests and Adapters for LoRA LLM Serving",
+      "shortName": "dLoRA",
+      "subtitle": "Dynamically Orchestrating Requests and Adapters for LoRA LLM Serving",
+      "url": "/docs/paper/llm/infra/scheduling/dlora-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "调度"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "调度",
+      "venue": "OSDI '24",
+      "venueType": "OSDI",
+      "year": 2024,
+      "sourceUrl": "https://www.usenix.org/conference/osdi24/presentation/wu-bingyang",
+      "sourceLabel": "OSDI '24",
+      "authors": "Bingyang Wu、Ruidong Zhu、Zili Zhang、Peng Sun、Xuanzhe Liu、Xin Jin",
+      "institutions": [
+        "北京大学",
+        "上海人工智能实验室"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "上海人工智能实验室"
+      ]
+    },
+    {
+      "order": 44,
+      "id": "llm/infra/disaggregation/splitwise-microsoft",
+      "title": "Splitwise: Efficient Generative LLM Inference Using Phase Splitting",
+      "shortName": "Splitwise",
+      "subtitle": "Efficient Generative LLM Inference Using Phase Splitting",
+      "url": "/docs/paper/llm/infra/disaggregation/splitwise-microsoft",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "PD 分离"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "PD 分离",
+      "venue": "ISCA '24",
+      "venueType": "ISCA",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2311.18677",
+      "sourceLabel": "arXiv:2311.18677",
+      "authors": "Pratyush Patel、Esha Choukse、Chaojie Zhang、Aashaka Shah、Íñigo Goiri、Saeed Maleki、Ricardo Bianchini",
+      "institutions": [
+        "UW",
+        "Microsoft"
+      ],
+      "rawInstitutions": [
+        "University of Washington",
+        "Microsoft"
+      ]
+    },
+    {
+      "order": 45,
+      "id": "llm/infra/disaggregation/distserve-pku",
+      "title": "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving",
+      "shortName": "DistServe",
+      "subtitle": "Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving",
+      "url": "/docs/paper/llm/infra/disaggregation/distserve-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "PD 分离"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "PD 分离",
+      "venue": "OSDI '24",
+      "venueType": "OSDI",
+      "year": 2024,
+      "sourceUrl": "https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin",
+      "sourceLabel": "OSDI '24",
+      "authors": "Yinmin Zhong、Shengyu Liu、Junda Chen、Jianbo Hu、Yibo Zhu、Xuanzhe Liu、Xin Jin、Hao Zhang",
+      "institutions": [
+        "北京大学",
+        "UC San Diego",
+        "阶跃星辰"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "UC San Diego",
+        "阶跃星辰"
+      ]
+    },
+    {
+      "order": 46,
+      "id": "llm/infra/disaggregation/tetriinfer-huawei",
+      "title": "Inference without Interference: Disaggregate LLM Inference for Mixed Downstream Workloads",
+      "shortName": "Inference without Interference",
+      "subtitle": "Disaggregate LLM Inference for Mixed Downstream Workloads",
+      "url": "/docs/paper/llm/infra/disaggregation/tetriinfer-huawei",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "PD 分离"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "PD 分离",
+      "venue": "arXiv '24",
+      "venueType": "arXiv",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2401.11181",
+      "sourceLabel": "arXiv:2401.11181",
+      "authors": "Cunchen Hu、Heyang Huang、Liangliang Xu、Xusheng Chen、Jiang Xu、Shuang Chen、Hao Feng、Chenxi Wang、Sa Wang、Yungang Bao、Ninghui Sun、Yizhou Shan",
+      "institutions": [
+        "中国科学院大学",
+        "中国科学院计算技术研究所",
+        "华为云"
+      ],
+      "rawInstitutions": [
+        "中国科学院大学",
+        "中国科学院计算技术研究所",
+        "华为云"
+      ]
+    },
+    {
+      "order": 47,
+      "id": "llm/infra/disaggregation/mooncake-moonshot",
+      "title": "Mooncake: Trading More Storage for Less Computation — A KVCache-centric Architecture for Serving LLM Chatbot",
+      "shortName": "Mooncake",
+      "subtitle": "Trading More Storage for Less Computation — A KVCache-centric Architecture for Serving LLM Chatbot",
+      "url": "/docs/paper/llm/infra/disaggregation/mooncake-moonshot",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "PD 分离"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "PD 分离",
+      "venue": "FAST '25",
+      "venueType": "FAST",
+      "year": 2025,
+      "sourceUrl": "https://www.usenix.org/conference/fast25/presentation/qin",
+      "sourceLabel": "FAST '25",
+      "authors": "Ruoyu Qin、Zheming Li、Weiran He、Jialei Cui、Feng Ren、Mingxing Zhang、Yongwei Wu、Weimin Zheng、Xinran Xu",
+      "institutions": [
+        "月之暗面",
+        "清华大学"
+      ],
+      "rawInstitutions": [
+        "月之暗面",
+        "清华大学"
+      ]
+    },
+    {
+      "order": 48,
+      "id": "llm/infra/disaggregation/dualpath-deepseek",
+      "title": "DualPath: Accelerating Agentic LLM Inference by Harvesting Disaggregated KV-Cache Storage I/O",
+      "shortName": "DualPath",
+      "subtitle": "Accelerating Agentic LLM Inference by Harvesting Disaggregated KV-Cache Storage I/O",
+      "url": "/docs/paper/llm/infra/disaggregation/dualpath-deepseek",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "PD 分离"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "PD 分离",
+      "venue": "SIGCOMM '26",
+      "venueType": "SIGCOMM",
+      "year": 2026,
+      "sourceUrl": "https://dl.acm.org/doi/10.1145/3789240.3829159",
+      "sourceLabel": "SIGCOMM '26",
+      "authors": "Yongtong Wu、Shaoyuan Chen、Yinmin Zhong、Rilin Huang、Yixuan Tan、Wentao Zhang、Liyue Zhang、Shangyan Zhou、Yuxuan Liu、Shunfeng Zhou、Mingxing Zhang、Xin Jin、Panpan Huang",
+      "institutions": [
+        "北京大学",
+        "清华大学",
+        "DeepSeek"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "清华大学",
+        "DeepSeek"
+      ]
+    },
+    {
+      "order": 49,
+      "id": "llm/infra/context-parallel/ring-attention-berkeley",
+      "title": "Ring Attention with Blockwise Transformers for Near-Infinite Context",
+      "shortName": "Ring Attention with Blockwise Transformers for Near-Infinite Context",
+      "subtitle": "",
+      "url": "/docs/paper/llm/infra/context-parallel/ring-attention-berkeley",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "长上下文并行"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "长上下文并行",
+      "venue": "ICLR '24",
+      "venueType": "ICLR",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2310.01889",
+      "sourceLabel": "arXiv:2310.01889",
+      "authors": "Hao Liu、Matei Zaharia、Pieter Abbeel",
+      "institutions": [
+        "UC Berkeley"
+      ],
+      "rawInstitutions": [
+        "UC Berkeley"
+      ]
+    },
+    {
+      "order": 50,
+      "id": "llm/infra/context-parallel/striped-attention-mit",
+      "title": "Striped Attention: Faster Ring Attention for Causal Transformers",
+      "shortName": "Striped Attention",
+      "subtitle": "Faster Ring Attention for Causal Transformers",
+      "url": "/docs/paper/llm/infra/context-parallel/striped-attention-mit",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "长上下文并行"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "长上下文并行",
+      "venue": "arXiv '23",
+      "venueType": "arXiv",
+      "year": 2023,
+      "sourceUrl": "https://arxiv.org/abs/2311.09431",
+      "sourceLabel": "arXiv:2311.09431",
+      "authors": "William Brandon、Aniruddha Nrusimha、Kevin Qian、Zachary Ankner、Tian Jin、Zhiye Song、Jonathan Ragan-Kelley",
+      "institutions": [
+        "MIT",
+        "MosaicML"
+      ],
+      "rawInstitutions": [
+        "MIT CSAIL",
+        "MosaicML",
+        "MIT EECS"
+      ]
+    },
+    {
+      "order": 51,
+      "id": "llm/infra/context-parallel/deepspeed-ulysses-microsoft",
+      "title": "DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models",
+      "shortName": "DeepSpeed Ulysses",
+      "subtitle": "System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models",
+      "url": "/docs/paper/llm/infra/context-parallel/deepspeed-ulysses-microsoft",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "长上下文并行"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "长上下文并行",
+      "venue": "PODC '24",
+      "venueType": "PODC",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2309.14509",
+      "sourceLabel": "arXiv:2309.14509",
+      "authors": "Sam Ade Jacobs、Masahiro Tanaka、Chengming Zhang、Minjia Zhang、Shuaiwen Leon Song、Samyam Rajbhandari、Yuxiong He",
+      "institutions": [
+        "Microsoft"
+      ],
+      "rawInstitutions": [
+        "Microsoft"
+      ]
+    },
+    {
+      "order": 52,
+      "id": "llm/infra/context-parallel/context-parallelism-meta",
+      "title": "Context Parallelism for Scalable Million-Token Inference",
+      "shortName": "Context Parallelism for Scalable Million-Token Inference",
+      "subtitle": "",
+      "url": "/docs/paper/llm/infra/context-parallel/context-parallelism-meta",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "长上下文并行"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "长上下文并行",
+      "venue": "MLSys '25",
+      "venueType": "MLSys",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2411.01783",
+      "sourceLabel": "arXiv:2411.01783",
+      "authors": "Amy (Jie) Yang、Jingyi Yang、Aya Ibrahim、Xinfeng Xie、Bangsheng Tang、Grigory Sizov、Jeremy Reizenstein、Jongsoo Park、Jianyu Huang",
+      "institutions": [
+        "Meta"
+      ],
+      "rawInstitutions": [
+        "Meta"
+      ]
+    },
+    {
+      "order": 53,
+      "id": "llm/infra/context-parallel/loongserve-pku",
+      "title": "LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism",
+      "shortName": "LoongServe",
+      "subtitle": "Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism",
+      "url": "/docs/paper/llm/infra/context-parallel/loongserve-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "长上下文并行"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "长上下文并行",
+      "venue": "SOSP '24",
+      "venueType": "SOSP",
+      "year": 2024,
+      "sourceUrl": "https://dl.acm.org/doi/10.1145/3694715.3695948",
+      "sourceLabel": "SOSP '24",
+      "authors": "Bingyang Wu、Shengyu Liu、Yinmin Zhong、Peng Sun、Xuanzhe Liu、Xin Jin",
+      "institutions": [
+        "北京大学",
+        "上海人工智能实验室"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "上海人工智能实验室"
+      ]
+    },
+    {
+      "order": 54,
+      "id": "llm/infra/context-parallel/medha-gatech",
+      "title": "No Request Left Behind: Tackling Heterogeneity in Long-Context LLM Inference with Medha",
+      "shortName": "No Request Left Behind",
+      "subtitle": "Tackling Heterogeneity in Long-Context LLM Inference with Medha",
+      "url": "/docs/paper/llm/infra/context-parallel/medha-gatech",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "长上下文并行"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "长上下文并行",
+      "venue": "arXiv '24",
+      "venueType": "arXiv",
+      "year": 2024,
+      "sourceUrl": "https://arxiv.org/abs/2409.17264",
+      "sourceLabel": "arXiv:2409.17264",
+      "authors": "Amey Agrawal、Haoran Qiu、Junda Chen、Íñigo Goiri、Chaojie Zhang、Rayyan Shahid、Ramchandran Ramjee、Alexey Tumanov、Esha Choukse",
+      "institutions": [
+        "Georgia Tech",
+        "Microsoft",
+        "UC San Diego"
+      ],
+      "rawInstitutions": [
+        "Georgia Institute of Technology",
+        "Microsoft",
+        "UC San Diego"
+      ]
+    },
+    {
+      "order": 55,
+      "id": "llm/infra/context-parallel/helix-nvidia",
+      "title": "Helix Parallelism: Rethinking Sharding Strategies for Interactive Multi-Million-Token LLM Decoding",
+      "shortName": "Helix Parallelism",
+      "subtitle": "Rethinking Sharding Strategies for Interactive Multi-Million-Token LLM Decoding",
+      "url": "/docs/paper/llm/infra/context-parallel/helix-nvidia",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "长上下文并行"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "长上下文并行",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2507.07120",
+      "sourceLabel": "arXiv:2507.07120",
+      "authors": "Nidhi Bhatia、Ankit More、Ritika Borkar、Tiyasa Mitra、Ramon Matas、Ritchie Zhao、Max Golub、Dheevatsa Mudigere、Brian Pharris、Bita Rouhani",
+      "institutions": [
+        "NVIDIA"
+      ],
+      "rawInstitutions": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "order": 56,
+      "id": "llm/infra/context-parallel/tokenlake-pku",
+      "title": "TokenLake: A Unified Segment-level Prefix Cache Pool for Fine-grained Elastic Long-Context LLM Serving",
+      "shortName": "TokenLake",
+      "subtitle": "A Unified Segment-level Prefix Cache Pool for Fine-grained Elastic Long-Context LLM Serving",
+      "url": "/docs/paper/llm/infra/context-parallel/tokenlake-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "长上下文并行"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "长上下文并行",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2508.17219",
+      "sourceLabel": "arXiv:2508.17219",
+      "authors": "Bingyang Wu、Zili Zhang、Yinmin Zhong、Guanzhe Huang、Yibo Zhu、Xuanzhe Liu、Xin Jin",
+      "institutions": [
+        "北京大学",
+        "阶跃星辰"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "阶跃星辰"
+      ]
+    },
+    {
+      "order": 57,
+      "id": "llm/infra/moe/megascale-infer-bytedance",
+      "title": "MegaScale-Infer: Efficient Mixture-of-Experts Model Serving with Disaggregated Expert Parallelism",
+      "shortName": "MegaScale-Infer",
+      "subtitle": "Efficient Mixture-of-Experts Model Serving with Disaggregated Expert Parallelism",
+      "url": "/docs/paper/llm/infra/moe/megascale-infer-bytedance",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "MoE 部署"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "MoE 部署",
+      "venue": "SIGCOMM '25",
+      "venueType": "SIGCOMM",
+      "year": 2025,
+      "sourceUrl": "https://dl.acm.org/doi/10.1145/3718958.3750506",
+      "sourceLabel": "SIGCOMM '25",
+      "authors": "Ruidong Zhu、Ziheng Jiang、Chao Jin、Peng Wu、Cesar A. Stuardo、Dongyang Wang、Xinlei Zhang、Huaping Zhou、Haoran Wei、Yang Cheng、Jianzhe Xiao、Xinyi Zhang、Lingjun Liu、Haibin Lin、Li-Wen Chang、Jianxi Ye、Xiao Yu、Xuanzhe Liu、Xin Jin、Xin Liu",
+      "institutions": [
+        "字节跳动 Seed",
+        "北京大学"
+      ],
+      "rawInstitutions": [
+        "字节跳动 Seed",
+        "北京大学"
+      ]
+    },
+    {
+      "order": 58,
+      "id": "llm/infra/moe/ultraep-pku",
+      "title": "UltraEP: Unleash MoE Training and Inference on Rack-Scale Nodes with Near-Optimal Load Balancing",
+      "shortName": "UltraEP",
+      "subtitle": "Unleash MoE Training and Inference on Rack-Scale Nodes with Near-Optimal Load Balancing",
+      "url": "/docs/paper/llm/infra/moe/ultraep-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "MoE 部署"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "MoE 部署",
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2606.04101",
+      "sourceLabel": "arXiv:2606.04101",
+      "authors": "Xinming Wei、Chao Jin、Tuo Dai、Yinmin Zhong、Shan Yu、Chengxu Yang、Bingyang Wu、Zili Zhang、Jing Mai、Qianchao Zhu、Zhouyang Li、Yuliang Liu、Guojie Luo",
+      "institutions": [
+        "北京大学",
+        "小红书",
+        "上海人工智能实验室",
+        "独立研究者"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "小红书",
+        "上海人工智能实验室",
+        "独立研究者"
+      ]
+    },
+    {
+      "order": 59,
+      "id": "llm/infra/rl/rlhfuse-pku",
+      "title": "Optimizing RLHF Training for Large Language Models with Stage Fusion",
+      "shortName": "Optimizing RLHF Training for Large Language Models with Stage Fusion",
+      "subtitle": "",
+      "url": "/docs/paper/llm/infra/rl/rlhfuse-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "强化学习",
+      "venue": "NSDI '25",
+      "venueType": "NSDI",
+      "year": 2025,
+      "sourceUrl": "https://www.usenix.org/conference/nsdi25/presentation/zhong",
+      "sourceLabel": "NSDI '25",
+      "authors": "Yinmin Zhong、Zili Zhang、Bingyang Wu、Shengyu Liu、Yukun Chen、Changyi Wan、Hanpeng Hu、Lei Xia、Ranchen Ming、Yibo Zhu、Xin Jin",
+      "institutions": [
+        "北京大学",
+        "阶跃星辰"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "阶跃星辰"
+      ]
+    },
+    {
+      "order": 60,
+      "id": "llm/infra/rl/streamrl-pku",
+      "title": "StreamRL: Scalable, Heterogeneous, and Elastic RL for LLMs with Disaggregated Stream Generation",
+      "shortName": "StreamRL",
+      "subtitle": "Scalable, Heterogeneous, and Elastic RL for LLMs with Disaggregated Stream Generation",
+      "url": "/docs/paper/llm/infra/rl/streamrl-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "强化学习",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2504.15930",
+      "sourceLabel": "arXiv:2504.15930",
+      "authors": "Yinmin Zhong、Zili Zhang、Xiaoniu Song、Hanpeng Hu、Chao Jin、Bingyang Wu、Nuo Chen、Yukun Chen、Yu Zhou、Changyi Wan、Hongyu Zhou、Yimin Jiang、Yibo Zhu、Daxin Jiang",
+      "institutions": [
+        "北京大学",
+        "阶跃星辰",
+        "独立研究者"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "阶跃星辰",
+        "独立研究者"
+      ]
+    },
+    {
+      "order": 61,
+      "id": "llm/infra/rl/distrs-pku",
+      "title": "DistRS: Disaggregated Reward Service for RLVR with Batch-Level Constraint",
+      "shortName": "DistRS",
+      "subtitle": "Disaggregated Reward Service for RLVR with Batch-Level Constraint",
+      "url": "/docs/paper/llm/infra/rl/distrs-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "强化学习",
+      "venue": "NSDI '26",
+      "venueType": "NSDI",
+      "year": 2026,
+      "sourceUrl": "https://www.usenix.org/conference/nsdi26/presentation/zhu-ruidong",
+      "sourceLabel": "NSDI '26",
+      "authors": "Ruidong Zhu、Mingcong Han、Yinmin Zhong、Wencong Xiao、Xuanzhe Liu、Xin Jin",
+      "institutions": [
+        "北京大学",
+        "字节跳动 Seed"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "字节跳动 Seed"
+      ]
+    },
+    {
+      "order": 62,
+      "id": "llm/infra/rl/heddle-pku",
+      "title": "Heddle: A Distributed Orchestration System for Agentic RL Rollout",
+      "shortName": "Heddle",
+      "subtitle": "A Distributed Orchestration System for Agentic RL Rollout",
+      "url": "/docs/paper/llm/infra/rl/heddle-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "强化学习",
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2603.28101",
+      "sourceLabel": "arXiv:2603.28101",
+      "authors": "Zili Zhang、Yinmin Zhong、Chengxu Yang、Chao Jin、Bingyang Wu、Xinming Wei、Yuliang Liu、Xin Jin",
+      "institutions": [
+        "北京大学",
+        "独立研究者"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "独立研究者"
+      ]
+    },
+    {
+      "order": 63,
+      "id": "llm/infra/rl/relibra-pku",
+      "title": "ReLibra: Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning",
+      "shortName": "ReLibra",
+      "subtitle": "Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning",
+      "url": "/docs/paper/llm/infra/rl/relibra-pku",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型 · 系统",
+      "subGroup": "强化学习",
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2605.08639",
+      "sourceLabel": "arXiv:2605.08639",
+      "authors": "Chao Jin、Xinming Wei、Yinmin Zhong、Chengxu Yang、Bingyang Wu、Ruidong Zhu、Zili Zhang、Yuliang Liu、Xin Jin",
+      "institutions": [
+        "北京大学",
+        "独立研究者"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "独立研究者"
+      ]
+    },
+    {
+      "order": 64,
+      "id": "system/verification/anvil-uiuc",
+      "title": "Anvil: Verifying Liveness of Cluster Management Controllers",
+      "shortName": "Anvil",
+      "subtitle": "Verifying Liveness of Cluster Management Controllers",
+      "url": "/docs/paper/system/verification/anvil-uiuc",
+      "categoryPath": [
+        "系统",
+        "形式化验证"
+      ],
+      "primaryGroup": "系统 · 形式化验证",
+      "subGroup": null,
+      "venue": "OSDI '24",
+      "venueType": "OSDI",
+      "year": 2024,
+      "sourceUrl": "https://www.usenix.org/conference/osdi24/presentation/sun-xudong",
+      "sourceLabel": "OSDI '24",
+      "authors": "Xudong Sun、Wenjie Ma、Jiawei Tyler Gu、Zicheng Ma、Tej Chajed、Jon Howell、Andrea Lattuada、Oded Padon、Lalith Suresh、Adriana Szekeres、Tianyin Xu",
+      "institutions": [
+        "UIUC",
+        "UW-Madison",
+        "VMware Research",
+        "Feldera"
+      ],
+      "rawInstitutions": [
+        "University of Illinois Urbana-Champaign",
+        "University of Wisconsin-Madison",
+        "VMware Research",
+        "Feldera"
+      ]
+    },
+    {
+      "order": 65,
+      "id": "system/verification/ccf-microsoft",
+      "title": "Smart Casual Verification of the Confidential Consortium Framework",
+      "shortName": "Smart Casual Verification of the Confidential Consortium Framework",
+      "subtitle": "",
+      "url": "/docs/paper/system/verification/ccf-microsoft",
+      "categoryPath": [
+        "系统",
+        "形式化验证"
+      ],
+      "primaryGroup": "系统 · 形式化验证",
+      "subGroup": null,
+      "venue": "NSDI '25",
+      "venueType": "NSDI",
+      "year": 2025,
+      "sourceUrl": "https://www.usenix.org/conference/nsdi25/presentation/howard",
+      "sourceLabel": "NSDI '25",
+      "authors": "Heidi Howard、Markus A. Kuppe、Edward Ashton、Amaury Chamayou、Natacha Crooks",
+      "institutions": [
+        "Microsoft",
+        "UC Berkeley"
+      ],
+      "rawInstitutions": [
+        "Microsoft Azure Research",
+        "UC Berkeley"
+      ]
+    },
+    {
+      "order": 66,
+      "id": "system/verification/ironsync-cmu",
+      "title": "Sharding the State Machine: Automated Modular Reasoning for Complex Concurrent Systems",
+      "shortName": "Sharding the State Machine",
+      "subtitle": "Automated Modular Reasoning for Complex Concurrent Systems",
+      "url": "/docs/paper/system/verification/ironsync-cmu",
+      "categoryPath": [
+        "系统",
+        "形式化验证"
+      ],
+      "primaryGroup": "系统 · 形式化验证",
+      "subGroup": null,
+      "venue": "OSDI '23",
+      "venueType": "OSDI",
+      "year": 2023,
+      "sourceUrl": "https://www.usenix.org/conference/osdi23/presentation/hance",
+      "sourceLabel": "OSDI '23",
+      "authors": "Travis Hance、Yi Zhou、Andrea Lattuada、Reto Achermann、Alex Conway、Ryan Stutsman、Gerd Zellweger、Chris Hawblitzel、Jon Howell、Bryan Parno",
+      "institutions": [
+        "CMU",
+        "VMware Research",
+        "UBC",
+        "University of Utah",
+        "Microsoft"
+      ],
+      "rawInstitutions": [
+        "Carnegie Mellon University",
+        "VMware Research",
+        "University of British Columbia",
+        "University of Utah",
+        "Microsoft Research"
+      ]
+    },
+    {
+      "order": 67,
+      "id": "system/verification/specula",
+      "title": "Specula: Scaling formal specifications for autonomous model checking of system code",
+      "shortName": "Specula",
+      "subtitle": "Scaling formal specifications for autonomous model checking of system code",
+      "url": "/docs/paper/system/verification/specula",
+      "categoryPath": [
+        "系统",
+        "形式化验证"
+      ],
+      "primaryGroup": "系统 · 形式化验证",
+      "subGroup": null,
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2607.25333",
+      "sourceLabel": "arXiv:2607.25333",
+      "authors": "Qian Cheng、Saad Mohammad Rafid Pial、Ruize Tang、Yiming Su、Emilie Ma、Finn Hackett、Ivan Beschastnikh、Yu Huang、Tianyin Xu",
+      "institutions": [
+        "南京大学",
+        "UIUC",
+        "Microsoft",
+        "UBC"
+      ],
+      "rawInstitutions": [
+        "Nanjing University",
+        "University of Illinois Urbana-Champaign",
+        "Microsoft Research Asia",
+        "University of British Columbia"
+      ]
+    },
+    {
+      "order": 68,
+      "id": "system/verification/tlaps-bench",
+      "title": "TLAPS-Bench: Formally Proving Correctness of Real-World System Specifications with TLA+ Proof System",
+      "shortName": "TLAPS-Bench",
+      "subtitle": "Formally Proving Correctness of Real-World System Specifications with TLA+ Proof System",
+      "url": "/docs/paper/system/verification/tlaps-bench",
+      "categoryPath": [
+        "系统",
+        "形式化验证"
+      ],
+      "primaryGroup": "系统 · 形式化验证",
+      "subGroup": null,
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2611.02849",
+      "sourceLabel": "arXiv:2611.02849",
+      "authors": "Qian Cheng、Ruize Tang、Saad Mohammad Rafid Pial、Zhizhen Cathy Cai、Yiming Su、Jackson Clark、Munim Thahmid、Mahdiya Rahman Sukanya、Chris Newcombe、Igor Konnov、Stephan Merz、Xudong Sun、Murat Demirbas、Yu Huang、Markus Alexander Kuppe、Tianyin Xu‚",
+      "institutions": [
+        "南京大学",
+        "Microsoft",
+        "UIUC",
+        "Bangladesh University of Engineering and Technology",
+        "IIT",
+        "University of Dhaka",
+        "Oracle",
+        "独立研究者",
+        "University of Lorraine / CNRS / Inria",
+        "University of Toronto",
+        "MongoDB",
+        "UC Berkeley"
+      ],
+      "rawInstitutions": [
+        "Nanjing University",
+        "Microsoft",
+        "University of Illinois Urbana-Champaign",
+        "Bangladesh University of Engineering and Technology",
+        "IIT",
+        "University of Dhaka",
+        "Oracle",
+        "Independent",
+        "University of Lorraine / CNRS / Inria",
+        "University of Toronto",
+        "MongoDB",
+        "UC Berkeley"
+      ]
+    },
+    {
+      "order": 69,
+      "id": "system/verification/welder-uiuc",
+      "title": "Welder: Compositional Liveness Verification of Cluster Control Planes",
+      "shortName": "Welder",
+      "subtitle": "Compositional Liveness Verification of Cluster Control Planes",
+      "url": "/docs/paper/system/verification/welder-uiuc",
+      "categoryPath": [
+        "系统",
+        "形式化验证"
+      ],
+      "primaryGroup": "系统 · 形式化验证",
+      "subGroup": null,
+      "venue": "SOSP '26",
+      "venueType": "SOSP",
+      "year": 2026,
+      "sourceUrl": "https://dl.acm.org/doi/10.1145/3830418.3843868",
+      "sourceLabel": "SOSP '26",
+      "authors": "Zhizhen Cathy Cai、Cody Rivera、Nikhil Date、Tej Chajed、Tianyin Xu",
+      "institutions": [
+        "UIUC",
+        "UW-Madison"
+      ],
+      "rawInstitutions": [
+        "University of Illinois Urbana-Champaign",
+        "University of Wisconsin-Madison"
+      ]
+    },
+    {
+      "order": 70,
+      "id": "embodied-ai/model/vln/streamvln",
+      "title": "StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling",
+      "shortName": "StreamVLN",
+      "subtitle": "Streaming Vision-and-Language Navigation via SlowFast Context Modeling",
+      "url": "/docs/paper/embodied-ai/model/vln/streamvln",
+      "categoryPath": [
+        "具身智能",
+        "模型",
+        "视觉-语言-导航模型"
+      ],
+      "primaryGroup": "具身智能",
+      "subGroup": "模型 · 视觉-语言-导航模型",
+      "venue": "ICRA '26",
+      "venueType": "ICRA",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2507.05240",
+      "sourceLabel": "arXiv:2507.05240",
+      "authors": "Meng Wei、Chenyang Wan、Xiqian Yu、Tai Wang、Yuqiang Yang、Xiaohan Mao、Chenming Zhu、Wenzhe Cai、Hanqing Wang、Yilun Chen、Xihui Liu、Jiangmiao Pang",
+      "institutions": [
+        "上海人工智能实验室",
+        "香港大学",
+        "浙江大学",
+        "上海交通大学"
+      ],
+      "rawInstitutions": [
+        "上海人工智能实验室",
+        "香港大学",
+        "浙江大学",
+        "上海交通大学"
+      ]
+    },
+    {
+      "order": 71,
+      "id": "embodied-ai/algo/rl/pld-nvidia",
+      "title": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
+      "shortName": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
+      "subtitle": "",
+      "url": "/docs/paper/embodied-ai/algo/rl/pld-nvidia",
+      "categoryPath": [
+        "具身智能",
+        "算法",
+        "强化学习"
+      ],
+      "primaryGroup": "具身智能",
+      "subGroup": "算法 · 强化学习",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2511.00091",
+      "sourceLabel": "arXiv:2511.00091",
+      "authors": "Wenli Xiao、Haotian Lin、Andy Peng、Haoru Xue、Tairan He、Yuqi Xie、Fengyuan Hu、Jimmy Wu、Zhengyi Luo、Linxi \"Jim\" Fan、Guanya Shi、Yuke Zhu",
+      "institutions": [
+        "NVIDIA",
+        "CMU",
+        "UC Berkeley",
+        "UT Austin"
+      ],
+      "rawInstitutions": [
+        "NVIDIA",
+        "Carnegie Mellon University",
+        "UC Berkeley",
+        "UT Austin"
+      ]
+    },
+    {
+      "order": 72,
+      "id": "embodied-ai/infra/rl/ebrl-nju",
+      "title": "EBRL: Asynchronous Embodied RL by Multi-Grained Resource Management",
+      "shortName": "EBRL",
+      "subtitle": "Asynchronous Embodied RL by Multi-Grained Resource Management",
+      "url": "/docs/paper/embodied-ai/infra/rl/ebrl-nju",
+      "categoryPath": [
+        "具身智能",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "具身智能",
+      "subGroup": "系统 · 强化学习",
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2609.27547",
+      "sourceLabel": "arXiv:2609.27547",
+      "authors": "Liang Mi、Weijun Wang、Bowen Gao、Tianze Yu、Zixu Hao、Han Xiao、Xin Ding、Mingzhe Huang、Xin He、Lu Shi、Hao Wu、Haipeng Dai、Guihai Chen、Yunxin Liu、Ting Cao",
+      "institutions": [
+        "南京大学",
+        "清华大学",
+        "南京邮电大学",
+        "中国科学技术大学"
+      ],
+      "rawInstitutions": [
+        "南京大学",
+        "清华大学智能产业研究院",
+        "南京邮电大学",
+        "中国科学技术大学"
+      ]
+    },
+    {
+      "order": 73,
+      "id": "embodied-ai/infra/rl/rl-vla3-pku",
+      "title": "RL-VLA³: A Flexible and Asynchronous Reinforcement Learning Framework for VLA Training",
+      "shortName": "RL-VLA³",
+      "subtitle": "A Flexible and Asynchronous Reinforcement Learning Framework for VLA Training",
+      "url": "/docs/paper/embodied-ai/infra/rl/rl-vla3-pku",
+      "categoryPath": [
+        "具身智能",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "具身智能",
+      "subGroup": "系统 · 强化学习",
+      "venue": "COLM '26",
+      "venueType": "COLM",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2602.05765",
+      "sourceLabel": "arXiv:2602.05765",
+      "authors": "Haoran Sun、Yongjian Guo、Zhong Guan、Shuai Di、Xiaodong Bai、Jing Long、Tianyun Zhao、Mingxi Luo、Xiaotie Deng、Xu Chu、Hongke Zhao、Likang Wu、Xi Xiao、Sheng Wen、Yicheng Gong、Junwu Xiong",
+      "institutions": [
+        "北京大学",
+        "清华大学",
+        "天津大学",
+        "京东科技"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "清华大学",
+        "天津大学",
+        "京东科技"
+      ]
+    }
+  ]
+}
