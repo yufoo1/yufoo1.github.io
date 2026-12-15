@@ -42,6 +42,7 @@ hide_table_of_contents: true
       - [Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention](./paper/llm/model/deepseek/nsa/nsa.md)
       - [DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models](./paper/llm/model/deepseek/deepseek-v3-2/deepseek-v3-2.md)
       - [mHC: Manifold-Constrained Hyper-Connections](./paper/llm/model/deepseek/mhc/mhc.md)
+      - [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](./paper/llm/model/deepseek/engram/engram.md)
       - [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](./paper/llm/model/deepseek/deepseek-v4/deepseek-v4.md)
       - [DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression](./paper/llm/model/deepseek/deepseek-v4-1-flash/deepseek-v4-1-flash.md)
     - **GLM**
@@ -50,6 +51,7 @@ hide_table_of_contents: true
       - [GLM-5: from Vibe Coding to Agentic Engineering](./paper/llm/model/glm/glm-5/glm-5.md)
       - [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](./paper/llm/model/glm/indexcache/indexcache.md)
       - [GLM-5.2: Built for Long-Horizon Tasks](./paper/llm/model/glm/glm-5-2/glm-5-2.md)
+      - [GLM-5.3-Flash: Frontier Intelligence, Flash Cost](./paper/llm/model/glm/glm-5-3-flash/glm-5-3-flash.md)
     - **Kimi**
       - [Kimi k1.5: Scaling Reinforcement Learning with LLMs](./paper/llm/model/kimi/kimi-k1-5/kimi-k1-5.md)
       - [Muon is Scalable for LLM Training](./paper/llm/model/kimi/muon-scalable/muon-scalable.md)
@@ -58,6 +60,7 @@ hide_table_of_contents: true
       - [Kimi K2.5: Visual Agentic Intelligence](./paper/llm/model/kimi/kimi-k2-5/kimi-k2-5.md)
       - [Attention Residuals](./paper/llm/model/kimi/attention-residuals/attention-residuals.md)
       - [Kimi K3: Open Frontier Intelligence](./paper/llm/model/kimi/kimi-k3/kimi-k3.md)
+      - [Kimi K3.1 Pro: Advancing Open Intelligence](./paper/llm/model/kimi/kimi-k3-1-pro/kimi-k3-1-pro.md)
     - **Qwen**
       - [Qwen2.5 Technical Report](./paper/llm/model/qwen/qwen2-5/qwen2-5.md)
       - [Qwen3 Technical Report](./paper/llm/model/qwen/qwen3/qwen3.md)
@@ -67,7 +70,13 @@ hide_table_of_contents: true
       - [Qwen3.5: Towards Native Multimodal Agents](./paper/llm/model/qwen/qwen3-5/qwen3-5.md)
       - [Qwen3.5-Omni Technical Report](./paper/llm/model/qwen/qwen3-5-omni/qwen3-5-omni.md)
       - [Qwen3.8-Max: A New Bar for Coding and Cowork](./paper/llm/model/qwen/qwen3-8-max/qwen3-8-max.md)
+      - [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](./paper/llm/model/qwen/qwen3-8-next/qwen3-8-next.md)
+      - [Qwen4-Max: Your New Teammate Has Arrived](./paper/llm/model/qwen/qwen4/qwen4.md)
     - **MiniMax**
+      - [MiniMax-01: Scaling Foundation Models with Lightning Attention](./paper/llm/model/minimax/minimax-01/minimax-01.md)
+      - [MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention](./paper/llm/model/minimax/minimax-m1/minimax-m1.md)
+      - [The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence](./paper/llm/model/minimax/minimax-m2/minimax-m2.md)
+      - [MiniMax Sparse Attention](./paper/llm/model/minimax/msa/msa.md)
       - [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](./paper/llm/model/minimax/minimax-m4/minimax-m4.md)
   - **系统**
     - **推理引擎**

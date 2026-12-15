@@ -32,6 +32,7 @@ index in `docs/index.md`; see `AGENTS.md` for the workflow of adding a paper.
 | 大模型 / 模型 / DeepSeek | [Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention](docs/paper/llm/model/deepseek/nsa/nsa.md) | [arXiv:2502.11089](https://arxiv.org/abs/2502.11089) |
 | 大模型 / 模型 / DeepSeek | [DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models](docs/paper/llm/model/deepseek/deepseek-v3-2/deepseek-v3-2.md) | [arXiv:2512.02556](https://arxiv.org/abs/2512.02556) |
 | 大模型 / 模型 / DeepSeek | [mHC: Manifold-Constrained Hyper-Connections](docs/paper/llm/model/deepseek/mhc/mhc.md) | [arXiv:2512.24880](https://arxiv.org/abs/2512.24880) |
+| 大模型 / 模型 / DeepSeek | [Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models](docs/paper/llm/model/deepseek/engram/engram.md) | [arXiv:2601.07372](https://arxiv.org/abs/2601.07372) |
 | 大模型 / 模型 / DeepSeek | [DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence](docs/paper/llm/model/deepseek/deepseek-v4/deepseek-v4.md) | [arXiv:2606.19348](https://arxiv.org/abs/2606.19348) |
 | 大模型 / 模型 / DeepSeek | [DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression](docs/paper/llm/model/deepseek/deepseek-v4-1-flash/deepseek-v4-1-flash.md) | [arXiv:2609.19969](https://arxiv.org/abs/2609.19969) |
 | 大模型 / 模型 / GLM | [GLM-130B: An Open Bilingual Pre-trained Model](docs/paper/llm/model/glm/glm-130b/glm-130b.md) | [arXiv:2210.02414](https://arxiv.org/abs/2210.02414) |
@@ -39,6 +40,7 @@ index in `docs/index.md`; see `AGENTS.md` for the workflow of adding a paper.
 | 大模型 / 模型 / GLM | [GLM-5: from Vibe Coding to Agentic Engineering](docs/paper/llm/model/glm/glm-5/glm-5.md) | [arXiv:2602.15763](https://arxiv.org/abs/2602.15763) |
 | 大模型 / 模型 / GLM | [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](docs/paper/llm/model/glm/indexcache/indexcache.md) | [arXiv:2603.12201](https://arxiv.org/abs/2603.12201) |
 | 大模型 / 模型 / GLM | [GLM-5.2: Built for Long-Horizon Tasks](docs/paper/llm/model/glm/glm-5-2/glm-5-2.md) | [官方博客](https://z.ai/blog/glm-5.2) |
+| 大模型 / 模型 / GLM | [GLM-5.3-Flash: Frontier Intelligence, Flash Cost](docs/paper/llm/model/glm/glm-5-3-flash/glm-5-3-flash.md) | [官方博客](https://z.ai/blog/glm-5.3-flash?lang=en) |
 | 大模型 / 模型 / Kimi | [Kimi k1.5: Scaling Reinforcement Learning with LLMs](docs/paper/llm/model/kimi/kimi-k1-5/kimi-k1-5.md) | [arXiv:2501.12599](https://arxiv.org/abs/2501.12599) |
 | 大模型 / 模型 / Kimi | [Muon is Scalable for LLM Training](docs/paper/llm/model/kimi/muon-scalable/muon-scalable.md) | [arXiv:2502.16982](https://arxiv.org/abs/2502.16982) |
 | 大模型 / 模型 / Kimi | [Kimi K2: Open Agentic Intelligence](docs/paper/llm/model/kimi/kimi-k2/kimi-k2.md) | [arXiv:2507.20534](https://arxiv.org/abs/2507.20534) |
@@ -46,6 +48,7 @@ index in `docs/index.md`; see `AGENTS.md` for the workflow of adding a paper.
 | 大模型 / 模型 / Kimi | [Kimi K2.5: Visual Agentic Intelligence](docs/paper/llm/model/kimi/kimi-k2-5/kimi-k2-5.md) | [arXiv:2602.02276](https://arxiv.org/abs/2602.02276) |
 | 大模型 / 模型 / Kimi | [Attention Residuals](docs/paper/llm/model/kimi/attention-residuals/attention-residuals.md) | [arXiv:2603.15031](https://arxiv.org/abs/2603.15031) |
 | 大模型 / 模型 / Kimi | [Kimi K3: Open Frontier Intelligence](docs/paper/llm/model/kimi/kimi-k3/kimi-k3.md) | [arXiv:2607.24653](https://arxiv.org/abs/2607.24653) |
+| 大模型 / 模型 / Kimi | [Kimi K3.1 Pro: Advancing Open Intelligence](docs/paper/llm/model/kimi/kimi-k3-1-pro/kimi-k3-1-pro.md) | [官方博客](https://www.kimi.ai/blog/kimi-k3-1-pro) |
 | 大模型 / 模型 / Qwen | [Qwen2.5 Technical Report](docs/paper/llm/model/qwen/qwen2-5/qwen2-5.md) | [arXiv:2412.15115](https://arxiv.org/abs/2412.15115) |
 | 大模型 / 模型 / Qwen | [Qwen3 Technical Report](docs/paper/llm/model/qwen/qwen3/qwen3.md) | [arXiv:2505.09388](https://arxiv.org/abs/2505.09388) |
 | 大模型 / 模型 / Qwen | [Gated Delta Networks: Improving Mamba2 with Delta Rule](docs/paper/llm/model/qwen/gated-deltanet/gated-deltanet.md) | [arXiv:2412.06464](https://arxiv.org/abs/2412.06464) |
@@ -54,6 +57,12 @@ index in `docs/index.md`; see `AGENTS.md` for the workflow of adding a paper.
 | 大模型 / 模型 / Qwen | [Qwen3.5: Towards Native Multimodal Agents](docs/paper/llm/model/qwen/qwen3-5/qwen3-5.md) | [官方博客](https://qwen.ai/blog?id=qwen3.5) |
 | 大模型 / 模型 / Qwen | [Qwen3.5-Omni Technical Report](docs/paper/llm/model/qwen/qwen3-5-omni/qwen3-5-omni.md) | [arXiv:2604.15804](https://arxiv.org/abs/2604.15804) |
 | 大模型 / 模型 / Qwen | [Qwen3.8-Max: A New Bar for Coding and Cowork](docs/paper/llm/model/qwen/qwen3-8-max/qwen3-8-max.md) | [官方博客](https://qwen.ai/blog?id=qwen3.8) |
+| 大模型 / 模型 / Qwen | [On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability](docs/paper/llm/model/qwen/qwen3-8-next/qwen3-8-next.md) | [arXiv:2608.30320](https://arxiv.org/abs/2608.30320) |
+| 大模型 / 模型 / Qwen | [Qwen4-Max: Your New Teammate Has Arrived](docs/paper/llm/model/qwen/qwen4/qwen4.md) | [官方博客](https://qwen.ai/blog?id=qwen4-max) |
+| 大模型 / 模型 / MiniMax | [MiniMax-01: Scaling Foundation Models with Lightning Attention](docs/paper/llm/model/minimax/minimax-01/minimax-01.md) | [arXiv:2501.08313](https://arxiv.org/abs/2501.08313) |
+| 大模型 / 模型 / MiniMax | [MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention](docs/paper/llm/model/minimax/minimax-m1/minimax-m1.md) | [arXiv:2506.13585](https://arxiv.org/abs/2506.13585) |
+| 大模型 / 模型 / MiniMax | [The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence](docs/paper/llm/model/minimax/minimax-m2/minimax-m2.md) | [arXiv:2605.26494](https://arxiv.org/abs/2605.26494) |
+| 大模型 / 模型 / MiniMax | [MiniMax Sparse Attention](docs/paper/llm/model/minimax/msa/msa.md) | [arXiv:2606.13392](https://arxiv.org/abs/2606.13392) |
 | 大模型 / 模型 / MiniMax | [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](docs/paper/llm/model/minimax/minimax-m4/minimax-m4.md) | [技术报告（GitHub）](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf) |
 | 大模型 / 系统 / 推理引擎 | [Efficiently Scaling Transformer Inference](docs/paper/llm/infra/engine/transformer-inference-google/transformer-inference-google.md) | [arXiv:2211.05102](https://arxiv.org/abs/2211.05102) |
 | 大模型 / 系统 / 推理引擎 | [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](docs/paper/llm/infra/engine/flashattention-stanford/flashattention-stanford.md) | [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) |

@@ -1,6 +1,6 @@
 ---
 sidebar_label: "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
-sidebar_position: 1
+sidebar_position: 5
 ---
 
 # MiniMax-M4: Scaling Model Intelligence Under Compute Constraints
