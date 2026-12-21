@@ -1,0 +1,8 @@
+{
+  "label": "技术博客",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "面向前沿系统、架构与工程实践的技术专题总结"
+  }
+}
