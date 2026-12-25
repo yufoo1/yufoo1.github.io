@@ -16,6 +16,9 @@ hide_table_of_contents: true
   - **模型**
     - **视觉-语言-导航模型**
       - [StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling](./paper/embodied-ai/model/vln/streamvln/streamvln.md)
+    - **视觉-语言-动作模型**
+      - [π1: Action-native pre-training for long-horizon reasoning and dexterous control](./paper/embodied-ai/model/vla/pi1-pi/pi1-pi.md)
+      - [GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation](./paper/embodied-ai/model/vla/groot2-nvidia/groot2-nvidia.md)
   - **算法**
     - **强化学习**
       - [Self-Improving Vision-Language-Action Models with Data Generation via Residual RL](./paper/embodied-ai/algo/rl/pld-nvidia/pld-nvidia.md)
@@ -52,6 +55,7 @@ hide_table_of_contents: true
       - [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](./paper/llm/model/glm/indexcache/indexcache.md)
       - [GLM-5.2: Built for Long-Horizon Tasks](./paper/llm/model/glm/glm-5-2/glm-5-2.md)
       - [GLM-5.3-Flash: Frontier Intelligence, Flash Cost](./paper/llm/model/glm/glm-5-3-flash/glm-5-3-flash.md)
+      - [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](./paper/llm/model/glm/glm-5-4/glm-5-4.md)
     - **Kimi**
       - [Kimi k1.5: Scaling Reinforcement Learning with LLMs](./paper/llm/model/kimi/kimi-k1-5/kimi-k1-5.md)
       - [Muon is Scalable for LLM Training](./paper/llm/model/kimi/muon-scalable/muon-scalable.md)
@@ -77,7 +81,10 @@ hide_table_of_contents: true
       - [MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention](./paper/llm/model/minimax/minimax-m1/minimax-m1.md)
       - [The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence](./paper/llm/model/minimax/minimax-m2/minimax-m2.md)
       - [MiniMax Sparse Attention](./paper/llm/model/minimax/msa/msa.md)
+      - [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](./paper/llm/model/minimax/msa2/msa2.md)
       - [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](./paper/llm/model/minimax/minimax-m4/minimax-m4.md)
+    - **NVIDIA**
+      - [Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval](./paper/llm/model/nvidia/nemotron-3-5-embed-rerank/nemotron-3-5-embed-rerank.md)
   - **系统**
     - **推理引擎**
       - [Efficiently Scaling Transformer Inference](./paper/llm/infra/engine/transformer-inference-google/transformer-inference-google.md)
@@ -118,4 +125,8 @@ hide_table_of_contents: true
       - [DistRS: Disaggregated Reward Service for RLVR with Batch-Level Constraint](./paper/llm/infra/rl/distrs-pku/distrs-pku.md)
       - [Heddle: A Distributed Orchestration System for Agentic RL Rollout](./paper/llm/infra/rl/heddle-pku/heddle-pku.md)
       - [ReLibra: Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning](./paper/llm/infra/rl/relibra-pku/relibra-pku.md)
+      - [Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](./paper/llm/infra/rl/tree-msa-minimax/tree-msa-minimax.md)
+  - **算法**
+    - **强化学习**
+      - [Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement](./paper/llm/algo/rl/sleep-time-training-stepfun/sleep-time-training-stepfun.md)
 <!-- paper-index:end -->

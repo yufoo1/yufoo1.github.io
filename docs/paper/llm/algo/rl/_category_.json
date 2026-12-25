@@ -1,0 +1,8 @@
+{
+  "label": "强化学习",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "大模型强化学习与持续学习算法论文导读"
+  }
+}

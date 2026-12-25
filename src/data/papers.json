@@ -1,73 +1,74 @@
 {
   "groups": [
     {
-      "label": "大模型 · 模型",
-      "count": 40,
+      "label": "大模型",
+      "count": 78,
       "subGroups": [
         {
-          "label": "DeepSeek",
+          "label": "模型 · DeepSeek",
           "count": 11
         },
         {
-          "label": "GLM",
-          "count": 6
-        },
-        {
-          "label": "Kimi",
-          "count": 8
-        },
-        {
-          "label": "Qwen",
-          "count": 10
-        },
-        {
-          "label": "MiniMax",
-          "count": 5
-        }
-      ]
-    },
-    {
-      "label": "大模型 · 系统",
-      "count": 33,
-      "subGroups": [
-        {
-          "label": "推理引擎",
-          "count": 6
-        },
-        {
-          "label": "调度",
+          "label": "模型 · GLM",
           "count": 7
         },
         {
-          "label": "PD 分离",
-          "count": 5
-        },
-        {
-          "label": "长上下文并行",
+          "label": "模型 · Kimi",
           "count": 8
         },
         {
-          "label": "MoE 部署",
+          "label": "模型 · Qwen",
+          "count": 10
+        },
+        {
+          "label": "模型 · MiniMax",
+          "count": 6
+        },
+        {
+          "label": "模型 · NVIDIA",
+          "count": 1
+        },
+        {
+          "label": "系统 · 推理引擎",
+          "count": 6
+        },
+        {
+          "label": "系统 · 调度",
+          "count": 7
+        },
+        {
+          "label": "系统 · PD 分离",
+          "count": 5
+        },
+        {
+          "label": "系统 · 长上下文并行",
+          "count": 8
+        },
+        {
+          "label": "系统 · MoE 部署",
           "count": 2
         },
         {
-          "label": "强化学习",
-          "count": 5
+          "label": "系统 · 强化学习",
+          "count": 6
+        },
+        {
+          "label": "算法 · 强化学习",
+          "count": 1
         }
       ]
     },
     {
-      "label": "系统 · 形式化验证",
-      "count": 6,
-      "subGroups": []
-    },
-    {
       "label": "具身智能",
-      "count": 4,
+      "count": 6,
       "subGroups": [
         {
           "label": "模型 · 视觉-语言-导航模型",
           "count": 1
+        },
+        {
+          "label": "模型 · 视觉-语言-动作模型",
+          "count": 2
         },
         {
           "label": "算法 · 强化学习",
@@ -78,6 +79,11 @@
           "count": 2
         }
       ]
+    },
+    {
+      "label": "系统 · 形式化验证",
+      "count": 6,
+      "subGroups": []
     }
   ],
   "papers": [
@@ -93,8 +99,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "ACL '24",
       "venueType": "ACL",
       "year": 2024,
@@ -126,8 +132,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "技术报告 '24",
       "venueType": "技术报告",
       "year": 2024,
@@ -153,8 +159,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "技术报告 '24",
       "venueType": "技术报告",
       "year": 2024,
@@ -180,8 +186,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "ISCA '25",
       "venueType": "ISCA",
       "year": 2025,
@@ -207,8 +213,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "Nature '25",
       "venueType": "Nature",
       "year": 2025,
@@ -234,8 +240,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "ACL '25",
       "venueType": "ACL",
       "year": 2025,
@@ -265,8 +271,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "技术报告 '25",
       "venueType": "技术报告",
       "year": 2025,
@@ -292,8 +298,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "arXiv '25",
       "venueType": "arXiv",
       "year": 2025,
@@ -319,8 +325,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "arXiv '26",
       "venueType": "arXiv",
       "year": 2026,
@@ -348,8 +354,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "技术报告 '26",
       "venueType": "技术报告",
       "year": 2026,
@@ -375,8 +381,8 @@
         "模型",
         "DeepSeek"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "DeepSeek",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · DeepSeek",
       "venue": "技术报告 '26",
       "venueType": "技术报告",
       "year": 2026,
@@ -402,8 +408,8 @@
         "模型",
         "GLM"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "GLM",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · GLM",
       "venue": "ICLR '23",
       "venueType": "ICLR",
       "year": 2023,
@@ -431,8 +437,8 @@
         "模型",
         "GLM"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "GLM",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · GLM",
       "venue": "技术报告 '25",
       "venueType": "技术报告",
       "year": 2025,
@@ -460,8 +466,8 @@
         "模型",
         "GLM"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "GLM",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · GLM",
       "venue": "技术报告 '26",
       "venueType": "技术报告",
       "year": 2026,
@@ -489,8 +495,8 @@
         "模型",
         "GLM"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "GLM",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · GLM",
       "venue": "arXiv '26",
       "venueType": "arXiv",
       "year": 2026,
@@ -518,8 +524,8 @@
         "模型",
         "GLM"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "GLM",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · GLM",
       "venue": "官方博客",
       "venueType": "官方博客",
       "year": null,
@@ -545,8 +551,8 @@
         "模型",
         "GLM"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "GLM",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · GLM",
       "venue": "官方博客 '26",
       "venueType": "官方博客",
       "year": 2026,
@@ -562,6 +568,33 @@
     },
     {
       "order": 17,
+      "id": "llm/model/glm/glm-5-4",
+      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "shortName": "GLM-5.4",
+      "subtitle": "Toward Generalized Coding with Our First Loop Transformer",
+      "url": "/docs/paper/llm/model/glm/glm-5-4",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "GLM"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · GLM",
+      "venue": "官方博客 '26",
+      "venueType": "官方博客",
+      "year": 2026,
+      "sourceUrl": "https://z.ai/blog/glm-5.4",
+      "sourceLabel": "官方博客",
+      "authors": "Z.ai",
+      "institutions": [
+        "智谱"
+      ],
+      "rawInstitutions": [
+        "智谱"
+      ]
+    },
+    {
+      "order": 18,
       "id": "llm/model/kimi/kimi-k1-5",
       "title": "Kimi k1.5: Scaling Reinforcement Learning with LLMs",
       "shortName": "Kimi k1.5",
@@ -572,8 +605,8 @@
         "模型",
         "Kimi"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Kimi",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Kimi",
       "venue": "技术报告 '25",
       "venueType": "技术报告",
       "year": 2025,
@@ -588,7 +621,7 @@
       ]
     },
     {
-      "order": 18,
+      "order": 19,
       "id": "llm/model/kimi/muon-scalable",
       "title": "Muon is Scalable for LLM Training",
       "shortName": "Muon is Scalable for LLM Training",
@@ -599,8 +632,8 @@
         "模型",
         "Kimi"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Kimi",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Kimi",
       "venue": "arXiv '25",
       "venueType": "arXiv",
       "year": 2025,
@@ -617,7 +650,7 @@
       ]
     },
     {
-      "order": 19,
+      "order": 20,
       "id": "llm/model/kimi/kimi-k2",
       "title": "Kimi K2: Open Agentic Intelligence",
       "shortName": "Kimi K2",
@@ -628,8 +661,8 @@
         "模型",
         "Kimi"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Kimi",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Kimi",
       "venue": "技术报告 '25",
       "venueType": "技术报告",
       "year": 2025,
@@ -644,7 +677,7 @@
       ]
     },
     {
-      "order": 20,
+      "order": 21,
       "id": "llm/model/kimi/kimi-linear",
       "title": "Kimi Linear: An Expressive, Efficient Attention Architecture",
       "shortName": "Kimi Linear",
@@ -655,8 +688,8 @@
         "模型",
         "Kimi"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Kimi",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Kimi",
       "venue": "技术报告 '25",
       "venueType": "技术报告",
       "year": 2025,
@@ -671,7 +704,7 @@
       ]
     },
     {
-      "order": 21,
+      "order": 22,
       "id": "llm/model/kimi/kimi-k2-5",
       "title": "Kimi K2.5: Visual Agentic Intelligence",
       "shortName": "Kimi K2.5",
@@ -682,8 +715,8 @@
         "模型",
         "Kimi"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Kimi",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Kimi",
       "venue": "技术报告 '26",
       "venueType": "技术报告",
       "year": 2026,
@@ -698,7 +731,7 @@
       ]
     },
     {
-      "order": 22,
+      "order": 23,
       "id": "llm/model/kimi/attention-residuals",
       "title": "Attention Residuals",
       "shortName": "Attention Residuals",
@@ -709,8 +742,8 @@
         "模型",
         "Kimi"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Kimi",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Kimi",
       "venue": "技术报告 '26",
       "venueType": "技术报告",
       "year": 2026,
@@ -725,7 +758,7 @@
       ]
     },
     {
-      "order": 23,
+      "order": 24,
       "id": "llm/model/kimi/kimi-k3",
       "title": "Kimi K3: Open Frontier Intelligence",
       "shortName": "Kimi K3",
@@ -736,8 +769,8 @@
         "模型",
         "Kimi"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Kimi",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Kimi",
       "venue": "技术报告 '26",
       "venueType": "技术报告",
       "year": 2026,
@@ -752,7 +785,7 @@
       ]
     },
     {
-      "order": 24,
+      "order": 25,
       "id": "llm/model/kimi/kimi-k3-1-pro",
       "title": "Kimi K3.1 Pro: Advancing Open Intelligence",
       "shortName": "Kimi K3.1 Pro",
@@ -763,8 +796,8 @@
         "模型",
         "Kimi"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Kimi",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Kimi",
       "venue": "官方博客 '26",
       "venueType": "官方博客",
       "year": 2026,
@@ -779,7 +812,7 @@
       ]
     },
     {
-      "order": 25,
+      "order": 26,
       "id": "llm/model/qwen/qwen2-5",
       "title": "Qwen2.5 Technical Report",
       "shortName": "Qwen2.5 Technical Report",
@@ -790,8 +823,8 @@
         "模型",
         "Qwen"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Qwen",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Qwen",
       "venue": "技术报告 '24",
       "venueType": "技术报告",
       "year": 2024,
@@ -806,7 +839,7 @@
       ]
     },
     {
-      "order": 26,
+      "order": 27,
       "id": "llm/model/qwen/qwen3",
       "title": "Qwen3 Technical Report",
       "shortName": "Qwen3 Technical Report",
@@ -817,8 +850,8 @@
         "模型",
         "Qwen"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Qwen",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Qwen",
       "venue": "技术报告 '25",
       "venueType": "技术报告",
       "year": 2025,
@@ -833,7 +866,7 @@
       ]
     },
     {
-      "order": 27,
+      "order": 28,
       "id": "llm/model/qwen/gated-deltanet",
       "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
       "shortName": "Gated Delta Networks",
@@ -844,8 +877,8 @@
         "模型",
         "Qwen"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Qwen",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Qwen",
       "venue": "ICLR '25",
       "venueType": "ICLR",
       "year": 2025,
@@ -862,7 +895,7 @@
       ]
     },
     {
-      "order": 28,
+      "order": 29,
       "id": "llm/model/qwen/gated-attention",
       "title": "Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free",
       "shortName": "Gated Attention for Large Language Models",
@@ -873,8 +906,8 @@
         "模型",
         "Qwen"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Qwen",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Qwen",
       "venue": "NeurIPS '25",
       "venueType": "NeurIPS",
       "year": 2025,
@@ -897,7 +930,7 @@
       ]
     },
     {
-      "order": 29,
+      "order": 30,
       "id": "llm/model/qwen/qwen3-next",
       "title": "Qwen3-Next: Towards Ultimate Training & Inference Efficiency",
       "shortName": "Qwen3-Next",
@@ -908,8 +941,8 @@
         "模型",
         "Qwen"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Qwen",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Qwen",
       "venue": "官方博客",
       "venueType": "官方博客",
       "year": null,
@@ -924,7 +957,7 @@
       ]
     },
     {
-      "order": 30,
+      "order": 31,
       "id": "llm/model/qwen/qwen3-5",
       "title": "Qwen3.5: Towards Native Multimodal Agents",
       "shortName": "Qwen3.5",
@@ -935,8 +968,8 @@
         "模型",
         "Qwen"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Qwen",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Qwen",
       "venue": "官方博客",
       "venueType": "官方博客",
       "year": null,
@@ -951,7 +984,7 @@
       ]
     },
     {
-      "order": 31,
+      "order": 32,
       "id": "llm/model/qwen/qwen3-5-omni",
       "title": "Qwen3.5-Omni Technical Report",
       "shortName": "Qwen3.5-Omni Technical Report",
@@ -962,8 +995,8 @@
         "模型",
         "Qwen"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Qwen",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Qwen",
       "venue": "技术报告 '26",
       "venueType": "技术报告",
       "year": 2026,
@@ -978,7 +1011,7 @@
       ]
     },
     {
-      "order": 32,
+      "order": 33,
       "id": "llm/model/qwen/qwen3-8-max",
       "title": "Qwen3.8-Max: A New Bar for Coding and Cowork",
       "shortName": "Qwen3.8-Max",
@@ -989,8 +1022,8 @@
         "模型",
         "Qwen"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Qwen",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Qwen",
       "venue": "官方博客",
       "venueType": "官方博客",
       "year": null,
@@ -1005,7 +1038,7 @@
       ]
     },
     {
-      "order": 33,
+      "order": 34,
       "id": "llm/model/qwen/qwen3-8-next",
       "title": "On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability",
       "shortName": "On the Design of Qwen3.8-Next Architecture",
@@ -1016,8 +1049,8 @@
         "模型",
         "Qwen"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Qwen",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Qwen",
       "venue": "技术报告 '26",
       "venueType": "技术报告",
       "year": 2026,
@@ -1032,7 +1065,7 @@
       ]
     },
     {
-      "order": 34,
+      "order": 35,
       "id": "llm/model/qwen/qwen4",
       "title": "Qwen4-Max: Your New Teammate Has Arrived",
       "shortName": "Qwen4-Max",
@@ -1043,8 +1076,8 @@
         "模型",
         "Qwen"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "Qwen",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · Qwen",
       "venue": "官方博客 '26",
       "venueType": "官方博客",
       "year": 2026,
@@ -1059,7 +1092,7 @@
       ]
     },
     {
-      "order": 35,
+      "order": 36,
       "id": "llm/model/minimax/minimax-01",
       "title": "MiniMax-01: Scaling Foundation Models with Lightning Attention",
       "shortName": "MiniMax-01",
@@ -1070,8 +1103,8 @@
         "模型",
         "MiniMax"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "MiniMax",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · MiniMax",
       "venue": "技术报告 '25",
       "venueType": "技术报告",
       "year": 2025,
@@ -1086,7 +1119,7 @@
       ]
     },
     {
-      "order": 36,
+      "order": 37,
       "id": "llm/model/minimax/minimax-m1",
       "title": "MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention",
       "shortName": "MiniMax-M1",
@@ -1097,8 +1130,8 @@
         "模型",
         "MiniMax"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "MiniMax",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · MiniMax",
       "venue": "技术报告 '25",
       "venueType": "技术报告",
       "year": 2025,
@@ -1113,7 +1146,7 @@
       ]
     },
     {
-      "order": 37,
+      "order": 38,
       "id": "llm/model/minimax/minimax-m2",
       "title": "The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence",
       "shortName": "The MiniMax-M2 Series",
@@ -1124,8 +1157,8 @@
         "模型",
         "MiniMax"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "MiniMax",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · MiniMax",
       "venue": "技术报告 '26",
       "venueType": "技术报告",
       "year": 2026,
@@ -1140,7 +1173,7 @@
       ]
     },
     {
-      "order": 38,
+      "order": 39,
       "id": "llm/model/minimax/msa",
       "title": "MiniMax Sparse Attention",
       "shortName": "MiniMax Sparse Attention",
@@ -1151,8 +1184,8 @@
         "模型",
         "MiniMax"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "MiniMax",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · MiniMax",
       "venue": "arXiv '26",
       "venueType": "arXiv",
       "year": 2026,
@@ -1171,7 +1204,40 @@
       ]
     },
     {
-      "order": 39,
+      "order": 40,
+      "id": "llm/model/minimax/msa2",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "shortName": "MiniMax Sparse Attention 2",
+      "subtitle": "Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "url": "/docs/paper/llm/model/minimax/msa2",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "MiniMax"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · MiniMax",
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2612.07395",
+      "sourceLabel": "arXiv:2612.07395",
+      "authors": "Xunhao Lai, Vito Zhang, Yufeng Yang, Pengyu Zhao 等",
+      "institutions": [
+        "MiniMax",
+        "北京大学",
+        "浙江大学",
+        "清华大学"
+      ],
+      "rawInstitutions": [
+        "MiniMax",
+        "北京大学",
+        "浙江大学",
+        "清华大学"
+      ]
+    },
+    {
+      "order": 41,
       "id": "llm/model/minimax/minimax-m4",
       "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
       "shortName": "MiniMax-M4",
@@ -1182,8 +1248,8 @@
         "模型",
         "MiniMax"
       ],
-      "primaryGroup": "大模型 · 模型",
-      "subGroup": "MiniMax",
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · MiniMax",
       "venue": "技术报告",
       "venueType": "技术报告",
       "year": null,
@@ -1198,7 +1264,34 @@
       ]
     },
     {
-      "order": 40,
+      "order": 42,
+      "id": "llm/model/nvidia/nemotron-3-5-embed-rerank",
+      "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+      "shortName": "Nemotron 3.5 Embed and Rerank",
+      "subtitle": "Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+      "url": "/docs/paper/llm/model/nvidia/nemotron-3-5-embed-rerank",
+      "categoryPath": [
+        "大模型",
+        "模型",
+        "NVIDIA"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "模型 · NVIDIA",
+      "venue": "技术报告 '26",
+      "venueType": "技术报告",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2612.02850",
+      "sourceLabel": "arXiv:2612.02850",
+      "authors": "Yauhen Babakhin, Jiarui Cai, Ronay Ak, Even Oldridge 等",
+      "institutions": [
+        "NVIDIA"
+      ],
+      "rawInstitutions": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "order": 43,
       "id": "llm/infra/engine/transformer-inference-google",
       "title": "Efficiently Scaling Transformer Inference",
       "shortName": "Efficiently Scaling Transformer Inference",
@@ -1209,8 +1302,8 @@
         "系统",
         "推理引擎"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "推理引擎",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 推理引擎",
       "venue": "MLSys '23",
       "venueType": "MLSys",
       "year": 2023,
@@ -1225,7 +1318,7 @@
       ]
     },
     {
-      "order": 41,
+      "order": 44,
       "id": "llm/infra/engine/flashattention-stanford",
       "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
       "shortName": "FlashAttention",
@@ -1236,8 +1329,8 @@
         "系统",
         "推理引擎"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "推理引擎",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 推理引擎",
       "venue": "NeurIPS '22",
       "venueType": "NeurIPS",
       "year": 2022,
@@ -1254,7 +1347,7 @@
       ]
     },
     {
-      "order": 42,
+      "order": 45,
       "id": "llm/infra/engine/orca-snu",
       "title": "Orca: A Distributed Serving System for Transformer-Based Generative Models",
       "shortName": "Orca",
@@ -1265,8 +1358,8 @@
         "系统",
         "推理引擎"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "推理引擎",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 推理引擎",
       "venue": "OSDI '22",
       "venueType": "OSDI",
       "year": 2022,
@@ -1283,7 +1376,7 @@
       ]
     },
     {
-      "order": 43,
+      "order": 46,
       "id": "llm/infra/engine/vllm-berkeley",
       "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
       "shortName": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
@@ -1294,8 +1387,8 @@
         "系统",
         "推理引擎"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "推理引擎",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 推理引擎",
       "venue": "SOSP '23",
       "venueType": "SOSP",
       "year": 2023,
@@ -1316,7 +1409,7 @@
       ]
     },
     {
-      "order": 44,
+      "order": 47,
       "id": "llm/infra/engine/sglang-berkeley",
       "title": "SGLang: Efficient Execution of Structured Language Model Programs",
       "shortName": "SGLang",
@@ -1327,8 +1420,8 @@
         "系统",
         "推理引擎"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "推理引擎",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 推理引擎",
       "venue": "NeurIPS '24",
       "venueType": "NeurIPS",
       "year": 2024,
@@ -1351,7 +1444,7 @@
       ]
     },
     {
-      "order": 45,
+      "order": 48,
       "id": "llm/infra/engine/flashinfer-uw",
       "title": "FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving",
       "shortName": "FlashInfer",
@@ -1362,8 +1455,8 @@
         "系统",
         "推理引擎"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "推理引擎",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 推理引擎",
       "venue": "MLSys '25",
       "venueType": "MLSys",
       "year": 2025,
@@ -1386,7 +1479,7 @@
       ]
     },
     {
-      "order": 46,
+      "order": 49,
       "id": "llm/infra/scheduling/fastserve-pku",
       "title": "FastServe: Iteration-Level Preemptive Scheduling for Large Language Model Inference",
       "shortName": "FastServe",
@@ -1397,8 +1490,8 @@
         "系统",
         "调度"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "调度",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 调度",
       "venue": "NSDI '26",
       "venueType": "NSDI",
       "year": 2026,
@@ -1413,7 +1506,7 @@
       ]
     },
     {
-      "order": 47,
+      "order": 50,
       "id": "llm/infra/scheduling/sarathi-microsoft",
       "title": "SARATHI: Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills",
       "shortName": "SARATHI",
@@ -1424,8 +1517,8 @@
         "系统",
         "调度"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "调度",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 调度",
       "venue": "arXiv '23",
       "venueType": "arXiv",
       "year": 2023,
@@ -1442,7 +1535,7 @@
       ]
     },
     {
-      "order": 48,
+      "order": 51,
       "id": "llm/infra/scheduling/sarathi-serve-microsoft",
       "title": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
       "shortName": "Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve",
@@ -1453,8 +1546,8 @@
         "系统",
         "调度"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "调度",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 调度",
       "venue": "OSDI '24",
       "venueType": "OSDI",
       "year": 2024,
@@ -1471,7 +1564,7 @@
       ]
     },
     {
-      "order": 49,
+      "order": 52,
       "id": "llm/infra/scheduling/deepspeed-fastgen-microsoft",
       "title": "DeepSpeed-FastGen: High-throughput Text Generation for LLMs via MII and DeepSpeed-Inference",
       "shortName": "DeepSpeed-FastGen",
@@ -1482,8 +1575,8 @@
         "系统",
         "调度"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "调度",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 调度",
       "venue": "arXiv '24",
       "venueType": "arXiv",
       "year": 2024,
@@ -1498,7 +1591,7 @@
       ]
     },
     {
-      "order": 50,
+      "order": 53,
       "id": "llm/infra/scheduling/llumnix-alibaba",
       "title": "Llumnix: Dynamic Scheduling for Large Language Model Serving",
       "shortName": "Llumnix",
@@ -1509,8 +1602,8 @@
         "系统",
         "调度"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "调度",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 调度",
       "venue": "OSDI '24",
       "venueType": "OSDI",
       "year": 2024,
@@ -1525,7 +1618,7 @@
       ]
     },
     {
-      "order": 51,
+      "order": 54,
       "id": "llm/infra/scheduling/alpaserve-berkeley",
       "title": "AlpaServe: Statistical Multiplexing with Model Parallelism for Deep Learning Serving",
       "shortName": "AlpaServe",
@@ -1536,8 +1629,8 @@
         "系统",
         "调度"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "调度",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 调度",
       "venue": "OSDI '23",
       "venueType": "OSDI",
       "year": 2023,
@@ -1562,7 +1655,7 @@
       ]
     },
     {
-      "order": 52,
+      "order": 55,
       "id": "llm/infra/scheduling/dlora-pku",
       "title": "dLoRA: Dynamically Orchestrating Requests and Adapters for LoRA LLM Serving",
       "shortName": "dLoRA",
@@ -1573,8 +1666,8 @@
         "系统",
         "调度"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "调度",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 调度",
       "venue": "OSDI '24",
       "venueType": "OSDI",
       "year": 2024,
@@ -1591,7 +1684,7 @@
       ]
     },
     {
-      "order": 53,
+      "order": 56,
       "id": "llm/infra/disaggregation/splitwise-microsoft",
       "title": "Splitwise: Efficient Generative LLM Inference Using Phase Splitting",
       "shortName": "Splitwise",
@@ -1602,8 +1695,8 @@
         "系统",
         "PD 分离"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "PD 分离",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · PD 分离",
       "venue": "ISCA '24",
       "venueType": "ISCA",
       "year": 2024,
@@ -1620,7 +1713,7 @@
       ]
     },
     {
-      "order": 54,
+      "order": 57,
       "id": "llm/infra/disaggregation/distserve-pku",
       "title": "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving",
       "shortName": "DistServe",
@@ -1631,8 +1724,8 @@
         "系统",
         "PD 分离"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "PD 分离",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · PD 分离",
       "venue": "OSDI '24",
       "venueType": "OSDI",
       "year": 2024,
@@ -1651,7 +1744,7 @@
       ]
     },
     {
-      "order": 55,
+      "order": 58,
       "id": "llm/infra/disaggregation/tetriinfer-huawei",
       "title": "Inference without Interference: Disaggregate LLM Inference for Mixed Downstream Workloads",
       "shortName": "Inference without Interference",
@@ -1662,8 +1755,8 @@
         "系统",
         "PD 分离"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "PD 分离",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · PD 分离",
       "venue": "arXiv '24",
       "venueType": "arXiv",
       "year": 2024,
@@ -1682,7 +1775,7 @@
       ]
     },
     {
-      "order": 56,
+      "order": 59,
       "id": "llm/infra/disaggregation/mooncake-moonshot",
       "title": "Mooncake: Trading More Storage for Less Computation — A KVCache-centric Architecture for Serving LLM Chatbot",
       "shortName": "Mooncake",
@@ -1693,8 +1786,8 @@
         "系统",
         "PD 分离"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "PD 分离",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · PD 分离",
       "venue": "FAST '25",
       "venueType": "FAST",
       "year": 2025,
@@ -1711,7 +1804,7 @@
       ]
     },
     {
-      "order": 57,
+      "order": 60,
       "id": "llm/infra/disaggregation/dualpath-deepseek",
       "title": "DualPath: Accelerating Agentic LLM Inference by Harvesting Disaggregated KV-Cache Storage I/O",
       "shortName": "DualPath",
@@ -1722,8 +1815,8 @@
         "系统",
         "PD 分离"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "PD 分离",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · PD 分离",
       "venue": "SIGCOMM '26",
       "venueType": "SIGCOMM",
       "year": 2026,
@@ -1742,7 +1835,7 @@
       ]
     },
     {
-      "order": 58,
+      "order": 61,
       "id": "llm/infra/context-parallel/ring-attention-berkeley",
       "title": "Ring Attention with Blockwise Transformers for Near-Infinite Context",
       "shortName": "Ring Attention with Blockwise Transformers for Near-Infinite Context",
@@ -1753,8 +1846,8 @@
         "系统",
         "长上下文并行"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "长上下文并行",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 长上下文并行",
       "venue": "ICLR '24",
       "venueType": "ICLR",
       "year": 2024,
@@ -1769,7 +1862,7 @@
       ]
     },
     {
-      "order": 59,
+      "order": 62,
       "id": "llm/infra/context-parallel/striped-attention-mit",
       "title": "Striped Attention: Faster Ring Attention for Causal Transformers",
       "shortName": "Striped Attention",
@@ -1780,8 +1873,8 @@
         "系统",
         "长上下文并行"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "长上下文并行",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 长上下文并行",
       "venue": "arXiv '23",
       "venueType": "arXiv",
       "year": 2023,
@@ -1799,7 +1892,7 @@
       ]
     },
     {
-      "order": 60,
+      "order": 63,
       "id": "llm/infra/context-parallel/deepspeed-ulysses-microsoft",
       "title": "DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models",
       "shortName": "DeepSpeed Ulysses",
@@ -1810,8 +1903,8 @@
         "系统",
         "长上下文并行"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "长上下文并行",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 长上下文并行",
       "venue": "PODC '24",
       "venueType": "PODC",
       "year": 2024,
@@ -1826,7 +1919,7 @@
       ]
     },
     {
-      "order": 61,
+      "order": 64,
       "id": "llm/infra/context-parallel/context-parallelism-meta",
       "title": "Context Parallelism for Scalable Million-Token Inference",
       "shortName": "Context Parallelism for Scalable Million-Token Inference",
@@ -1837,8 +1930,8 @@
         "系统",
         "长上下文并行"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "长上下文并行",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 长上下文并行",
       "venue": "MLSys '25",
       "venueType": "MLSys",
       "year": 2025,
@@ -1853,7 +1946,7 @@
       ]
     },
     {
-      "order": 62,
+      "order": 65,
       "id": "llm/infra/context-parallel/loongserve-pku",
       "title": "LoongServe: Efficiently Serving Long-Context Large Language Models with Elastic Sequence Parallelism",
       "shortName": "LoongServe",
@@ -1864,8 +1957,8 @@
         "系统",
         "长上下文并行"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "长上下文并行",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 长上下文并行",
       "venue": "SOSP '24",
       "venueType": "SOSP",
       "year": 2024,
@@ -1882,7 +1975,7 @@
       ]
     },
     {
-      "order": 63,
+      "order": 66,
       "id": "llm/infra/context-parallel/medha-gatech",
       "title": "No Request Left Behind: Tackling Heterogeneity in Long-Context LLM Inference with Medha",
       "shortName": "No Request Left Behind",
@@ -1893,8 +1986,8 @@
         "系统",
         "长上下文并行"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "长上下文并行",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 长上下文并行",
       "venue": "arXiv '24",
       "venueType": "arXiv",
       "year": 2024,
@@ -1913,7 +2006,7 @@
       ]
     },
     {
-      "order": 64,
+      "order": 67,
       "id": "llm/infra/context-parallel/helix-nvidia",
       "title": "Helix Parallelism: Rethinking Sharding Strategies for Interactive Multi-Million-Token LLM Decoding",
       "shortName": "Helix Parallelism",
@@ -1924,8 +2017,8 @@
         "系统",
         "长上下文并行"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "长上下文并行",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 长上下文并行",
       "venue": "arXiv '25",
       "venueType": "arXiv",
       "year": 2025,
@@ -1940,7 +2033,7 @@
       ]
     },
     {
-      "order": 65,
+      "order": 68,
       "id": "llm/infra/context-parallel/tokenlake-pku",
       "title": "TokenLake: A Unified Segment-level Prefix Cache Pool for Fine-grained Elastic Long-Context LLM Serving",
       "shortName": "TokenLake",
@@ -1951,8 +2044,8 @@
         "系统",
         "长上下文并行"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "长上下文并行",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 长上下文并行",
       "venue": "arXiv '25",
       "venueType": "arXiv",
       "year": 2025,
@@ -1969,7 +2062,7 @@
       ]
     },
     {
-      "order": 66,
+      "order": 69,
       "id": "llm/infra/moe/megascale-infer-bytedance",
       "title": "MegaScale-Infer: Efficient Mixture-of-Experts Model Serving with Disaggregated Expert Parallelism",
       "shortName": "MegaScale-Infer",
@@ -1980,8 +2073,8 @@
         "系统",
         "MoE 部署"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "MoE 部署",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · MoE 部署",
       "venue": "SIGCOMM '25",
       "venueType": "SIGCOMM",
       "year": 2025,
@@ -1998,7 +2091,7 @@
       ]
     },
     {
-      "order": 67,
+      "order": 70,
       "id": "llm/infra/moe/ultraep-pku",
       "title": "UltraEP: Unleash MoE Training and Inference on Rack-Scale Nodes with Near-Optimal Load Balancing",
       "shortName": "UltraEP",
@@ -2009,8 +2102,8 @@
         "系统",
         "MoE 部署"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "MoE 部署",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · MoE 部署",
       "venue": "arXiv '26",
       "venueType": "arXiv",
       "year": 2026,
@@ -2031,7 +2124,7 @@
       ]
     },
     {
-      "order": 68,
+      "order": 71,
       "id": "llm/infra/rl/rlhfuse-pku",
       "title": "Optimizing RLHF Training for Large Language Models with Stage Fusion",
       "shortName": "Optimizing RLHF Training for Large Language Models with Stage Fusion",
@@ -2042,8 +2135,8 @@
         "系统",
         "强化学习"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "强化学习",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
       "venue": "NSDI '25",
       "venueType": "NSDI",
       "year": 2025,
@@ -2060,7 +2153,7 @@
       ]
     },
     {
-      "order": 69,
+      "order": 72,
       "id": "llm/infra/rl/streamrl-pku",
       "title": "StreamRL: Scalable, Heterogeneous, and Elastic RL for LLMs with Disaggregated Stream Generation",
       "shortName": "StreamRL",
@@ -2071,8 +2164,8 @@
         "系统",
         "强化学习"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "强化学习",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
       "venue": "arXiv '25",
       "venueType": "arXiv",
       "year": 2025,
@@ -2091,7 +2184,7 @@
       ]
     },
     {
-      "order": 70,
+      "order": 73,
       "id": "llm/infra/rl/distrs-pku",
       "title": "DistRS: Disaggregated Reward Service for RLVR with Batch-Level Constraint",
       "shortName": "DistRS",
@@ -2102,8 +2195,8 @@
         "系统",
         "强化学习"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "强化学习",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
       "venue": "NSDI '26",
       "venueType": "NSDI",
       "year": 2026,
@@ -2120,7 +2213,7 @@
       ]
     },
     {
-      "order": 71,
+      "order": 74,
       "id": "llm/infra/rl/heddle-pku",
       "title": "Heddle: A Distributed Orchestration System for Agentic RL Rollout",
       "shortName": "Heddle",
@@ -2131,8 +2224,8 @@
         "系统",
         "强化学习"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "强化学习",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
       "venue": "arXiv '26",
       "venueType": "arXiv",
       "year": 2026,
@@ -2149,7 +2242,7 @@
       ]
     },
     {
-      "order": 72,
+      "order": 75,
       "id": "llm/infra/rl/relibra-pku",
       "title": "ReLibra: Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning",
       "shortName": "ReLibra",
@@ -2160,8 +2253,8 @@
         "系统",
         "强化学习"
       ],
-      "primaryGroup": "大模型 · 系统",
-      "subGroup": "强化学习",
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
       "venue": "arXiv '26",
       "venueType": "arXiv",
       "year": 2026,
@@ -2178,7 +2271,257 @@
       ]
     },
     {
-      "order": 73,
+      "order": 76,
+      "id": "llm/infra/rl/tree-msa-minimax",
+      "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+      "shortName": "Tree-MSA",
+      "subtitle": "Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
+      "url": "/docs/paper/llm/infra/rl/tree-msa-minimax",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2612.16864",
+      "sourceLabel": "arXiv:2612.16864",
+      "authors": "Zihang Ma, Yudong Pan, Da Chen, Xunhao Lai, Yunan Huang 等",
+      "institutions": [
+        "MiniMax",
+        "清华大学",
+        "中国科学院大学"
+      ],
+      "rawInstitutions": [
+        "MiniMax",
+        "清华大学",
+        "中国科学院大学"
+      ]
+    },
+    {
+      "order": 77,
+      "id": "llm/algo/rl/sleep-time-training-stepfun",
+      "title": "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement",
+      "shortName": "Sleep-Time Training",
+      "subtitle": "From Deployment Experience to Persistent Agent Improvement",
+      "url": "/docs/paper/llm/algo/rl/sleep-time-training-stepfun",
+      "categoryPath": [
+        "大模型",
+        "算法",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "算法 · 强化学习",
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2611.39784",
+      "sourceLabel": "arXiv:2611.39784",
+      "authors": "Runze Liu, Haoran He, Wang You, Chen Hu, Daxin Jiang, Ling Pan 等",
+      "institutions": [
+        "香港科技大学",
+        "中国科学院自动化研究所",
+        "中国科学技术大学",
+        "阶跃星辰"
+      ],
+      "rawInstitutions": [
+        "香港科技大学",
+        "中国科学院自动化研究所",
+        "中国科学技术大学",
+        "阶跃星辰"
+      ]
+    },
+    {
+      "order": 78,
+      "id": "embodied-ai/model/vln/streamvln",
+      "title": "StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling",
+      "shortName": "StreamVLN",
+      "subtitle": "Streaming Vision-and-Language Navigation via SlowFast Context Modeling",
+      "url": "/docs/paper/embodied-ai/model/vln/streamvln",
+      "categoryPath": [
+        "具身智能",
+        "模型",
+        "视觉-语言-导航模型"
+      ],
+      "primaryGroup": "具身智能",
+      "subGroup": "模型 · 视觉-语言-导航模型",
+      "venue": "ICRA '26",
+      "venueType": "ICRA",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2507.05240",
+      "sourceLabel": "arXiv:2507.05240",
+      "authors": "Meng Wei、Chenyang Wan、Xiqian Yu、Tai Wang、Yuqiang Yang、Xiaohan Mao、Chenming Zhu、Wenzhe Cai、Hanqing Wang、Yilun Chen、Xihui Liu、Jiangmiao Pang",
+      "institutions": [
+        "上海人工智能实验室",
+        "香港大学",
+        "浙江大学",
+        "上海交通大学"
+      ],
+      "rawInstitutions": [
+        "上海人工智能实验室",
+        "香港大学",
+        "浙江大学",
+        "上海交通大学"
+      ]
+    },
+    {
+      "order": 79,
+      "id": "embodied-ai/model/vla/pi1-pi",
+      "title": "π1: Action-native pre-training for long-horizon reasoning and dexterous control",
+      "shortName": "π1",
+      "subtitle": "Action-native pre-training for long-horizon reasoning and dexterous control",
+      "url": "/docs/paper/embodied-ai/model/vla/pi1-pi",
+      "categoryPath": [
+        "具身智能",
+        "模型",
+        "视觉-语言-动作模型"
+      ],
+      "primaryGroup": "具身智能",
+      "subGroup": "模型 · 视觉-语言-动作模型",
+      "venue": "技术报告 '26",
+      "venueType": "技术报告",
+      "year": 2026,
+      "sourceUrl": "https://www.pi.website/download/pi1.pdf",
+      "sourceLabel": "PDF",
+      "authors": "Physical Intelligence",
+      "institutions": [
+        "Physical Intelligence"
+      ],
+      "rawInstitutions": [
+        "Physical Intelligence"
+      ]
+    },
+    {
+      "order": 80,
+      "id": "embodied-ai/model/vla/groot2-nvidia",
+      "title": "GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation",
+      "shortName": "GR00T 2",
+      "subtitle": "Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation",
+      "url": "/docs/paper/embodied-ai/model/vla/groot2-nvidia",
+      "categoryPath": [
+        "具身智能",
+        "模型",
+        "视觉-语言-动作模型"
+      ],
+      "primaryGroup": "具身智能",
+      "subGroup": "模型 · 视觉-语言-动作模型",
+      "venue": "技术报告 '26",
+      "venueType": "技术报告",
+      "year": 2026,
+      "sourceUrl": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
+      "sourceLabel": "白皮书 PDF",
+      "authors": "NVIDIA GEAR Team",
+      "institutions": [
+        "NVIDIA"
+      ],
+      "rawInstitutions": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "order": 81,
+      "id": "embodied-ai/algo/rl/pld-nvidia",
+      "title": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
+      "shortName": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
+      "subtitle": "",
+      "url": "/docs/paper/embodied-ai/algo/rl/pld-nvidia",
+      "categoryPath": [
+        "具身智能",
+        "算法",
+        "强化学习"
+      ],
+      "primaryGroup": "具身智能",
+      "subGroup": "算法 · 强化学习",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2511.00091",
+      "sourceLabel": "arXiv:2511.00091",
+      "authors": "Wenli Xiao、Haotian Lin、Andy Peng、Haoru Xue、Tairan He、Yuqi Xie、Fengyuan Hu、Jimmy Wu、Zhengyi Luo、Linxi \"Jim\" Fan、Guanya Shi、Yuke Zhu",
+      "institutions": [
+        "NVIDIA",
+        "CMU",
+        "UC Berkeley",
+        "UT Austin"
+      ],
+      "rawInstitutions": [
+        "NVIDIA",
+        "Carnegie Mellon University",
+        "UC Berkeley",
+        "UT Austin"
+      ]
+    },
+    {
+      "order": 82,
+      "id": "embodied-ai/infra/rl/ebrl-nju",
+      "title": "EBRL: Asynchronous Embodied RL by Multi-Grained Resource Management",
+      "shortName": "EBRL",
+      "subtitle": "Asynchronous Embodied RL by Multi-Grained Resource Management",
+      "url": "/docs/paper/embodied-ai/infra/rl/ebrl-nju",
+      "categoryPath": [
+        "具身智能",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "具身智能",
+      "subGroup": "系统 · 强化学习",
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2609.27547",
+      "sourceLabel": "arXiv:2609.27547",
+      "authors": "Liang Mi、Weijun Wang、Bowen Gao、Tianze Yu、Zixu Hao、Han Xiao、Xin Ding、Mingzhe Huang、Xin He、Lu Shi、Hao Wu、Haipeng Dai、Guihai Chen、Yunxin Liu、Ting Cao",
+      "institutions": [
+        "南京大学",
+        "清华大学",
+        "南京邮电大学",
+        "中国科学技术大学"
+      ],
+      "rawInstitutions": [
+        "南京大学",
+        "清华大学智能产业研究院",
+        "南京邮电大学",
+        "中国科学技术大学"
+      ]
+    },
+    {
+      "order": 83,
+      "id": "embodied-ai/infra/rl/rl-vla3-pku",
+      "title": "RL-VLA³: A Flexible and Asynchronous Reinforcement Learning Framework for VLA Training",
+      "shortName": "RL-VLA³",
+      "subtitle": "A Flexible and Asynchronous Reinforcement Learning Framework for VLA Training",
+      "url": "/docs/paper/embodied-ai/infra/rl/rl-vla3-pku",
+      "categoryPath": [
+        "具身智能",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "具身智能",
+      "subGroup": "系统 · 强化学习",
+      "venue": "COLM '26",
+      "venueType": "COLM",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2602.05765",
+      "sourceLabel": "arXiv:2602.05765",
+      "authors": "Haoran Sun、Yongjian Guo、Zhong Guan、Shuai Di、Xiaodong Bai、Jing Long、Tianyun Zhao、Mingxi Luo、Xiaotie Deng、Xu Chu、Hongke Zhao、Likang Wu、Xi Xiao、Sheng Wen、Yicheng Gong、Junwu Xiong",
+      "institutions": [
+        "北京大学",
+        "清华大学",
+        "天津大学",
+        "京东科技"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "清华大学",
+        "天津大学",
+        "京东科技"
+      ]
+    },
+    {
+      "order": 84,
       "id": "system/verification/anvil-uiuc",
       "title": "Anvil: Verifying Liveness of Cluster Management Controllers",
       "shortName": "Anvil",
@@ -2210,7 +2553,7 @@
       ]
     },
     {
-      "order": 74,
+      "order": 85,
       "id": "system/verification/ccf-microsoft",
       "title": "Smart Casual Verification of the Confidential Consortium Framework",
       "shortName": "Smart Casual Verification of the Confidential Consortium Framework",
@@ -2238,7 +2581,7 @@
       ]
     },
     {
-      "order": 75,
+      "order": 86,
       "id": "system/verification/ironsync-cmu",
       "title": "Sharding the State Machine: Automated Modular Reasoning for Complex Concurrent Systems",
       "shortName": "Sharding the State Machine",
@@ -2272,7 +2615,7 @@
       ]
     },
     {
-      "order": 76,
+      "order": 87,
       "id": "system/verification/specula",
       "title": "Specula: Scaling formal specifications for autonomous model checking of system code",
       "shortName": "Specula",
@@ -2304,7 +2647,7 @@
       ]
     },
     {
-      "order": 77,
+      "order": 88,
       "id": "system/verification/tlaps-bench",
       "title": "TLAPS-Bench: Formally Proving Correctness of Real-World System Specifications with TLA+ Proof System",
       "shortName": "TLAPS-Bench",
@@ -2352,7 +2695,7 @@
       ]
     },
     {
-      "order": 78,
+      "order": 89,
       "id": "system/verification/welder-uiuc",
       "title": "Welder: Compositional Liveness Verification of Cluster Control Planes",
       "shortName": "Welder",
@@ -2377,138 +2720,6 @@
       "rawInstitutions": [
         "University of Illinois Urbana-Champaign",
         "University of Wisconsin-Madison"
-      ]
-    },
-    {
-      "order": 79,
-      "id": "embodied-ai/model/vln/streamvln",
-      "title": "StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling",
-      "shortName": "StreamVLN",
-      "subtitle": "Streaming Vision-and-Language Navigation via SlowFast Context Modeling",
-      "url": "/docs/paper/embodied-ai/model/vln/streamvln",
-      "categoryPath": [
-        "具身智能",
-        "模型",
-        "视觉-语言-导航模型"
-      ],
-      "primaryGroup": "具身智能",
-      "subGroup": "模型 · 视觉-语言-导航模型",
-      "venue": "ICRA '26",
-      "venueType": "ICRA",
-      "year": 2026,
-      "sourceUrl": "https://arxiv.org/abs/2507.05240",
-      "sourceLabel": "arXiv:2507.05240",
-      "authors": "Meng Wei、Chenyang Wan、Xiqian Yu、Tai Wang、Yuqiang Yang、Xiaohan Mao、Chenming Zhu、Wenzhe Cai、Hanqing Wang、Yilun Chen、Xihui Liu、Jiangmiao Pang",
-      "institutions": [
-        "上海人工智能实验室",
-        "香港大学",
-        "浙江大学",
-        "上海交通大学"
-      ],
-      "rawInstitutions": [
-        "上海人工智能实验室",
-        "香港大学",
-        "浙江大学",
-        "上海交通大学"
-      ]
-    },
-    {
-      "order": 80,
-      "id": "embodied-ai/algo/rl/pld-nvidia",
-      "title": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
-      "shortName": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
-      "subtitle": "",
-      "url": "/docs/paper/embodied-ai/algo/rl/pld-nvidia",
-      "categoryPath": [
-        "具身智能",
-        "算法",
-        "强化学习"
-      ],
-      "primaryGroup": "具身智能",
-      "subGroup": "算法 · 强化学习",
-      "venue": "arXiv '25",
-      "venueType": "arXiv",
-      "year": 2025,
-      "sourceUrl": "https://arxiv.org/abs/2511.00091",
-      "sourceLabel": "arXiv:2511.00091",
-      "authors": "Wenli Xiao、Haotian Lin、Andy Peng、Haoru Xue、Tairan He、Yuqi Xie、Fengyuan Hu、Jimmy Wu、Zhengyi Luo、Linxi \"Jim\" Fan、Guanya Shi、Yuke Zhu",
-      "institutions": [
-        "NVIDIA",
-        "CMU",
-        "UC Berkeley",
-        "UT Austin"
-      ],
-      "rawInstitutions": [
-        "NVIDIA",
-        "Carnegie Mellon University",
-        "UC Berkeley",
-        "UT Austin"
-      ]
-    },
-    {
-      "order": 81,
-      "id": "embodied-ai/infra/rl/ebrl-nju",
-      "title": "EBRL: Asynchronous Embodied RL by Multi-Grained Resource Management",
-      "shortName": "EBRL",
-      "subtitle": "Asynchronous Embodied RL by Multi-Grained Resource Management",
-      "url": "/docs/paper/embodied-ai/infra/rl/ebrl-nju",
-      "categoryPath": [
-        "具身智能",
-        "系统",
-        "强化学习"
-      ],
-      "primaryGroup": "具身智能",
-      "subGroup": "系统 · 强化学习",
-      "venue": "arXiv '26",
-      "venueType": "arXiv",
-      "year": 2026,
-      "sourceUrl": "https://arxiv.org/abs/2609.27547",
-      "sourceLabel": "arXiv:2609.27547",
-      "authors": "Liang Mi、Weijun Wang、Bowen Gao、Tianze Yu、Zixu Hao、Han Xiao、Xin Ding、Mingzhe Huang、Xin He、Lu Shi、Hao Wu、Haipeng Dai、Guihai Chen、Yunxin Liu、Ting Cao",
-      "institutions": [
-        "南京大学",
-        "清华大学",
-        "南京邮电大学",
-        "中国科学技术大学"
-      ],
-      "rawInstitutions": [
-        "南京大学",
-        "清华大学智能产业研究院",
-        "南京邮电大学",
-        "中国科学技术大学"
-      ]
-    },
-    {
-      "order": 82,
-      "id": "embodied-ai/infra/rl/rl-vla3-pku",
-      "title": "RL-VLA³: A Flexible and Asynchronous Reinforcement Learning Framework for VLA Training",
-      "shortName": "RL-VLA³",
-      "subtitle": "A Flexible and Asynchronous Reinforcement Learning Framework for VLA Training",
-      "url": "/docs/paper/embodied-ai/infra/rl/rl-vla3-pku",
-      "categoryPath": [
-        "具身智能",
-        "系统",
-        "强化学习"
-      ],
-      "primaryGroup": "具身智能",
-      "subGroup": "系统 · 强化学习",
-      "venue": "COLM '26",
-      "venueType": "COLM",
-      "year": 2026,
-      "sourceUrl": "https://arxiv.org/abs/2602.05765",
-      "sourceLabel": "arXiv:2602.05765",
-      "authors": "Haoran Sun、Yongjian Guo、Zhong Guan、Shuai Di、Xiaodong Bai、Jing Long、Tianyun Zhao、Mingxi Luo、Xiaotie Deng、Xu Chu、Hongke Zhao、Likang Wu、Xi Xiao、Sheng Wen、Yicheng Gong、Junwu Xiong",
-      "institutions": [
-        "北京大学",
-        "清华大学",
-        "天津大学",
-        "京东科技"
-      ],
-      "rawInstitutions": [
-        "北京大学",
-        "清华大学",
-        "天津大学",
-        "京东科技"
       ]
     }
   ]

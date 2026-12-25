@@ -15,6 +15,8 @@ index in `docs/index.md`; see `AGENTS.md` for the workflow of adding a paper.
 | Category | Paper | Source |
 | --- | --- | --- |
 | 具身智能 / 模型 / 视觉-语言-导航模型 | [StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling](docs/paper/embodied-ai/model/vln/streamvln/streamvln.md) | [arXiv:2507.05240](https://arxiv.org/abs/2507.05240) |
+| 具身智能 / 模型 / 视觉-语言-动作模型 | [π1: Action-native pre-training for long-horizon reasoning and dexterous control](docs/paper/embodied-ai/model/vla/pi1-pi/pi1-pi.md) | [技术报告（PDF）](https://www.pi.website/download/pi1.pdf) |
+| 具身智能 / 模型 / 视觉-语言-动作模型 | [GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation](docs/paper/embodied-ai/model/vla/groot2-nvidia/groot2-nvidia.md) | [白皮书（PDF）](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf) |
 | 具身智能 / 算法 / 强化学习 | [Self-Improving Vision-Language-Action Models with Data Generation via Residual RL](docs/paper/embodied-ai/algo/rl/pld-nvidia/pld-nvidia.md) | [arXiv:2511.00091](https://arxiv.org/abs/2511.00091) |
 | 具身智能 / 系统 / 强化学习 | [EBRL: Asynchronous Embodied RL by Multi-Grained Resource Management](docs/paper/embodied-ai/infra/rl/ebrl-nju/ebrl-nju.md) | [arXiv:2609.27547](https://arxiv.org/abs/2609.27547) |
 | 具身智能 / 系统 / 强化学习 | [RL-VLA³: A Flexible and Asynchronous Reinforcement Learning Framework for VLA Training](docs/paper/embodied-ai/infra/rl/rl-vla3-pku/rl-vla3-pku.md) | [arXiv:2602.05765](https://arxiv.org/abs/2602.05765) |
@@ -41,6 +43,7 @@ index in `docs/index.md`; see `AGENTS.md` for the workflow of adding a paper.
 | 大模型 / 模型 / GLM | [IndexCache: Accelerating Sparse Attention via Cross-Layer Index Reuse](docs/paper/llm/model/glm/indexcache/indexcache.md) | [arXiv:2603.12201](https://arxiv.org/abs/2603.12201) |
 | 大模型 / 模型 / GLM | [GLM-5.2: Built for Long-Horizon Tasks](docs/paper/llm/model/glm/glm-5-2/glm-5-2.md) | [官方博客](https://z.ai/blog/glm-5.2) |
 | 大模型 / 模型 / GLM | [GLM-5.3-Flash: Frontier Intelligence, Flash Cost](docs/paper/llm/model/glm/glm-5-3-flash/glm-5-3-flash.md) | [官方博客](https://z.ai/blog/glm-5.3-flash?lang=en) |
+| 大模型 / 模型 / GLM | [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](docs/paper/llm/model/glm/glm-5-4/glm-5-4.md) | [官方博客](https://z.ai/blog/glm-5.4) |
 | 大模型 / 模型 / Kimi | [Kimi k1.5: Scaling Reinforcement Learning with LLMs](docs/paper/llm/model/kimi/kimi-k1-5/kimi-k1-5.md) | [arXiv:2501.12599](https://arxiv.org/abs/2501.12599) |
 | 大模型 / 模型 / Kimi | [Muon is Scalable for LLM Training](docs/paper/llm/model/kimi/muon-scalable/muon-scalable.md) | [arXiv:2502.16982](https://arxiv.org/abs/2502.16982) |
 | 大模型 / 模型 / Kimi | [Kimi K2: Open Agentic Intelligence](docs/paper/llm/model/kimi/kimi-k2/kimi-k2.md) | [arXiv:2507.20534](https://arxiv.org/abs/2507.20534) |
@@ -63,7 +66,9 @@ index in `docs/index.md`; see `AGENTS.md` for the workflow of adding a paper.
 | 大模型 / 模型 / MiniMax | [MiniMax-M1: Scaling Test-Time Compute Efficiently with Lightning Attention](docs/paper/llm/model/minimax/minimax-m1/minimax-m1.md) | [arXiv:2506.13585](https://arxiv.org/abs/2506.13585) |
 | 大模型 / 模型 / MiniMax | [The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence](docs/paper/llm/model/minimax/minimax-m2/minimax-m2.md) | [arXiv:2605.26494](https://arxiv.org/abs/2605.26494) |
 | 大模型 / 模型 / MiniMax | [MiniMax Sparse Attention](docs/paper/llm/model/minimax/msa/msa.md) | [arXiv:2606.13392](https://arxiv.org/abs/2606.13392) |
+| 大模型 / 模型 / MiniMax | [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](docs/paper/llm/model/minimax/msa2/msa2.md) | [arXiv:2612.07395](https://arxiv.org/abs/2612.07395) |
 | 大模型 / 模型 / MiniMax | [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](docs/paper/llm/model/minimax/minimax-m4/minimax-m4.md) | [技术报告（GitHub）](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf) |
+| 大模型 / 模型 / NVIDIA | [Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval](docs/paper/llm/model/nvidia/nemotron-3-5-embed-rerank/nemotron-3-5-embed-rerank.md) | [arXiv:2612.02850](https://arxiv.org/abs/2612.02850) |
 | 大模型 / 系统 / 推理引擎 | [Efficiently Scaling Transformer Inference](docs/paper/llm/infra/engine/transformer-inference-google/transformer-inference-google.md) | [arXiv:2211.05102](https://arxiv.org/abs/2211.05102) |
 | 大模型 / 系统 / 推理引擎 | [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](docs/paper/llm/infra/engine/flashattention-stanford/flashattention-stanford.md) | [arXiv:2205.14135](https://arxiv.org/abs/2205.14135) |
 | 大模型 / 系统 / 推理引擎 | [Orca: A Distributed Serving System for Transformer-Based Generative Models](docs/paper/llm/infra/engine/orca-snu/orca-snu.md) | [OSDI '22](https://www.usenix.org/conference/osdi22/presentation/yu) |
@@ -97,6 +102,8 @@ index in `docs/index.md`; see `AGENTS.md` for the workflow of adding a paper.
 | 大模型 / 系统 / 强化学习 | [DistRS: Disaggregated Reward Service for RLVR with Batch-Level Constraint](docs/paper/llm/infra/rl/distrs-pku/distrs-pku.md) | [NSDI '26](https://www.usenix.org/conference/nsdi26/presentation/zhu-ruidong) |
 | 大模型 / 系统 / 强化学习 | [Heddle: A Distributed Orchestration System for Agentic RL Rollout](docs/paper/llm/infra/rl/heddle-pku/heddle-pku.md) | [arXiv:2603.28101](https://arxiv.org/abs/2603.28101) |
 | 大模型 / 系统 / 强化学习 | [ReLibra: Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning](docs/paper/llm/infra/rl/relibra-pku/relibra-pku.md) | [arXiv:2605.08639](https://arxiv.org/abs/2605.08639) |
+| 大模型 / 系统 / 强化学习 | [Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](docs/paper/llm/infra/rl/tree-msa-minimax/tree-msa-minimax.md) | [arXiv:2612.16864](https://arxiv.org/abs/2612.16864) |
+| 大模型 / 算法 / 强化学习 | [Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement](docs/paper/llm/algo/rl/sleep-time-training-stepfun/sleep-time-training-stepfun.md) | [arXiv:2611.39784](https://arxiv.org/abs/2611.39784) |
 
 ## Development
 
