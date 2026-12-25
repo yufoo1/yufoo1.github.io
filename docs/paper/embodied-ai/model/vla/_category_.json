@@ -1,0 +1,8 @@
+{
+  "label": "视觉-语言-动作模型",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "视觉-语言-动作（VLA）与世界动作模型（WAM）论文导读"
+  }
+}
