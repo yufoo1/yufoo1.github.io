@@ -1,6 +1,6 @@
 ---
 sidebar_label: "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement"
-sidebar_position: 1
+sidebar_position: 4
 ---
 
 # Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement

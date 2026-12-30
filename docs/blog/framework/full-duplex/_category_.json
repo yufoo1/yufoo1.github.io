@@ -1,0 +1,8 @@
+{
+  "label": "全双工推理",
+  "position": 1,
+  "link": {
+    "type": "generated-index",
+    "description": "实时音视频流、全双工交互会话与多模态低延迟推理框架解析"
+  }
+}
