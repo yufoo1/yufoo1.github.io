@@ -1,0 +1,8 @@
+{
+  "label": "强化学习",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "大规模 LLM/Agent RL 训练框架、异步调度、权重同步与训推一致性工程实践"
+  }
+}

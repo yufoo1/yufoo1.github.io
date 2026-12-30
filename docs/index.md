@@ -126,7 +126,16 @@ hide_table_of_contents: true
       - [Heddle: A Distributed Orchestration System for Agentic RL Rollout](./paper/llm/infra/rl/heddle-pku/heddle-pku.md)
       - [ReLibra: Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning](./paper/llm/infra/rl/relibra-pku/relibra-pku.md)
       - [Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](./paper/llm/infra/rl/tree-msa-minimax/tree-msa-minimax.md)
+      - [HybridFlow: A Flexible and Efficient RLHF Framework](./paper/llm/infra/rl/hybridflow-bytedance/hybridflow-bytedance.md)
+      - [Miles v0.1: Production-Level Post-Training](./paper/llm/infra/rl/miles-radixark/miles-radixark.md)
+      - [AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning](./paper/llm/infra/rl/areal-ant/areal-ant.md)
+      - [Laminar: A Scalable Asynchronous RL Post-Training Framework](./paper/llm/infra/rl/laminar-bytedance/laminar-bytedance.md)
+      - [TensorHub: Scalable and Elastic Weight Transfer for LLM RL Training](./paper/llm/infra/rl/tensorhub-bytedance/tensorhub-bytedance.md)
+      - [Stabilizing MoE Reinforcement Learning by Aligning Training and Inference Routers](./paper/llm/infra/rl/r3-routing-replay/r3-routing-replay.md)
   - **算法**
     - **强化学习**
+      - [DAPO: An Open-Source LLM Reinforcement Learning System at Scale](./paper/llm/algo/rl/dapo-bytedance/dapo-bytedance.md)
+      - [ReTool: Reinforcement Learning for Strategic Tool Use in LLMs](./paper/llm/algo/rl/retool-bytedance/retool-bytedance.md)
+      - [Group-in-Group Policy Optimization for LLM Agent Training](./paper/llm/algo/rl/gigpo-verl-agent/gigpo-verl-agent.md)
       - [Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement](./paper/llm/algo/rl/sleep-time-training-stepfun/sleep-time-training-stepfun.md)
 <!-- paper-index:end -->

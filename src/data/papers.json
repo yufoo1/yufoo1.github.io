@@ -2,7 +2,7 @@
   "groups": [
     {
       "label": "大模型",
-      "count": 78,
+      "count": 87,
       "subGroups": [
         {
           "label": "模型 · DeepSeek",
@@ -50,11 +50,11 @@
         },
         {
           "label": "系统 · 强化学习",
-          "count": 6
+          "count": 12
         },
         {
           "label": "算法 · 强化学习",
-          "count": 1
+          "count": 4
         }
       ]
     },
@@ -2303,6 +2303,269 @@
     },
     {
       "order": 77,
+      "id": "llm/infra/rl/hybridflow-bytedance",
+      "title": "HybridFlow: A Flexible and Efficient RLHF Framework",
+      "shortName": "HybridFlow",
+      "subtitle": "A Flexible and Efficient RLHF Framework",
+      "url": "/docs/paper/llm/infra/rl/hybridflow-bytedance",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
+      "venue": "EuroSys '25",
+      "venueType": "EuroSys",
+      "year": 2025,
+      "sourceUrl": "https://doi.org/10.1145/3689031.3696075",
+      "sourceLabel": "EuroSys '25",
+      "authors": "Guangming Sheng、Chi Zhang、Zilingfeng Ye、Xibin Wu、Wang Zhang、Ru Zhang、Yanghua Peng、Haibin Lin、Chuan Wu",
+      "institutions": [
+        "香港大学",
+        "ByteDance"
+      ],
+      "rawInstitutions": [
+        "香港大学",
+        "ByteDance"
+      ]
+    },
+    {
+      "order": 78,
+      "id": "llm/infra/rl/miles-radixark",
+      "title": "Miles v0.1: Production-Level Post-Training",
+      "shortName": "Miles v0.1",
+      "subtitle": "Production-Level Post-Training",
+      "url": "/docs/paper/llm/infra/rl/miles-radixark",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
+      "venue": "arXiv '26",
+      "venueType": "arXiv",
+      "year": 2026,
+      "sourceUrl": "https://arxiv.org/abs/2609.08368",
+      "sourceLabel": "arXiv:2609.08368",
+      "authors": "RadixArk",
+      "institutions": [
+        "RadixArk"
+      ],
+      "rawInstitutions": [
+        "RadixArk"
+      ]
+    },
+    {
+      "order": 79,
+      "id": "llm/infra/rl/areal-ant",
+      "title": "AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning",
+      "shortName": "AReaL",
+      "subtitle": "A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning",
+      "url": "/docs/paper/llm/infra/rl/areal-ant",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
+      "venue": "NeurIPS '25",
+      "venueType": "NeurIPS",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2505.24298",
+      "sourceLabel": "NeurIPS '25",
+      "authors": "Wei Fu、Jiaxuan Gao、Xujie Shen、Chen Zhu、Zhiyu Mei、Chuyi He、Shusheng Xu、Guo Wei、Jun Mei、Jiashu Wang、Tongkai Yang、Binhang Yuan、Yi Wu",
+      "institutions": [
+        "清华大学",
+        "蚂蚁集团",
+        "香港科技大学"
+      ],
+      "rawInstitutions": [
+        "清华大学",
+        "蚂蚁集团",
+        "香港科技大学"
+      ]
+    },
+    {
+      "order": 80,
+      "id": "llm/infra/rl/laminar-bytedance",
+      "title": "Laminar: A Scalable Asynchronous RL Post-Training Framework",
+      "shortName": "Laminar",
+      "subtitle": "A Scalable Asynchronous RL Post-Training Framework",
+      "url": "/docs/paper/llm/infra/rl/laminar-bytedance",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2510.12633",
+      "sourceLabel": "arXiv:2510.12633",
+      "authors": "Guangming Sheng、Yuxuan Tong、Borui Wan、Wang Zhang、Chaobo Jia、Xibin Wu、Yuqi Wu、Xiang Li、Chi Zhang、Yanghua Peng、Haibin Lin、Xin Liu、Chuan Wu",
+      "institutions": [
+        "香港大学",
+        "ByteDance Seed"
+      ],
+      "rawInstitutions": [
+        "香港大学",
+        "ByteDance Seed"
+      ]
+    },
+    {
+      "order": 81,
+      "id": "llm/infra/rl/tensorhub-bytedance",
+      "title": "TensorHub: Scalable and Elastic Weight Transfer for LLM RL Training",
+      "shortName": "TensorHub",
+      "subtitle": "Scalable and Elastic Weight Transfer for LLM RL Training",
+      "url": "/docs/paper/llm/infra/rl/tensorhub-bytedance",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
+      "venue": "SOSP '26",
+      "venueType": "SOSP",
+      "year": 2026,
+      "sourceUrl": "https://doi.org/10.1145/3830418.3843859",
+      "sourceLabel": "SOSP '26",
+      "authors": "Chenhao Ye、Huaizheng Zhang、Mingcong Han、Baoquan Zhong、Xiang Li、Qixiang Chen、Xinyi Zhang、Weidong Zhang、Kaihua Jiang、Wang Zhang、He Sun、Wencong Xiao、Andrea C. Arpaci-Dusseau、Remzi H. Arpaci-Dusseau",
+      "institutions": [
+        "ByteDance Seed",
+        "威斯康星大学麦迪逊分校"
+      ],
+      "rawInstitutions": [
+        "ByteDance Seed",
+        "威斯康星大学麦迪逊分校"
+      ]
+    },
+    {
+      "order": 82,
+      "id": "llm/infra/rl/r3-routing-replay",
+      "title": "Stabilizing MoE Reinforcement Learning by Aligning Training and Inference Routers",
+      "shortName": "Stabilizing MoE Reinforcement Learning by Aligning Training and Inference Routers",
+      "subtitle": "",
+      "url": "/docs/paper/llm/infra/rl/r3-routing-replay",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · 强化学习",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2510.11370",
+      "sourceLabel": "arXiv:2510.11370",
+      "authors": "Wenhan Ma、Hailin Zhang、Liang Zhao、Yifan Song、Yudong Wang、Zhifang Sui、Fuli Luo",
+      "institutions": [
+        "北京大学",
+        "Xiaomi"
+      ],
+      "rawInstitutions": [
+        "北京大学",
+        "Xiaomi"
+      ]
+    },
+    {
+      "order": 83,
+      "id": "llm/algo/rl/dapo-bytedance",
+      "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+      "shortName": "DAPO",
+      "subtitle": "An Open-Source LLM Reinforcement Learning System at Scale",
+      "url": "/docs/paper/llm/algo/rl/dapo-bytedance",
+      "categoryPath": [
+        "大模型",
+        "算法",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "算法 · 强化学习",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2503.14476",
+      "sourceLabel": "arXiv:2503.14476",
+      "authors": "Qiying Yu、Zheng Zhang、Ruofei Zhu、Yufeng Yuan、Xiaochen Zuo、Yu Yue、Weinan Dai、Tiantian Fan、Gaohong Liu、Juncai Liu、Lingjun Liu、Xin Liu、Haibin Lin、Zhiqi Lin、Bole Ma、Guangming Sheng、Yuxuan Tong、Chi Zhang、Hao Zhou、Mingxuan Wang 等",
+      "institutions": [
+        "ByteDance Seed",
+        "清华大学",
+        "香港大学",
+        "SIA-Lab"
+      ],
+      "rawInstitutions": [
+        "ByteDance Seed",
+        "清华大学智能产业研究院",
+        "香港大学",
+        "SIA-Lab"
+      ]
+    },
+    {
+      "order": 84,
+      "id": "llm/algo/rl/retool-bytedance",
+      "title": "ReTool: Reinforcement Learning for Strategic Tool Use in LLMs",
+      "shortName": "ReTool",
+      "subtitle": "Reinforcement Learning for Strategic Tool Use in LLMs",
+      "url": "/docs/paper/llm/algo/rl/retool-bytedance",
+      "categoryPath": [
+        "大模型",
+        "算法",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "算法 · 强化学习",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2504.11536",
+      "sourceLabel": "arXiv:2504.11536",
+      "authors": "Jiazhan Feng、Shijue Huang、Xingwei Qu、Ge Zhang、Yujia Qin、Baoquan Zhong、Chengquan Jiang、Jinxin Chi、Wanjun Zhong",
+      "institutions": [
+        "ByteDance Seed"
+      ],
+      "rawInstitutions": [
+        "ByteDance Seed"
+      ]
+    },
+    {
+      "order": 85,
+      "id": "llm/algo/rl/gigpo-verl-agent",
+      "title": "Group-in-Group Policy Optimization for LLM Agent Training",
+      "shortName": "Group-in-Group Policy Optimization for LLM Agent Training",
+      "subtitle": "",
+      "url": "/docs/paper/llm/algo/rl/gigpo-verl-agent",
+      "categoryPath": [
+        "大模型",
+        "算法",
+        "强化学习"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "算法 · 强化学习",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2505.10978",
+      "sourceLabel": "arXiv:2505.10978",
+      "authors": "Lang Feng、Zhenghai Xue、Tingcong Liu、Bo An",
+      "institutions": [
+        "新加坡南洋理工大学",
+        "Skywork AI"
+      ],
+      "rawInstitutions": [
+        "新加坡南洋理工大学",
+        "Skywork AI"
+      ]
+    },
+    {
+      "order": 86,
       "id": "llm/algo/rl/sleep-time-training-stepfun",
       "title": "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement",
       "shortName": "Sleep-Time Training",
@@ -2335,7 +2598,7 @@
       ]
     },
     {
-      "order": 78,
+      "order": 87,
       "id": "embodied-ai/model/vln/streamvln",
       "title": "StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling",
       "shortName": "StreamVLN",
@@ -2368,7 +2631,7 @@
       ]
     },
     {
-      "order": 79,
+      "order": 88,
       "id": "embodied-ai/model/vla/pi1-pi",
       "title": "π1: Action-native pre-training for long-horizon reasoning and dexterous control",
       "shortName": "π1",
@@ -2395,7 +2658,7 @@
       ]
     },
     {
-      "order": 80,
+      "order": 89,
       "id": "embodied-ai/model/vla/groot2-nvidia",
       "title": "GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation",
       "shortName": "GR00T 2",
@@ -2422,7 +2685,7 @@
       ]
     },
     {
-      "order": 81,
+      "order": 90,
       "id": "embodied-ai/algo/rl/pld-nvidia",
       "title": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
       "shortName": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
@@ -2455,7 +2718,7 @@
       ]
     },
     {
-      "order": 82,
+      "order": 91,
       "id": "embodied-ai/infra/rl/ebrl-nju",
       "title": "EBRL: Asynchronous Embodied RL by Multi-Grained Resource Management",
       "shortName": "EBRL",
@@ -2488,7 +2751,7 @@
       ]
     },
     {
-      "order": 83,
+      "order": 92,
       "id": "embodied-ai/infra/rl/rl-vla3-pku",
       "title": "RL-VLA³: A Flexible and Asynchronous Reinforcement Learning Framework for VLA Training",
       "shortName": "RL-VLA³",
@@ -2521,7 +2784,7 @@
       ]
     },
     {
-      "order": 84,
+      "order": 93,
       "id": "system/verification/anvil-uiuc",
       "title": "Anvil: Verifying Liveness of Cluster Management Controllers",
       "shortName": "Anvil",
@@ -2553,7 +2816,7 @@
       ]
     },
     {
-      "order": 85,
+      "order": 94,
       "id": "system/verification/ccf-microsoft",
       "title": "Smart Casual Verification of the Confidential Consortium Framework",
       "shortName": "Smart Casual Verification of the Confidential Consortium Framework",
@@ -2581,7 +2844,7 @@
       ]
     },
     {
-      "order": 86,
+      "order": 95,
       "id": "system/verification/ironsync-cmu",
       "title": "Sharding the State Machine: Automated Modular Reasoning for Complex Concurrent Systems",
       "shortName": "Sharding the State Machine",
@@ -2615,7 +2878,7 @@
       ]
     },
     {
-      "order": 87,
+      "order": 96,
       "id": "system/verification/specula",
       "title": "Specula: Scaling formal specifications for autonomous model checking of system code",
       "shortName": "Specula",
@@ -2647,7 +2910,7 @@
       ]
     },
     {
-      "order": 88,
+      "order": 97,
       "id": "system/verification/tlaps-bench",
       "title": "TLAPS-Bench: Formally Proving Correctness of Real-World System Specifications with TLA+ Proof System",
       "shortName": "TLAPS-Bench",
@@ -2695,7 +2958,7 @@
       ]
     },
     {
-      "order": 89,
+      "order": 98,
       "id": "system/verification/welder-uiuc",
       "title": "Welder: Compositional Liveness Verification of Cluster Control Planes",
       "shortName": "Welder",

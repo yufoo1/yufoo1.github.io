@@ -103,6 +103,15 @@ index in `docs/index.md`; see `AGENTS.md` for the workflow of adding a paper.
 | 大模型 / 系统 / 强化学习 | [Heddle: A Distributed Orchestration System for Agentic RL Rollout](docs/paper/llm/infra/rl/heddle-pku/heddle-pku.md) | [arXiv:2603.28101](https://arxiv.org/abs/2603.28101) |
 | 大模型 / 系统 / 强化学习 | [ReLibra: Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning](docs/paper/llm/infra/rl/relibra-pku/relibra-pku.md) | [arXiv:2605.08639](https://arxiv.org/abs/2605.08639) |
 | 大模型 / 系统 / 强化学习 | [Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention](docs/paper/llm/infra/rl/tree-msa-minimax/tree-msa-minimax.md) | [arXiv:2612.16864](https://arxiv.org/abs/2612.16864) |
+| 大模型 / 系统 / 强化学习 | [HybridFlow: A Flexible and Efficient RLHF Framework](docs/paper/llm/infra/rl/hybridflow-bytedance/hybridflow-bytedance.md) | [EuroSys '25](https://doi.org/10.1145/3689031.3696075) |
+| 大模型 / 系统 / 强化学习 | [Miles v0.1: Production-Level Post-Training](docs/paper/llm/infra/rl/miles-radixark/miles-radixark.md) | [arXiv:2609.08368](https://arxiv.org/abs/2609.08368) |
+| 大模型 / 系统 / 强化学习 | [AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning](docs/paper/llm/infra/rl/areal-ant/areal-ant.md) | [NeurIPS '25](https://arxiv.org/abs/2505.24298) |
+| 大模型 / 系统 / 强化学习 | [Laminar: A Scalable Asynchronous RL Post-Training Framework](docs/paper/llm/infra/rl/laminar-bytedance/laminar-bytedance.md) | [arXiv:2510.12633](https://arxiv.org/abs/2510.12633) |
+| 大模型 / 系统 / 强化学习 | [TensorHub: Scalable and Elastic Weight Transfer for LLM RL Training](docs/paper/llm/infra/rl/tensorhub-bytedance/tensorhub-bytedance.md) | [SOSP '26](https://doi.org/10.1145/3830418.3843859) |
+| 大模型 / 系统 / 强化学习 | [Stabilizing MoE Reinforcement Learning by Aligning Training and Inference Routers](docs/paper/llm/infra/rl/r3-routing-replay/r3-routing-replay.md) | [arXiv:2510.11370](https://arxiv.org/abs/2510.11370) |
+| 大模型 / 算法 / 强化学习 | [DAPO: An Open-Source LLM Reinforcement Learning System at Scale](docs/paper/llm/algo/rl/dapo-bytedance/dapo-bytedance.md) | [arXiv:2503.14476](https://arxiv.org/abs/2503.14476) |
+| 大模型 / 算法 / 强化学习 | [ReTool: Reinforcement Learning for Strategic Tool Use in LLMs](docs/paper/llm/algo/rl/retool-bytedance/retool-bytedance.md) | [arXiv:2504.11536](https://arxiv.org/abs/2504.11536) |
+| 大模型 / 算法 / 强化学习 | [Group-in-Group Policy Optimization for LLM Agent Training](docs/paper/llm/algo/rl/gigpo-verl-agent/gigpo-verl-agent.md) | [arXiv:2505.10978](https://arxiv.org/abs/2505.10978) |
 | 大模型 / 算法 / 强化学习 | [Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement](docs/paper/llm/algo/rl/sleep-time-training-stepfun/sleep-time-training-stepfun.md) | [arXiv:2611.39784](https://arxiv.org/abs/2611.39784) |
 
 ## Development
