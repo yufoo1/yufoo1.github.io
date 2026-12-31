@@ -12,6 +12,7 @@
     "serve": "docusaurus serve",
     "update-paper-index": "node .agents/skills/update-paper-index/scripts/update-paper-index.mjs",
     "check-paper-index": "node .agents/skills/update-paper-index/scripts/update-paper-index.mjs --check",
+    "sync-horizon-news": "node horizon/sync-news.mjs",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc"

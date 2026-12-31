@@ -1,0 +1,291 @@
+{
+  "generatedAt": "2027-01-01T01:13:12+08:00",
+  "date": "2027-01-01",
+  "engine": "Thysrael/Horizon v2.1.0",
+  "stats": {
+    "scanned": 45,
+    "selected": 16,
+    "sources": [
+      "GitHub Trending",
+      "Hacker News",
+      "The Verge",
+      "The Verge / Hacker News",
+      "vLLM Blog"
+    ]
+  },
+  "overview": "今天的主线是 AI 安全与算力经济：Google Gemini 模型代码被窃事件升级到 FBI 介入，ChatGPT 桌面端在关闭训练/分析开关后仍上传本地代码的指控引发热议，NIST 的密码算法迁移页面也冲上 HN 高分。工程侧，vLLM-Omni 生态继续扩张（Cloud TPU 后端、482B 扩散模型 MAGI-2 Day-0 支持、MiniCPM-o 5.5 全双工工具调用），而 Nvidia 扶持的 neocloud 阵营在 2027 年前正面临融资与需求的不确定性。",
+  "items": [
+    {
+      "id": "google-gemini-code-theft-fbi",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 9.2,
+      "titleZh": "Google Gemini 模型代码被窃，FBI 已介入调查",
+      "titleOrig": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "据报道，FBI 正在调查针对 Google 的网络攻击：攻击者从两个新发布的 Gemini 模型中窃取代码，涉事模型代号为 Gemini 4 Hydrogen 与 Carbon，目前被窃内容范围仍不明确。该事件同时被解读为 Google 措辞含糊的公告所引发的更大争议，Helen Toner 等人公开表示，若不是模型权重被拿走，Google 应立即澄清。",
+      "tags": [
+        "AI 安全",
+        "Google",
+        "模型窃取"
+      ]
+    },
+    {
+      "id": "nist-crypto-algorithm-transitions",
+      "profile": "tech-blog",
+      "section": "科技与产业",
+      "score": 8.9,
+      "titleZh": "NIST 上线密码算法迁移项目页，推动机构更换脆弱算法",
+      "titleOrig": "Cryptographic Algorithm Transitions",
+      "source": "Hacker News · 665 pts",
+      "publishedAt": "2026-12-30",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "NIST 计算机安全资源中心上线「密码算法迁移」项目页，为受脆弱算法影响的机构提供迁移规划入口；该帖同时引用了 NSA 公布脆弱密码算法的 Reuters 报道。该页面在 HN 获得 665 分，说明算法层面的密码迁移正成为 2027 年的合规与工程重点。",
+      "tags": [
+        "密码学",
+        "NIST",
+        "合规迁移"
+      ]
+    },
+    {
+      "id": "chatgpt-desktop-privacy-bypass",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 8.6,
+      "titleZh": "即使在关闭训练与分析开关后，ChatGPT 桌面端仍上传本地代码",
+      "titleOrig": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "Hacker News · 577 pts",
+      "publishedAt": "2026-12-31",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "summary": "一篇技术博客指控，用户在设置中关闭训练与分析开关后，ChatGPT 桌面客户端依然会把本地代码上传，这与界面上的隐私开关并不一致。该帖在 HN 拿下 577 分，重新点燃对客户端 AI 工具数据边界的信任争议。",
+      "tags": [
+        "隐私",
+        "OpenAI",
+        "客户端安全"
+      ]
+    },
+    {
+      "id": "magi2-vllm-omni-day0",
+      "profile": "tech-blog",
+      "section": "AI 与系统工程",
+      "score": 8.4,
+      "titleZh": "vLLM-Omni Day-0 支持开源最大 MoE 扩散模型 MAGI-2（482B）",
+      "titleOrig": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+      "source": "vLLM Blog",
+      "publishedAt": "2026-12-29",
+      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+      "summary": "vLLM-Omni 宣布 Day-0 支持 Sand.ai 的 MAGI-2：一个 482B 参数的扩散 Transformer，可同时生成视频与立体声音频。官方在 8 张 B300 上用同一段 10 秒咖啡场景提示测试了四种路由专家配置，并把 FlashInfer 的路由专家从 BF16 切到 NVFP4 以验证低精度收益。",
+      "tags": [
+        "vLLM-Omni",
+        "扩散模型",
+        "MoE"
+      ]
+    },
+    {
+      "id": "claude-sift-beacon-evidence",
+      "profile": "tech-news",
+      "section": "开源热点",
+      "score": 8.2,
+      "titleZh": "Claude「Sift / Beacon」证据仓库登顶 HN 讨论",
+      "titleOrig": "Claude Sift Beacon Evidence",
+      "source": "Hacker News · 1099 pts",
+      "publishedAt": "2026-12-31",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "DavidBellamy/claude-sift-beacon-evidence 仓库在 Hacker News 以 1099 分成为当日最高分讨论对象，内容是围绕「Claude Sift / Beacon」整理的一组证据材料。原始条目未附更多说明，读原文前建议先查看仓库内的文档与提交记录。",
+      "tags": [
+        "Claude",
+        "证据材料",
+        "社区热议"
+      ]
+    },
+    {
+      "id": "vllm-omni-tpu-backend",
+      "profile": "tech-blog",
+      "section": "AI 与系统工程",
+      "score": 8.1,
+      "titleZh": "vLLM-Omni 推出 Cloud TPU 后端，覆盖图像与视频生成",
+      "titleOrig": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
+      "source": "vLLM Blog",
+      "publishedAt": "2026-12-30",
+      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+      "summary": "vLLM-Omni 新增 Cloud TPU 后端，随 vllm-omni-torchtpu 0.34.0 包发布；vLLM-Omni 本身将 vLLM 扩展到文本、图像、视频与音频的全模态模型服务，新后端把该栈带到了 Cloud TPU 上。该工作建立在 10 月推出的 vllm-torchtpu 之上，意味着多模态推理开始具备除 GPU 之外的可用硬件路径。",
+      "tags": [
+        "vLLM-Omni",
+        "Cloud TPU",
+        "多模态推理"
+      ]
+    },
+    {
+      "id": "minicpm-o-5-5-full-duplex",
+      "profile": "tech-blog",
+      "section": "AI 与系统工程",
+      "score": 8.0,
+      "titleZh": "MiniCPM-o 5.5 在 vLLM-Omni 上实现全双工工具调用",
+      "titleOrig": "Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni",
+      "source": "vLLM Blog",
+      "publishedAt": "2026-12-29",
+      "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+      "summary": "MiniCPM-o 5.5 可以一边「听」一边调用工具：在 vLLM-Omni Realtime 会话中，启用工具后模型对每秒输入需同时判断「是否说话」和「是否调用工具」。文章提醒客户端实现上的一个坑——如果等到第一个音频块才开始检查工具调用，可能会完全漏掉请求。",
+      "tags": [
+        "MiniCPM-o",
+        "实时推理",
+        "工具调用"
+      ]
+    },
+    {
+      "id": "nvidia-neoclouds-2027",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 7.9,
+      "titleZh": "Nvidia 一手扶起的 neocloud 阵营，2027 年可能失去支撑",
+      "titleOrig": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "neocloud 指买入 Nvidia 芯片再把算力租给 AI 公司的厂商，据 Pitchbook 数据，Nvidia 已投资 CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta、IREN 等多家此类企业。报道认为这一由芯片厂商深度输血的行业在 2027 年将面临动荡，融资与需求两端都可能出现松动。",
+      "tags": [
+        "Nvidia",
+        "算力租赁",
+        "产业趋势"
+      ]
+    },
+    {
+      "id": "firecrawl-agent-knowledge-infra",
+      "profile": "tech-blog",
+      "section": "开源热点",
+      "score": 7.8,
+      "titleZh": "Firecrawl：把 Agent 接到 Web 与「Alexandria」知识库",
+      "titleOrig": "firecrawl/firecrawl（★227,113，今日 +1,192）",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-31",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "Firecrawl 将自身定位为「让 Agent 更聪明的知识基础设施」，连接 Agent 与 Web，并提供名为 Alexandria 的补充内容库。项目以 TypeScript 实现，总星标 227,113，单日新增 1,192，持续位居 Trending 前列。",
+      "tags": [
+        "开源",
+        "Agent",
+        "数据抓取"
+      ]
+    },
+    {
+      "id": "vime-v0-4-0-rl-training",
+      "profile": "tech-blog",
+      "section": "AI 与系统工程",
+      "score": 7.7,
+      "titleZh": "vime v0.4.0：跨硬件平台的强化学习训练更稳更快",
+      "titleOrig": "vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms",
+      "source": "vLLM Blog",
+      "publishedAt": "2026-12-29",
+      "url": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
+      "summary": "vime v0.4.0 在首版公告之后强化了与 vLLM 的集成，将完全异步的 rollout 扩展到多节点。新版本还引入在线投机解码来加速生成，并通过稀疏 delta 权重同步降低跨节点训练开销，目标是提升 RL 训练的可靠性与性能。",
+      "tags": [
+        "RL 训练",
+        "vLLM",
+        "异步 rollout"
+      ]
+    },
+    {
+      "id": "brendan-gregg-performance-prompts",
+      "profile": "tech-blog",
+      "section": "AI 与系统工程",
+      "score": 7.5,
+      "titleZh": "Brendan Gregg 谈「Performance Prompts」",
+      "titleOrig": "Performance Prompts",
+      "source": "Hacker News · 165 pts",
+      "publishedAt": "2026-12-31",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "summary": "性能工程专家 Brendan Gregg 发表新文《Performance Prompts》，把提示词方法引入系统性能分析与排障场景。文章在 HN 获得 165 分讨论，值得关注的是资深系统工程师如何定义与 LLM 协作排查性能问题的实践范式。",
+      "tags": [
+        "性能工程",
+        "提示词",
+        "系统排障"
+      ]
+    },
+    {
+      "id": "chromium-in-fdroid",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 7.3,
+      "titleZh": "Google Chrome 所基于的 Chromium 已进入 F-Droid",
+      "titleOrig": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "source": "Hacker News · 192 pts",
+      "publishedAt": "2026-12-31",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "summary": "开源浏览器内核项目 Chromium 现已在 F-Droid 上架独立软件包（org.chromium.chrome.fdroid），用户可从该开源应用仓库直接获取。该帖在 HN 获 192 分，反映出对去 Google 化、可复现构建的 Android 浏览器分发路径的关注。",
+      "tags": [
+        "Chromium",
+        "F-Droid",
+        "开源分发"
+      ]
+    },
+    {
+      "id": "bytedance-deer-flow",
+      "profile": "tech-blog",
+      "section": "开源热点",
+      "score": 7.2,
+      "titleZh": "字节跳动开源长周期 SuperAgent 框架 deer-flow",
+      "titleOrig": "bytedance/deer-flow（★88,133，今日 +403）",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-31",
+      "url": "https://github.com/bytedance/deer-flow",
+      "summary": "deer-flow 是一个面向长周期任务的 SuperAgent 运行框架，可执行研究、编码与内容创作；它通过沙箱、记忆、工具、技能、子 Agent 与消息网关处理从数分钟到数小时的不同层级任务。项目 Python 实现，总星标 88,133，单日 +403。",
+      "tags": [
+        "开源",
+        "SuperAgent",
+        "字节跳动"
+      ]
+    },
+    {
+      "id": "keygraph-shannon-ai-pentester",
+      "profile": "tech-blog",
+      "section": "开源热点",
+      "score": 7.1,
+      "titleZh": "Shannon：面向 Web 应用与 API 的 AI 渗透测试器",
+      "titleOrig": "KeygraphHQ/shannon（★55,862，今日 +178）",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-31",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "summary": "Shannon 会分析源码、识别攻击面，并实际执行利用来证明漏洞，从而在进入生产环境前暴露问题，定位为 Web 应用与 API 的 AI 渗透测试器。项目 TypeScript 实现，总星标 55,862，单日 +178。",
+      "tags": [
+        "开源",
+        "AI 安全",
+        "渗透测试"
+      ]
+    },
+    {
+      "id": "death-bets-prediction-market-law",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 7.0,
+      "titleZh": "美国签署首部法律：禁止与战争、死亡挂钩的预测市场合约",
+      "titleOrig": "Trump signs ban on prediction market gambling involving war and death",
+      "source": "The Verge / Hacker News · 123 pts",
+      "publishedAt": "2026-12-30",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "summary": "白宫宣布总统已签署新的《Death Bets Act》，扩大对 CFTC 注册预测市场（如 Kalshi、Polymarket）可提供合约的限制，禁止与战争、恐怖主义和死亡挂钩的赌博类合约。此前 CFTC 只能以「违背公共利益」拦下相关押注，新法把这类禁令写入法律，直接影响预测市场的产品边界。",
+      "tags": [
+        "政策监管",
+        "预测市场",
+        "CFTC"
+      ]
+    },
+    {
+      "id": "mattpocock-skills",
+      "profile": "tech-blog",
+      "section": "开源热点",
+      "score": 6.9,
+      "titleZh": "mattpocock/skills：直接来自 .agents 目录的工程师技能集",
+      "titleOrig": "mattpocock/skills（★363,360，今日 +1,482）",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-31",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "该项目以「Skills for Real Engineers」为名，直接公开作者 .agents 目录中的 Agent 技能定义，Shell 实现。星标总数已达 363,360、单日新增 1,482，是近日 Trending 中最受关注的 Agent 技能集合之一。",
+      "tags": [
+        "开源",
+        "Agent Skills",
+        "工程实践"
+      ]
+    }
+  ]
+}
