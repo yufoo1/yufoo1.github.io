@@ -1,78 +1,134 @@
+import {useMemo, useState} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 
+import newsData from '@site/src/data/news.json';
+import papersData from '@site/src/data/papers.json';
 import styles from './index.module.css';
 
-type FeatureIconProps = {
-  kind: 'embodied' | 'evolving' | 'systems';
+type NewsItem = {
+  id: string;
+  profile: string;
+  section: string;
+  score: number;
+  titleZh: string;
+  titleOrig: string;
+  source: string;
+  publishedAt: string;
+  url: string;
+  summary: string;
+  tags: string[];
 };
 
-function FeatureIcon({kind}: FeatureIconProps) {
-  if (kind === 'embodied') {
-    return (
-      <svg viewBox="0 0 24 24" role="img" aria-label="Embodied AI">
-        <path d="M12 8V4H8" />
-        <rect width="16" height="12" x="4" y="8" rx="3" />
-        <path d="M2 14h2M20 14h2M9 13v2M15 13v2M9 19v2M15 19v2" />
-      </svg>
-    );
-  }
-
-  if (kind === 'evolving') {
-    return (
-      <svg viewBox="0 0 24 24" role="img" aria-label="Self-Evolving">
-        <path d="M20 11a8.1 8.1 0 0 0-14.9-4M4 5v4h4" />
-        <path d="M4 13a8.1 8.1 0 0 0 14.9 4M20 19v-4h-4" />
-        <path d="m12 8 .9 2.1L15 11l-2.1.9L12 14l-.9-2.1L9 11l2.1-.9z" />
-      </svg>
-    );
-  }
-
-  return (
-    <svg viewBox="0 0 24 24" role="img" aria-label="AI Systems">
-      <rect width="16" height="16" x="4" y="4" rx="2" />
-      <rect width="6" height="6" x="9" y="9" rx="1" />
-      <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
-    </svg>
-  );
-}
-
-const features = [
-  {title: 'Embodied AI', kind: 'embodied' as const},
-  {title: 'Self-Evolving', kind: 'evolving' as const},
-  {title: 'AI Systems', kind: 'systems' as const},
-];
+const ALL_ITEMS = newsData.items as NewsItem[];
+const PAPER_COUNT = (papersData.papers as unknown[]).length;
+const SECTIONS = ['全部', 'AI 与系统工程', '科技与产业', '开源热点'];
 
 export default function Home() {
+  const [section, setSection] = useState('全部');
+  const [query, setQuery] = useState('');
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return ALL_ITEMS.filter((item) => {
+      if (section !== '全部' && item.section !== section) return false;
+      if (!q) return true;
+      return (
+        item.titleZh.toLowerCase().includes(q) ||
+        item.titleOrig.toLowerCase().includes(q) ||
+        item.summary.toLowerCase().includes(q) ||
+        item.source.toLowerCase().includes(q) ||
+        item.tags.some((t) => t.toLowerCase().includes(q))
+      );
+    });
+  }, [section, query]);
+
   return (
     <Layout
       title="Home"
-      description="Notes on computer science, math, and programming.">
-      <header className={styles.heroBanner}>
-        <div className={styles.heroGlow} aria-hidden="true" />
-        <div className={`container ${styles.heroContent}`}>
-          <p className={styles.eyebrow}>YUFOO1&apos;S KNOWLEDGE BASE</p>
-          <h1 className={styles.heroTitle}>yufoo1&apos;s Docs</h1>
-          <Link className={styles.primaryButton} to="/docs/">
-            Let&apos;s Start
-            <span aria-hidden="true">→</span>
-          </Link>
-        </div>
-      </header>
+      description="yufoo1 的日常主页：每日科技简报与 AI 系统、大模型、具身智能研究笔记。">
+      <main className={styles.page}>
+        <div className={styles.wrap}>
+          {/* Casual Everyday Header */}
+          <header className={styles.header}>
+            <div className={styles.topRow}>
+              <span className={styles.dateLine}>{newsData.date} · 今日科技速览</span>
+              <nav className={styles.quickNav} aria-label="知识库快捷入口">
+                <Link to="/docs/" className={styles.navPillPrimary}>
+                  论文笔记 ({PAPER_COUNT}) →
+                </Link>
+              </nav>
+            </div>
 
-      <main className={styles.features}>
-        <div className="container">
-          <div className={styles.featureGrid}>
-            {features.map(({title, kind}, index) => (
-              <article className={styles.featureCard} key={title}>
-                <span className={styles.featureNumber}>0{index + 1}</span>
-                <div className={styles.featureIcon}>
-                  <FeatureIcon kind={kind} />
+            <div className={styles.titleBlock}>
+              <h1>早安，yufoo1</h1>
+            </div>
+
+            <p className={styles.overview}>{newsData.overview}</p>
+          </header>
+
+          {/* Filter Toolbar */}
+          <div className={styles.toolbar}>
+            <div className={styles.tabs}>
+              {SECTIONS.map((s) => {
+                const count = s === '全部' ? ALL_ITEMS.length : ALL_ITEMS.filter((i) => i.section === s).length;
+                return (
+                  <button
+                    key={s}
+                    type="button"
+                    onClick={() => setSection(s)}
+                    className={section === s ? styles.tabActive : styles.tab}>
+                    {s} <span>{count}</span>
+                  </button>
+                );
+              })}
+            </div>
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="过滤关键词（vLLM / Gemini / 安全）..."
+              className={styles.search}
+              aria-label="筛选今日科技新闻"
+            />
+          </div>
+
+          {/* Horizon Tech News Stream */}
+          <section className={styles.list}>
+            {filtered.map((item) => (
+              <article key={item.id} className={styles.item}>
+                <div className={styles.itemMeta}>
+                  <span className={styles.sectionTag}>{item.section}</span>
+                  <span className={styles.source}>{item.source}</span>
+                  <span className={styles.date}>{item.publishedAt}</span>
+                  <span className={styles.score} title="Horizon Profile 评分">
+                    {item.score.toFixed(1)}
+                  </span>
                 </div>
-                <h2>{title}</h2>
+
+                <h2 className={styles.itemTitle}>
+                  <a href={item.url} target="_blank" rel="noreferrer">
+                    {item.titleZh}
+                    <span className={styles.extArrow} aria-hidden="true">
+                      ↗
+                    </span>
+                  </a>
+                </h2>
+                <div className={styles.origTitle}>{item.titleOrig}</div>
+                <p className={styles.summary}>{item.summary}</p>
+
+                <div className={styles.tags}>
+                  {item.tags.map((tag) => (
+                    <span key={tag} className={styles.tag}>
+                      {tag}
+                    </span>
+                  ))}
+                </div>
               </article>
             ))}
-          </div>
+
+            {filtered.length === 0 && <div className={styles.empty}>没有匹配的新闻条目。</div>}
+          </section>
         </div>
       </main>
     </Layout>

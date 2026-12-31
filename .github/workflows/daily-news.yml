@@ -1,0 +1,82 @@
+name: Daily Tech News (Horizon)
+
+on:
+  schedule:
+    # Runs every day at 00:00 UTC (08:00 UTC+8 Beijing time)
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Setup Horizon runtime
+        run: |
+          git clone --depth 1 https://github.com/Thysrael/Horizon.git /tmp/horizon-runtime
+          cd /tmp/horizon-runtime
+          uv sync
+
+      - name: Fetch and generate daily tech news
+        env:
+          HORIZON_API_KEY: ${{ secrets.HORIZON_API_KEY }}
+          HORIZON_BASE_URL: ${{ secrets.HORIZON_BASE_URL }}
+          HORIZON_MODEL: ${{ secrets.HORIZON_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          uv run --directory /tmp/horizon-runtime python "${{ github.workspace }}/horizon/run-daily.py" \
+            --config "${{ github.workspace }}/horizon/config.json" \
+            --output "${{ github.workspace }}/src/data/news.json" \
+            --hours 72
+
+      - name: Commit updated news.json if changed
+        run: |
+          if ! git diff --quiet src/data/news.json; then
+            git config user.name "yufoo1"
+            git config user.email "yufoo1.cs@gmail.com"
+            git add src/data/news.json
+            git commit -m "chore: update daily tech news ($(TZ=Asia/Shanghai date +%Y-%m-%d))"
+            git push origin HEAD:main
+          fi
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Build site
+        run: |
+          npm ci
+          npm run typecheck
+          npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: build
+
+  deploy:
+    needs: update-and-build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

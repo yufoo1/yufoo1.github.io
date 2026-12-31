@@ -1,0 +1,141 @@
+{
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "api_key_env": "OPENAI_API_KEY",
+    "temperature": 0.3,
+    "max_tokens": 4096,
+    "throttle_sec": 0,
+    "analysis_concurrency": 3,
+    "enrichment_concurrency": 3
+  },
+  "processing": {
+    "profiles_dir": "profiles",
+    "default_profile": "tech-news",
+    "profile_settings": {
+      "tech-news": {
+        "threshold": 7.0,
+        "topic_dedup": true
+      },
+      "tech-blog": {
+        "threshold": 5.5,
+        "topic_dedup": false
+      }
+    }
+  },
+  "display": {
+    "icon_style": "emoji"
+  },
+  "sources": {
+    "hackernews": {
+      "enabled": true,
+      "fetch_top_stories": 25,
+      "min_score": 120,
+      "profile": "tech-news"
+    },
+    "github": [
+      {
+        "type": "trending",
+        "since": "daily",
+        "enabled": true,
+        "category": "github-trending",
+        "profile": "tech-news"
+      }
+    ],
+    "rss": [
+      {
+        "name": "vLLM Blog",
+        "url": "https://vllm.ai/blog/rss.xml",
+        "enabled": true,
+        "category": "llm-inference",
+        "profile": "tech-blog",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/atom/everything/",
+        "enabled": true,
+        "category": "ai-tools",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Hugging Face Blog",
+        "url": "https://huggingface.co/blog/feed.xml",
+        "enabled": true,
+        "category": "ai-research",
+        "profile": "tech-blog"
+      },
+      {
+        "name": "OpenAI News",
+        "url": "https://openai.com/news/rss.xml",
+        "enabled": true,
+        "category": "ai-news",
+        "profile": "tech-news"
+      },
+      {
+        "name": "Ars Technica",
+        "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+        "enabled": true,
+        "category": "tech-news",
+        "profile": "tech-news"
+      },
+      {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/rss/index.xml",
+        "enabled": true,
+        "category": "tech-news",
+        "profile": "tech-news"
+      },
+      {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/feed/",
+        "enabled": true,
+        "category": "tech-news",
+        "profile": "tech-news"
+      }
+    ],
+    "reddit": {
+      "enabled": false,
+      "subreddits": [],
+      "users": []
+    },
+    "telegram": {
+      "enabled": false,
+      "channels": []
+    },
+    "bluesky": {
+      "enabled": false
+    },
+    "mastodon": {
+      "enabled": false
+    },
+    "gdelt": {
+      "enabled": false
+    },
+    "google_news": {
+      "enabled": false
+    }
+  },
+  "collection": {
+    "time_window_hours": 48
+  },
+  "digest": {
+    "max_items": 16,
+    "profile_order": [
+      "tech-news",
+      "tech-blog"
+    ],
+    "category_groups": {
+      "ai": {
+        "limit": 6,
+        "categories": ["ai-news", "ai-tools", "ai-research", "llm-inference"]
+      },
+      "tech": {
+        "limit": 6,
+        "categories": ["tech-news", "github-trending"]
+      }
+    },
+    "default_group": "other",
+    "default_group_limit": 4
+  }
+}
