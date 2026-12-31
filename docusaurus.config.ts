@@ -52,11 +52,22 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: "yufoo1's Docs",
+      title: 'yufoo1',
       items: [
         {
+          to: '/',
+          label: '今日速览',
+          position: 'left',
+          exact: true,
+        },
+        {
           to: '/docs/',
-          label: 'Docs',
+          label: '论文库',
+          position: 'left',
+        },
+        {
+          to: '/docs/category/技术博客',
+          label: '技术博客',
           position: 'left',
         },
         {
@@ -67,15 +78,28 @@ const config: Config = {
       ],
     },
     footer: {
-      style: 'dark',
+      style: 'light',
       links: [
         {
-          title: 'Links',
+          title: '导航',
           items: [
             {
-              label: 'Docs',
+              label: '今日速览',
+              to: '/',
+            },
+            {
+              label: '论文库',
               to: '/docs/',
             },
+            {
+              label: '技术博客',
+              to: '/docs/category/技术博客',
+            },
+          ],
+        },
+        {
+          title: '链接',
+          items: [
             {
               label: 'GitHub',
               href: 'https://github.com/yufoo1',
@@ -83,7 +107,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} yufoo1. Built with Docusaurus.`,
+      copyright: `© ${new Date().getFullYear()} yufoo1`,
     },
     prism: {
       theme: prismThemes.github,

@@ -203,7 +203,7 @@
 }
 
 .itemTitle a:hover {
-  color: #2563eb;
+  color: #3d6347;
 }
 
 .extArrow {
@@ -239,6 +239,28 @@
   border-radius: 6px;
 }
 
+.relatedLink {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #3d6347;
+  background: #edf3ee;
+  border: 1px solid #d4e3d6;
+  padding: 0.15rem 0.58rem;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background 140ms ease, border-color 140ms ease;
+}
+
+.relatedLink:hover {
+  background: #e1ece3;
+  border-color: #3d6347;
+  color: #26402d;
+  text-decoration: none;
+}
+
 .empty {
   padding: 3rem 0;
   text-align: center;
@@ -261,7 +283,7 @@
 }
 
 [data-theme='dark'] .itemTitle a:hover {
-  color: #60a5fa;
+  color: #9bc4a1;
 }
 
 [data-theme='dark'] .navPillPrimary,
@@ -307,6 +329,18 @@
 [data-theme='dark'] .tag {
   background: #222220;
   color: #a1a1aa;
+}
+
+[data-theme='dark'] .relatedLink {
+  background: rgba(75, 107, 80, 0.22);
+  border-color: rgba(142, 192, 151, 0.28);
+  color: #9bc4a1;
+}
+
+[data-theme='dark'] .relatedLink:hover {
+  background: rgba(75, 107, 80, 0.34);
+  border-color: #8ec097;
+  color: #cde5d1;
 }
 
 @media screen and (max-width: 680px) {
