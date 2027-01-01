@@ -118,6 +118,8 @@ hide_table_of_contents: true
       - [TokenLake: A Unified Segment-level Prefix Cache Pool for Fine-grained Elastic Long-Context LLM Serving](./paper/llm/infra/context-parallel/tokenlake-pku/tokenlake-pku.md)
     - **MoE 部署**
       - [MegaScale-Infer: Efficient Mixture-of-Experts Model Serving with Disaggregated Expert Parallelism](./paper/llm/infra/moe/megascale-infer-bytedance/megascale-infer-bytedance.md)
+      - [Step-3 is Large yet Affordable: Model-system Co-design for Cost-effective Decoding](./paper/llm/infra/moe/step3-afd-stepfun/step3-afd-stepfun.md)
+      - [FlashMoE: Fast Distributed MoE in a Single Kernel](./paper/llm/infra/moe/flashmoe/flashmoe.md)
       - [UltraEP: Unleash MoE Training and Inference on Rack-Scale Nodes with Near-Optimal Load Balancing](./paper/llm/infra/moe/ultraep-pku/ultraep-pku.md)
     - **强化学习**
       - [Optimizing RLHF Training for Large Language Models with Stage Fusion](./paper/llm/infra/rl/rlhfuse-pku/rlhfuse-pku.md)

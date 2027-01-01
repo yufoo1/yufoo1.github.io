@@ -103,10 +103,17 @@ const NOTE_MATCHERS: {keywords: string[]; note: RelatedNote}[] = [
     },
   },
   {
+    keywords: ['deepep', 'eplb', 'wide-ep', 'large-scale ep', 'flashmoe', 'step-3', 'afd', '专家并行'],
+    note: {
+      label: '大 EP 工程全景专题',
+      url: '/docs/blog/framework/large-ep/large-scale-ep-guide',
+    },
+  },
+  {
     keywords: ['moe', 'mixture of experts'],
     note: {
-      label: 'R3 MoE 路由重放笔记',
-      url: '/docs/paper/llm/infra/rl/r3-routing-replay',
+      label: '大 EP 工程全景专题',
+      url: '/docs/blog/framework/large-ep/large-scale-ep-guide',
     },
   },
 ];
