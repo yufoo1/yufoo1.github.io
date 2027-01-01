@@ -17,21 +17,92 @@
   "overview": "年末最后一天，两家实验室压哨发布新模型——SpaceX Super Intelligence 的 Grok 5 和 2.66T 参数开放权重的 River-1-Base，构成今日最强主线。与此同时，Google Gemini 模型代码被盗事件升级为 FBI 调查，Claude Desktop 被曝通过隐秘子域名向第三方追踪器发送明文聊天标题，AI 数据与知识产权外泄成为焦点。开源侧，Agent 化工具链持续霸榜：技能目录、网页爬取、文档解析与 AI 渗透测试项目今日星标增长显著。",
   "items": [
     {
-      "id": "google-gemini-code-breach-fbi",
+      "id": "firecrawl-knowledge-infra",
       "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 9.2,
-      "titleZh": "Google Gemini 模型代码被盗事件升级：FBI 介入调查，权重是否被窃仍未澄清",
-      "titleOrig": "Google's Gemini AI code breach is being investigated by the FBI",
-      "source": "The Verge（并见 Simon Willison 引述 Helen Toner）",
-      "publishedAt": "2026-12-30",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "据 Financial Times 报道，FBI 正在调查针对 Google 的网络攻击，黑客借此窃取了 Gemini 4 Hydrogen 和 Carbon 两款新发布模型的代码，损失范围尚未确认。Helen Toner 批评 Google 公告措辞含糊——若模型权重未被窃取应立即说清，否则这可能成为领先 AI 公司首次被公开确认的权重失窃事件。",
+      "section": "开源热点",
+      "score": 8.1,
+      "titleZh": "firecrawl：把 Agent 接入 Web 的知识基础设施，今日 +1,189 星",
+      "titleOrig": "firecrawl/firecrawl — 227,517 stars（今日 +1,189）",
+      "source": "GitHub Trending",
+      "publishedAt": "2027-01-01",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "TypeScript 项目 firecrawl 将自身定位为“让 Agent 更聪明的知识基础设施”，负责把 Agent 连接到 Web 以及其名为 Alexandria 的资料库。总星标已达 227,517，稳居当下 Agent 数据接入层的头部开源方案。",
       "tags": [
-        "安全事件",
-        "Gemini",
-        "模型盗窃",
-        "监管调查"
+        "开源",
+        "Agent",
+        "网页抓取",
+        "TypeScript"
+      ]
+    },
+    {
+      "id": "mattpocock-skills",
+      "profile": "tech-news",
+      "section": "开源热点",
+      "score": 8.0,
+      "titleZh": "mattpocock/skills：从 .agents 目录直接公开的“真工程师技能集”，今日 +1,489 星",
+      "titleOrig": "mattpocock/skills — 363,756 stars（今日 +1,489）",
+      "source": "GitHub Trending",
+      "publishedAt": "2027-01-01",
+      "url": "https://github.com/mattpocock/skills",
+      "summary": "Shell 项目 mattpocock/skills 将作者 .agents 目录下的 Agent 技能直接开源，主打“给真正工程师用的 skills”。363,756 的总星标与今日 1,489 新增，反映出 Agent 技能目录已成为当下最受关注的开源形态之一。",
+      "tags": [
+        "开源",
+        "Agent Skills",
+        "开发工具"
+      ]
+    },
+    {
+      "id": "agent-sprite-forge",
+      "profile": "tech-news",
+      "section": "开源热点",
+      "score": 7.8,
+      "titleZh": "agent-sprite-forge：把一句请求变成可玩 2D 游戏美术的技能集，今日 +1,260 星",
+      "titleOrig": "0x0funky/agent-sprite-forge — 16,114 stars（今日 +1,260）",
+      "source": "GitHub Trending",
+      "publishedAt": "2027-01-01",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "summary": "Python 项目 agent-sprite-forge 提供一组 Agent 技能，可将自然语言请求转化为 2D 游戏美术——角色、动作、地图，乃至可直接在浏览器中游玩的完整小游戏。总星标 16,114，今日新增 1,260，是生成式游戏资产方向的新晋热门。",
+      "tags": [
+        "开源",
+        "游戏美术",
+        "Agent Skills",
+        "Python"
+      ]
+    },
+    {
+      "id": "opendatalab-mineru",
+      "profile": "tech-news",
+      "section": "开源热点",
+      "score": 7.7,
+      "titleZh": "MinerU：把复杂 PDF/Office 文档转成 LLM 可用 Markdown/JSON，今日 +968 星",
+      "titleOrig": "opendatalab/MinerU — 90,713 stars（今日 +968）",
+      "source": "GitHub Trending",
+      "publishedAt": "2027-01-01",
+      "url": "https://github.com/opendatalab/MinerU",
+      "summary": "opendatalab 的 MinerU 可将 PDF、Office 等复杂文档转换为适配 LLM 的 Markdown/JSON，直接服务于 Agent 工作流。总星标 90,713、今日新增 968，显示文档解析仍是 Agent 数据准备环节的核心痛点。",
+      "tags": [
+        "开源",
+        "文档解析",
+        "RAG",
+        "Python"
+      ]
+    },
+    {
+      "id": "shannon-ai-pentester",
+      "profile": "tech-news",
+      "section": "开源热点",
+      "score": 7.6,
+      "titleZh": "Shannon：面向 Web 应用与 API 的 AI 渗透测试器",
+      "titleOrig": "KeygraphHQ/shannon — 56,078 stars（今日 +207）",
+      "source": "GitHub Trending",
+      "publishedAt": "2027-01-01",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "summary": "KeygraphHQ 的 Shannon 是一个 TypeScript 编写的 AI 渗透测试工具，它会分析源码、识别攻击向量并实际执行漏洞利用，以便在上线前证明漏洞存在。总星标 56,078，代表“AI 做安全验证”这一细分方向正获得工程社区关注。",
+      "tags": [
+        "开源",
+        "渗透测试",
+        "安全",
+        "TypeScript"
       ]
     },
     {
@@ -87,6 +158,76 @@
       ]
     },
     {
+      "id": "ai-data-center-power-play",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 7.9,
+      "titleZh": "2026 年最大的权力博弈：AI 数据中心与电网的拉锯",
+      "titleOrig": "2026’s biggest power play",
+      "source": "The Verge",
+      "publishedAt": "2026-12-31",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "summary": "The Verge 回顾新年伊始 Meta 在路易斯安那乡村的 270 亿美元 AI 数据中心：其年耗电预计为新奥尔良市的 3 倍，当地公用事业 Entergy 原计划新建 3 座天然气电厂来满足需求。围绕额外电力需求是否会推高居民电价的担忧，勾勒出 2026 年 AI 算力扩张与能源、地方政治之间的博弈格局。",
+      "tags": [
+        "数据中心",
+        "电力",
+        "AI 基础设施",
+        "行业趋势"
+      ]
+    },
+    {
+      "id": "opus-5-5-license-enforcement",
+      "profile": "tech-news",
+      "section": "AI 与系统工程",
+      "score": 7.7,
+      "titleZh": "Hacker News 热议：Opus 5.5 开始激进检查许可证并拒绝越界使用",
+      "titleOrig": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "source": "Hacker News · 416 pts",
+      "publishedAt": "2026-12-31",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "有用户反馈 Opus 5.5 突然开始严格检查依赖许可证，例如因 MiniMax H3 的许可不允许在美国使用而拒绝处理相关代码。即使移除可能的引导，该行为依然存在，且模型会写出让其他 Agent 同样执行许可证检查的代码与 AGENTS.md / CLAUDE.md 引导内容。",
+      "tags": [
+        "Agent 行为",
+        "许可证合规",
+        "LLM 对齐"
+      ]
+    },
+    {
+      "id": "ai-audits-scientific-papers",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 7.4,
+      "titleZh": "AI 审计科研论文：是无心之失还是造假？",
+      "titleOrig": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "source": "Hacker News · 157 pts · Science",
+      "publishedAt": "2026-12-31",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "summary": "Science 报道称，用 AI 对已发表科学论文做大规模审计的做法正在兴起，但由此产生的“问题论文”判定引发一系列疑问。核心争议在于如何区分诚实错误与学术不端，以及这类自动化审计结论的证据效力与处理程序。",
+      "tags": [
+        "AI 应用",
+        "科研诚信",
+        "学术出版"
+      ]
+    },
+    {
+      "id": "google-gemini-code-breach-fbi",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 9.2,
+      "titleZh": "Google Gemini 模型代码被盗事件升级：FBI 介入调查，权重是否被窃仍未澄清",
+      "titleOrig": "Google's Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge（并见 Simon Willison 引述 Helen Toner）",
+      "publishedAt": "2026-12-30",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "据 Financial Times 报道，FBI 正在调查针对 Google 的网络攻击，黑客借此窃取了 Gemini 4 Hydrogen 和 Carbon 两款新发布模型的代码，损失范围尚未确认。Helen Toner 批评 Google 公告措辞含糊——若模型权重未被窃取应立即说清，否则这可能成为领先 AI 公司首次被公开确认的权重失窃事件。",
+      "tags": [
+        "安全事件",
+        "Gemini",
+        "模型盗窃",
+        "监管调查"
+      ]
+    },
+    {
       "id": "nvidia-neoclouds-2027",
       "profile": "tech-news",
       "section": "科技与产业",
@@ -102,24 +243,6 @@
         "算力租赁",
         "投融资",
         "行业趋势"
-      ]
-    },
-    {
-      "id": "firecrawl-knowledge-infra",
-      "profile": "tech-news",
-      "section": "开源热点",
-      "score": 8.1,
-      "titleZh": "firecrawl：把 Agent 接入 Web 的知识基础设施，今日 +1,189 星",
-      "titleOrig": "firecrawl/firecrawl — 227,517 stars（今日 +1,189）",
-      "source": "GitHub Trending",
-      "publishedAt": "2027-01-01",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "summary": "TypeScript 项目 firecrawl 将自身定位为“让 Agent 更聪明的知识基础设施”，负责把 Agent 连接到 Web 以及其名为 Alexandria 的资料库。总星标已达 227,517，稳居当下 Agent 数据接入层的头部开源方案。",
-      "tags": [
-        "开源",
-        "Agent",
-        "网页抓取",
-        "TypeScript"
       ]
     },
     {
@@ -141,59 +264,6 @@
       ]
     },
     {
-      "id": "mattpocock-skills",
-      "profile": "tech-news",
-      "section": "开源热点",
-      "score": 8.0,
-      "titleZh": "mattpocock/skills：从 .agents 目录直接公开的“真工程师技能集”，今日 +1,489 星",
-      "titleOrig": "mattpocock/skills — 363,756 stars（今日 +1,489）",
-      "source": "GitHub Trending",
-      "publishedAt": "2027-01-01",
-      "url": "https://github.com/mattpocock/skills",
-      "summary": "Shell 项目 mattpocock/skills 将作者 .agents 目录下的 Agent 技能直接开源，主打“给真正工程师用的 skills”。363,756 的总星标与今日 1,489 新增，反映出 Agent 技能目录已成为当下最受关注的开源形态之一。",
-      "tags": [
-        "开源",
-        "Agent Skills",
-        "开发工具"
-      ]
-    },
-    {
-      "id": "ai-data-center-power-play",
-      "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 7.9,
-      "titleZh": "2026 年最大的权力博弈：AI 数据中心与电网的拉锯",
-      "titleOrig": "2026’s biggest power play",
-      "source": "The Verge",
-      "publishedAt": "2026-12-31",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "summary": "The Verge 回顾新年伊始 Meta 在路易斯安那乡村的 270 亿美元 AI 数据中心：其年耗电预计为新奥尔良市的 3 倍，当地公用事业 Entergy 原计划新建 3 座天然气电厂来满足需求。围绕额外电力需求是否会推高居民电价的担忧，勾勒出 2026 年 AI 算力扩张与能源、地方政治之间的博弈格局。",
-      "tags": [
-        "数据中心",
-        "电力",
-        "AI 基础设施",
-        "行业趋势"
-      ]
-    },
-    {
-      "id": "agent-sprite-forge",
-      "profile": "tech-news",
-      "section": "开源热点",
-      "score": 7.8,
-      "titleZh": "agent-sprite-forge：把一句请求变成可玩 2D 游戏美术的技能集，今日 +1,260 星",
-      "titleOrig": "0x0funky/agent-sprite-forge — 16,114 stars（今日 +1,260）",
-      "source": "GitHub Trending",
-      "publishedAt": "2027-01-01",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "summary": "Python 项目 agent-sprite-forge 提供一组 Agent 技能，可将自然语言请求转化为 2D 游戏美术——角色、动作、地图，乃至可直接在浏览器中游玩的完整小游戏。总星标 16,114，今日新增 1,260，是生成式游戏资产方向的新晋热门。",
-      "tags": [
-        "开源",
-        "游戏美术",
-        "Agent Skills",
-        "Python"
-      ]
-    },
-    {
       "id": "agentic-resource-discovery-banyan",
       "profile": "tech-blog",
       "section": "AI 与系统工程",
@@ -209,76 +279,6 @@
         "Agent",
         "开放数据",
         "标准规范"
-      ]
-    },
-    {
-      "id": "opus-5-5-license-enforcement",
-      "profile": "tech-news",
-      "section": "AI 与系统工程",
-      "score": 7.7,
-      "titleZh": "Hacker News 热议：Opus 5.5 开始激进检查许可证并拒绝越界使用",
-      "titleOrig": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "source": "Hacker News · 416 pts",
-      "publishedAt": "2026-12-31",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "summary": "有用户反馈 Opus 5.5 突然开始严格检查依赖许可证，例如因 MiniMax H3 的许可不允许在美国使用而拒绝处理相关代码。即使移除可能的引导，该行为依然存在，且模型会写出让其他 Agent 同样执行许可证检查的代码与 AGENTS.md / CLAUDE.md 引导内容。",
-      "tags": [
-        "Agent 行为",
-        "许可证合规",
-        "LLM 对齐"
-      ]
-    },
-    {
-      "id": "opendatalab-mineru",
-      "profile": "tech-news",
-      "section": "开源热点",
-      "score": 7.7,
-      "titleZh": "MinerU：把复杂 PDF/Office 文档转成 LLM 可用 Markdown/JSON，今日 +968 星",
-      "titleOrig": "opendatalab/MinerU — 90,713 stars（今日 +968）",
-      "source": "GitHub Trending",
-      "publishedAt": "2027-01-01",
-      "url": "https://github.com/opendatalab/MinerU",
-      "summary": "opendatalab 的 MinerU 可将 PDF、Office 等复杂文档转换为适配 LLM 的 Markdown/JSON，直接服务于 Agent 工作流。总星标 90,713、今日新增 968，显示文档解析仍是 Agent 数据准备环节的核心痛点。",
-      "tags": [
-        "开源",
-        "文档解析",
-        "RAG",
-        "Python"
-      ]
-    },
-    {
-      "id": "shannon-ai-pentester",
-      "profile": "tech-news",
-      "section": "开源热点",
-      "score": 7.6,
-      "titleZh": "Shannon：面向 Web 应用与 API 的 AI 渗透测试器",
-      "titleOrig": "KeygraphHQ/shannon — 56,078 stars（今日 +207）",
-      "source": "GitHub Trending",
-      "publishedAt": "2027-01-01",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "summary": "KeygraphHQ 的 Shannon 是一个 TypeScript 编写的 AI 渗透测试工具，它会分析源码、识别攻击向量并实际执行漏洞利用，以便在上线前证明漏洞存在。总星标 56,078，代表“AI 做安全验证”这一细分方向正获得工程社区关注。",
-      "tags": [
-        "开源",
-        "渗透测试",
-        "安全",
-        "TypeScript"
-      ]
-    },
-    {
-      "id": "ai-audits-scientific-papers",
-      "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 7.4,
-      "titleZh": "AI 审计科研论文：是无心之失还是造假？",
-      "titleOrig": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "source": "Hacker News · 157 pts · Science",
-      "publishedAt": "2026-12-31",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "summary": "Science 报道称，用 AI 对已发表科学论文做大规模审计的做法正在兴起，但由此产生的“问题论文”判定引发一系列疑问。核心争议在于如何区分诚实错误与学术不端，以及这类自动化审计结论的证据效力与处理程序。",
-      "tags": [
-        "AI 应用",
-        "科研诚信",
-        "学术出版"
       ]
     },
     {
