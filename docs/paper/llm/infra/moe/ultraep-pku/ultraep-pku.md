@@ -1,6 +1,6 @@
 ---
 sidebar_label: "UltraEP: Unleash MoE Training and Inference on Rack-Scale Nodes with Near-Optimal Load Balancing"
-sidebar_position: 2
+sidebar_position: 4
 ---
 
 # UltraEP: Unleash MoE Training and Inference on Rack-Scale Nodes with Near-Optimal Load Balancing

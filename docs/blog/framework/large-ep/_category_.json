@@ -1,0 +1,8 @@
+{
+  "label": "大规模专家并行",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "面向超大规模 MoE 的大 EP（Large-Scale EP）通信、重叠调度、负载均衡与生产框架实践"
+  }
+}

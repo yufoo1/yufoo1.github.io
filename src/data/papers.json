@@ -2,7 +2,7 @@
   "groups": [
     {
       "label": "大模型",
-      "count": 87,
+      "count": 89,
       "subGroups": [
         {
           "label": "模型 · DeepSeek",
@@ -46,7 +46,7 @@
         },
         {
           "label": "系统 · MoE 部署",
-          "count": 2
+          "count": 4
         },
         {
           "label": "系统 · 强化学习",
@@ -2092,6 +2092,60 @@
     },
     {
       "order": 70,
+      "id": "llm/infra/moe/step3-afd-stepfun",
+      "title": "Step-3 is Large yet Affordable: Model-system Co-design for Cost-effective Decoding",
+      "shortName": "Step-3 is Large yet Affordable",
+      "subtitle": "Model-system Co-design for Cost-effective Decoding",
+      "url": "/docs/paper/llm/infra/moe/step3-afd-stepfun",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "MoE 部署"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · MoE 部署",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2507.19427",
+      "sourceLabel": "arXiv:2507.19427",
+      "authors": "StepFun Inc.",
+      "institutions": [
+        "阶跃星辰"
+      ],
+      "rawInstitutions": [
+        "阶跃星辰"
+      ]
+    },
+    {
+      "order": 71,
+      "id": "llm/infra/moe/flashmoe",
+      "title": "FlashMoE: Fast Distributed MoE in a Single Kernel",
+      "shortName": "FlashMoE",
+      "subtitle": "Fast Distributed MoE in a Single Kernel",
+      "url": "/docs/paper/llm/infra/moe/flashmoe",
+      "categoryPath": [
+        "大模型",
+        "系统",
+        "MoE 部署"
+      ],
+      "primaryGroup": "大模型",
+      "subGroup": "系统 · MoE 部署",
+      "venue": "arXiv '25",
+      "venueType": "arXiv",
+      "year": 2025,
+      "sourceUrl": "https://arxiv.org/abs/2506.04667",
+      "sourceLabel": "arXiv:2506.04667",
+      "authors": "Osayamen Jonathan Aimuyo、Byungsoo Oh、Rachee Singh",
+      "institutions": [
+        "Cornell University"
+      ],
+      "rawInstitutions": [
+        "Cornell University"
+      ]
+    },
+    {
+      "order": 72,
       "id": "llm/infra/moe/ultraep-pku",
       "title": "UltraEP: Unleash MoE Training and Inference on Rack-Scale Nodes with Near-Optimal Load Balancing",
       "shortName": "UltraEP",
@@ -2124,7 +2178,7 @@
       ]
     },
     {
-      "order": 71,
+      "order": 73,
       "id": "llm/infra/rl/rlhfuse-pku",
       "title": "Optimizing RLHF Training for Large Language Models with Stage Fusion",
       "shortName": "Optimizing RLHF Training for Large Language Models with Stage Fusion",
@@ -2153,7 +2207,7 @@
       ]
     },
     {
-      "order": 72,
+      "order": 74,
       "id": "llm/infra/rl/streamrl-pku",
       "title": "StreamRL: Scalable, Heterogeneous, and Elastic RL for LLMs with Disaggregated Stream Generation",
       "shortName": "StreamRL",
@@ -2184,7 +2238,7 @@
       ]
     },
     {
-      "order": 73,
+      "order": 75,
       "id": "llm/infra/rl/distrs-pku",
       "title": "DistRS: Disaggregated Reward Service for RLVR with Batch-Level Constraint",
       "shortName": "DistRS",
@@ -2213,7 +2267,7 @@
       ]
     },
     {
-      "order": 74,
+      "order": 76,
       "id": "llm/infra/rl/heddle-pku",
       "title": "Heddle: A Distributed Orchestration System for Agentic RL Rollout",
       "shortName": "Heddle",
@@ -2242,7 +2296,7 @@
       ]
     },
     {
-      "order": 75,
+      "order": 77,
       "id": "llm/infra/rl/relibra-pku",
       "title": "ReLibra: Routing-Replay-Guided Load Balancing for MoE Training in Reinforcement Learning",
       "shortName": "ReLibra",
@@ -2271,7 +2325,7 @@
       ]
     },
     {
-      "order": 76,
+      "order": 78,
       "id": "llm/infra/rl/tree-msa-minimax",
       "title": "Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention",
       "shortName": "Tree-MSA",
@@ -2302,7 +2356,7 @@
       ]
     },
     {
-      "order": 77,
+      "order": 79,
       "id": "llm/infra/rl/hybridflow-bytedance",
       "title": "HybridFlow: A Flexible and Efficient RLHF Framework",
       "shortName": "HybridFlow",
@@ -2331,7 +2385,7 @@
       ]
     },
     {
-      "order": 78,
+      "order": 80,
       "id": "llm/infra/rl/miles-radixark",
       "title": "Miles v0.1: Production-Level Post-Training",
       "shortName": "Miles v0.1",
@@ -2358,7 +2412,7 @@
       ]
     },
     {
-      "order": 79,
+      "order": 81,
       "id": "llm/infra/rl/areal-ant",
       "title": "AReaL: A Large-Scale Asynchronous Reinforcement Learning System for Language Reasoning",
       "shortName": "AReaL",
@@ -2389,7 +2443,7 @@
       ]
     },
     {
-      "order": 80,
+      "order": 82,
       "id": "llm/infra/rl/laminar-bytedance",
       "title": "Laminar: A Scalable Asynchronous RL Post-Training Framework",
       "shortName": "Laminar",
@@ -2418,7 +2472,7 @@
       ]
     },
     {
-      "order": 81,
+      "order": 83,
       "id": "llm/infra/rl/tensorhub-bytedance",
       "title": "TensorHub: Scalable and Elastic Weight Transfer for LLM RL Training",
       "shortName": "TensorHub",
@@ -2447,7 +2501,7 @@
       ]
     },
     {
-      "order": 82,
+      "order": 84,
       "id": "llm/infra/rl/r3-routing-replay",
       "title": "Stabilizing MoE Reinforcement Learning by Aligning Training and Inference Routers",
       "shortName": "Stabilizing MoE Reinforcement Learning by Aligning Training and Inference Routers",
@@ -2476,7 +2530,7 @@
       ]
     },
     {
-      "order": 83,
+      "order": 85,
       "id": "llm/algo/rl/dapo-bytedance",
       "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
       "shortName": "DAPO",
@@ -2509,7 +2563,7 @@
       ]
     },
     {
-      "order": 84,
+      "order": 86,
       "id": "llm/algo/rl/retool-bytedance",
       "title": "ReTool: Reinforcement Learning for Strategic Tool Use in LLMs",
       "shortName": "ReTool",
@@ -2536,7 +2590,7 @@
       ]
     },
     {
-      "order": 85,
+      "order": 87,
       "id": "llm/algo/rl/gigpo-verl-agent",
       "title": "Group-in-Group Policy Optimization for LLM Agent Training",
       "shortName": "Group-in-Group Policy Optimization for LLM Agent Training",
@@ -2565,7 +2619,7 @@
       ]
     },
     {
-      "order": 86,
+      "order": 88,
       "id": "llm/algo/rl/sleep-time-training-stepfun",
       "title": "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement",
       "shortName": "Sleep-Time Training",
@@ -2598,7 +2652,7 @@
       ]
     },
     {
-      "order": 87,
+      "order": 89,
       "id": "embodied-ai/model/vln/streamvln",
       "title": "StreamVLN: Streaming Vision-and-Language Navigation via SlowFast Context Modeling",
       "shortName": "StreamVLN",
@@ -2631,7 +2685,7 @@
       ]
     },
     {
-      "order": 88,
+      "order": 90,
       "id": "embodied-ai/model/vla/pi1-pi",
       "title": "π1: Action-native pre-training for long-horizon reasoning and dexterous control",
       "shortName": "π1",
@@ -2658,7 +2712,7 @@
       ]
     },
     {
-      "order": 89,
+      "order": 91,
       "id": "embodied-ai/model/vla/groot2-nvidia",
       "title": "GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation",
       "shortName": "GR00T 2",
@@ -2685,7 +2739,7 @@
       ]
     },
     {
-      "order": 90,
+      "order": 92,
       "id": "embodied-ai/algo/rl/pld-nvidia",
       "title": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
       "shortName": "Self-Improving Vision-Language-Action Models with Data Generation via Residual RL",
@@ -2718,7 +2772,7 @@
       ]
     },
     {
-      "order": 91,
+      "order": 93,
       "id": "embodied-ai/infra/rl/ebrl-nju",
       "title": "EBRL: Asynchronous Embodied RL by Multi-Grained Resource Management",
       "shortName": "EBRL",
@@ -2751,7 +2805,7 @@
       ]
     },
     {
-      "order": 92,
+      "order": 94,
       "id": "embodied-ai/infra/rl/rl-vla3-pku",
       "title": "RL-VLA³: A Flexible and Asynchronous Reinforcement Learning Framework for VLA Training",
       "shortName": "RL-VLA³",
@@ -2784,7 +2838,7 @@
       ]
     },
     {
-      "order": 93,
+      "order": 95,
       "id": "system/verification/anvil-uiuc",
       "title": "Anvil: Verifying Liveness of Cluster Management Controllers",
       "shortName": "Anvil",
@@ -2816,7 +2870,7 @@
       ]
     },
     {
-      "order": 94,
+      "order": 96,
       "id": "system/verification/ccf-microsoft",
       "title": "Smart Casual Verification of the Confidential Consortium Framework",
       "shortName": "Smart Casual Verification of the Confidential Consortium Framework",
@@ -2844,7 +2898,7 @@
       ]
     },
     {
-      "order": 95,
+      "order": 97,
       "id": "system/verification/ironsync-cmu",
       "title": "Sharding the State Machine: Automated Modular Reasoning for Complex Concurrent Systems",
       "shortName": "Sharding the State Machine",
@@ -2878,7 +2932,7 @@
       ]
     },
     {
-      "order": 96,
+      "order": 98,
       "id": "system/verification/specula",
       "title": "Specula: Scaling formal specifications for autonomous model checking of system code",
       "shortName": "Specula",
@@ -2910,7 +2964,7 @@
       ]
     },
     {
-      "order": 97,
+      "order": 99,
       "id": "system/verification/tlaps-bench",
       "title": "TLAPS-Bench: Formally Proving Correctness of Real-World System Specifications with TLA+ Proof System",
       "shortName": "TLAPS-Bench",
@@ -2958,7 +3012,7 @@
       ]
     },
     {
-      "order": 98,
+      "order": 100,
       "id": "system/verification/welder-uiuc",
       "title": "Welder: Compositional Liveness Verification of Cluster Control Planes",
       "shortName": "Welder",
