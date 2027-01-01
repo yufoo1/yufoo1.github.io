@@ -25,7 +25,9 @@ type RelatedNote = {
   url: string;
 };
 
-const ALL_ITEMS = newsData.items as NewsItem[];
+const ALL_ITEMS = [...(newsData.items as NewsItem[])].sort(
+  (a, b) => b.publishedAt.localeCompare(a.publishedAt) || b.score - a.score,
+);
 const PAPER_COUNT = (papersData.papers as unknown[]).length;
 const SECTIONS = ['全部', 'AI 与系统工程', '科技与产业', '开源热点'];
 

@@ -15,42 +15,6 @@
   "overview": "年末主线仍是 AI 安全与算力：Google Gemini 模型代码被窃正被 FBI 调查，ChatGPT 桌面端被指在关闭训练与分析开关后仍上传本地代码，NIST 也启动密码算法迁移页面。系统侧，vLLM-Omni 一口气公布 Cloud TPU 后端、482B MoE 扩散模型 MAGI-2 与 MiniCPM-o 5.5 全双工工具调用支持，推理与多模态服务栈继续扩张。产业面则聚焦 AI 数据中心的电力与融资风险：Meta 路易斯安那项目的用电规模、Nvidia 投资的新云厂商前景都成为年度议题。",
   "items": [
     {
-      "id": "gemini-code-breach-fbi",
-      "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 9.1,
-      "titleZh": "Google Gemini 模型代码被窃事件由 FBI 介入调查",
-      "titleOrig": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "据 Financial Times 报道，FBI 正在调查针对 Google 的网络攻击，黑客借此窃取了两款新发布 Gemini 模型（Gemini 4 Hydrogen 与 Carbon）的代码，Google 正与 FBI 合作处理。被盗内容的范围仍不清楚，这让外界的疑虑指向顶尖 AI 公司的模型资产保护能力。",
-      "tags": [
-        "Google",
-        "Gemini",
-        "安全事件",
-        "FBI"
-      ]
-    },
-    {
-      "id": "nist-crypto-algorithm-transitions",
-      "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 8.7,
-      "titleZh": "NIST 上线密码算法迁移页面，NSA 点名存在漏洞的加密算法",
-      "titleOrig": "Cryptographic Algorithm Transitions",
-      "source": "Hacker News · 665 pts",
-      "publishedAt": "2026-12-30",
-      "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "summary": "NIST 计算机安全资源中心推出“密码算法迁移”项目页面，配套的路透报道称 NSA 在数周猜测后确认了一批存在漏洞的密码算法。对依赖既有加密栈的系统来说，这标志着新一轮算法替换与合规迁移窗口开启。",
-      "tags": [
-        "密码学",
-        "NIST",
-        "NSA",
-        "安全合规"
-      ]
-    },
-    {
       "id": "chatgpt-desktop-privacy-bypass",
       "profile": "tech-news",
       "section": "科技与产业",
@@ -66,78 +30,6 @@
         "隐私",
         "代码安全",
         "桌面应用"
-      ]
-    },
-    {
-      "id": "vllm-omni-cloud-tpu-backend",
-      "profile": "tech-blog",
-      "section": "AI 与系统工程",
-      "score": 8.5,
-      "titleZh": "vLLM-Omni 推出 Cloud TPU 后端，覆盖图像与视频生成",
-      "titleOrig": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
-      "source": "vLLM Blog",
-      "publishedAt": "2026-12-30",
-      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
-      "summary": "vLLM-Omni 发布 vllm-omni-torchtpu 0.34.0，把覆盖文本、图像、视频、音频的全模态推理服务栈带到 Cloud TPU 上，并建立在 10 月推出的 vllm-torchtpu 之上。多模态生成推理不再只绑定 GPU 生态，为 TPU 集群上的一体化服务提供了可直接落地的路径。",
-      "tags": [
-        "vLLM",
-        "Cloud TPU",
-        "多模态推理",
-        "推理引擎"
-      ]
-    },
-    {
-      "id": "magi-2-vllm-omni-day0",
-      "profile": "tech-blog",
-      "section": "AI 与系统工程",
-      "score": 8.4,
-      "titleZh": "vLLM-Omni 首日支持 482B MoE 扩散模型 MAGI-2",
-      "titleOrig": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
-      "source": "vLLM Blog",
-      "publishedAt": "2026-12-29",
-      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
-      "summary": "vLLM-Omni 为 Sand.ai 的 MAGI-2 提供 Day-0 支持，这是一个 482B 参数、同时生成视频与立体声音频的扩散 Transformer。官方在 8 张 B300 上对比四种路由专家配置，指出把 FlashInfer 路由专家从 BF16 换成 NVFP4 可降低开销，给出了大规模 MoE 扩散模型的工程参考。",
-      "tags": [
-        "MAGI-2",
-        "MoE 扩散模型",
-        "NVFP4",
-        "视频生成"
-      ]
-    },
-    {
-      "id": "minicpm-o-full-duplex-tool-calling",
-      "profile": "tech-blog",
-      "section": "AI 与系统工程",
-      "score": 8.2,
-      "titleZh": "MiniCPM-o 5.5 在 vLLM-Omni 上实现全双工工具调用",
-      "titleOrig": "Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni",
-      "source": "vLLM Blog",
-      "publishedAt": "2026-12-29",
-      "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
-      "summary": "MiniCPM-o 5.5 可以在聆听的同时发起工具调用：在 vLLM-Omni Realtime 会话中，模型对每一秒输入同时决定「是否说话」和「是否调用工具」。文中提醒客户端若等到首个音频块后再检查工具调用，可能彻底漏掉请求，这是语音 Agent 服务设计的关键细节。",
-      "tags": [
-        "MiniCPM-o",
-        "语音 Agent",
-        "工具调用",
-        "Realtime"
-      ]
-    },
-    {
-      "id": "nvidia-neoclouds-2027",
-      "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 8.1,
-      "titleZh": "Nvidia 一手扶起的新云厂商，2027 年可能失去支撑",
-      "titleOrig": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "summary": "The Verge 指出，采购 Nvidia 芯片再对外出租算力的 neocloud 行业在 Nvidia 资金支持下快速膨胀，Pitchbook 数据显示 CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta、IREN 等均获其投资。随着 2027 年临近，这些公司的融资与算力需求前景被认为将非常动荡。",
-      "tags": [
-        "Nvidia",
-        "Neocloud",
-        "算力租赁",
-        "投融资"
       ]
     },
     {
@@ -192,24 +84,6 @@
         "渗透测试",
         "TypeScript",
         "GitHub Trending"
-      ]
-    },
-    {
-      "id": "vime-v0-4-0",
-      "profile": "tech-blog",
-      "section": "AI 与系统工程",
-      "score": 7.7,
-      "titleZh": "vime v0.4.0：跨硬件平台的高性能可靠 RL 训练",
-      "titleOrig": "vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms",
-      "source": "vLLM Blog",
-      "publishedAt": "2026-12-29",
-      "url": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
-      "summary": "vime v0.4.0 加强与 vLLM 的集成，把全异步 rollout 扩展到多节点，并引入在线投机解码加速生成、稀疏 delta 权重同步降低通信开销。RL 训练框架与推理引擎的耦合正在成为后训练基础设施的关键战场。",
-      "tags": [
-        "RL 训练",
-        "vLLM",
-        "投机解码",
-        "分布式"
       ]
     },
     {
@@ -285,6 +159,78 @@
       ]
     },
     {
+      "id": "gemini-code-breach-fbi",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 9.1,
+      "titleZh": "Google Gemini 模型代码被窃事件由 FBI 介入调查",
+      "titleOrig": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "据 Financial Times 报道，FBI 正在调查针对 Google 的网络攻击，黑客借此窃取了两款新发布 Gemini 模型（Gemini 4 Hydrogen 与 Carbon）的代码，Google 正与 FBI 合作处理。被盗内容的范围仍不清楚，这让外界的疑虑指向顶尖 AI 公司的模型资产保护能力。",
+      "tags": [
+        "Google",
+        "Gemini",
+        "安全事件",
+        "FBI"
+      ]
+    },
+    {
+      "id": "nist-crypto-algorithm-transitions",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 8.7,
+      "titleZh": "NIST 上线密码算法迁移页面，NSA 点名存在漏洞的加密算法",
+      "titleOrig": "Cryptographic Algorithm Transitions",
+      "source": "Hacker News · 665 pts",
+      "publishedAt": "2026-12-30",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "NIST 计算机安全资源中心推出“密码算法迁移”项目页面，配套的路透报道称 NSA 在数周猜测后确认了一批存在漏洞的密码算法。对依赖既有加密栈的系统来说，这标志着新一轮算法替换与合规迁移窗口开启。",
+      "tags": [
+        "密码学",
+        "NIST",
+        "NSA",
+        "安全合规"
+      ]
+    },
+    {
+      "id": "vllm-omni-cloud-tpu-backend",
+      "profile": "tech-blog",
+      "section": "AI 与系统工程",
+      "score": 8.5,
+      "titleZh": "vLLM-Omni 推出 Cloud TPU 后端，覆盖图像与视频生成",
+      "titleOrig": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
+      "source": "vLLM Blog",
+      "publishedAt": "2026-12-30",
+      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
+      "summary": "vLLM-Omni 发布 vllm-omni-torchtpu 0.34.0，把覆盖文本、图像、视频、音频的全模态推理服务栈带到 Cloud TPU 上，并建立在 10 月推出的 vllm-torchtpu 之上。多模态生成推理不再只绑定 GPU 生态，为 TPU 集群上的一体化服务提供了可直接落地的路径。",
+      "tags": [
+        "vLLM",
+        "Cloud TPU",
+        "多模态推理",
+        "推理引擎"
+      ]
+    },
+    {
+      "id": "nvidia-neoclouds-2027",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 8.1,
+      "titleZh": "Nvidia 一手扶起的新云厂商，2027 年可能失去支撑",
+      "titleOrig": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "The Verge",
+      "publishedAt": "2026-12-30",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "summary": "The Verge 指出，采购 Nvidia 芯片再对外出租算力的 neocloud 行业在 Nvidia 资金支持下快速膨胀，Pitchbook 数据显示 CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta、IREN 等均获其投资。随着 2027 年临近，这些公司的融资与算力需求前景被认为将非常动荡。",
+      "tags": [
+        "Nvidia",
+        "Neocloud",
+        "算力租赁",
+        "投融资"
+      ]
+    },
+    {
       "id": "snapchat-teen-time-limit-settlement",
       "profile": "tech-news",
       "section": "科技与产业",
@@ -300,6 +246,60 @@
         "青少年保护",
         "平台治理",
         "和解"
+      ]
+    },
+    {
+      "id": "magi-2-vllm-omni-day0",
+      "profile": "tech-blog",
+      "section": "AI 与系统工程",
+      "score": 8.4,
+      "titleZh": "vLLM-Omni 首日支持 482B MoE 扩散模型 MAGI-2",
+      "titleOrig": "MAGI-2 on vLLM-Omni: Day-0 Support for OpenSource Largest MoE Diffusion Model",
+      "source": "vLLM Blog",
+      "publishedAt": "2026-12-29",
+      "url": "https://vllm.ai/blog/2026-12-29-magi2-day0",
+      "summary": "vLLM-Omni 为 Sand.ai 的 MAGI-2 提供 Day-0 支持，这是一个 482B 参数、同时生成视频与立体声音频的扩散 Transformer。官方在 8 张 B300 上对比四种路由专家配置，指出把 FlashInfer 路由专家从 BF16 换成 NVFP4 可降低开销，给出了大规模 MoE 扩散模型的工程参考。",
+      "tags": [
+        "MAGI-2",
+        "MoE 扩散模型",
+        "NVFP4",
+        "视频生成"
+      ]
+    },
+    {
+      "id": "minicpm-o-full-duplex-tool-calling",
+      "profile": "tech-blog",
+      "section": "AI 与系统工程",
+      "score": 8.2,
+      "titleZh": "MiniCPM-o 5.5 在 vLLM-Omni 上实现全双工工具调用",
+      "titleOrig": "Full-Duplex Tool Calling with MiniCPM-o 5.5 on vLLM-Omni",
+      "source": "vLLM Blog",
+      "publishedAt": "2026-12-29",
+      "url": "https://vllm.ai/blog/2026-12-29-minicpm-o-5-5",
+      "summary": "MiniCPM-o 5.5 可以在聆听的同时发起工具调用：在 vLLM-Omni Realtime 会话中，模型对每一秒输入同时决定「是否说话」和「是否调用工具」。文中提醒客户端若等到首个音频块后再检查工具调用，可能彻底漏掉请求，这是语音 Agent 服务设计的关键细节。",
+      "tags": [
+        "MiniCPM-o",
+        "语音 Agent",
+        "工具调用",
+        "Realtime"
+      ]
+    },
+    {
+      "id": "vime-v0-4-0",
+      "profile": "tech-blog",
+      "section": "AI 与系统工程",
+      "score": 7.7,
+      "titleZh": "vime v0.4.0：跨硬件平台的高性能可靠 RL 训练",
+      "titleOrig": "vime v0.4.0 — High-Performance, Reliable RL Training Across Hardware Platforms",
+      "source": "vLLM Blog",
+      "publishedAt": "2026-12-29",
+      "url": "https://vllm.ai/blog/2026-12-29-vime-v0-4-0",
+      "summary": "vime v0.4.0 加强与 vLLM 的集成，把全异步 rollout 扩展到多节点，并引入在线投机解码加速生成、稀疏 delta 权重同步降低通信开销。RL 训练框架与推理引擎的耦合正在成为后训练基础设施的关键战场。",
+      "tags": [
+        "RL 训练",
+        "vLLM",
+        "投机解码",
+        "分布式"
       ]
     }
   ]

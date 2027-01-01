@@ -40,7 +40,7 @@ SYSTEM_PROMPT = """你是科技与 AI 系统领域的资深编辑，负责把 Ho
 严格要求：
 1. 仅基于提供的原始标题、来源和正文摘录总结，严禁编造事实或数字。
 2. 过滤掉水帖、纯祝福帖、与科技/AI/安全/工程/产业无关的内容，并对同一事件跨源去重。
-3. 精选 12–16 条最具价值的内容，按重要性从高到低排序，并归入三个栏目之一：
+3. 精选 12–16 条最具价值的内容，按发布日期由新到旧作为第一排序键、评分由高到低作为第二排序键，并归入三个栏目之一：
    - "AI 与系统工程"（AI 框架、推理/训练系统、底层工程博客、大模型发布）
    - "科技与产业"（科技大厂动态、芯片算力、安全事件、政策与行业趋势）
    - "开源热点"（GitHub Trending 热门仓库、Show HN 实用工具）
@@ -186,6 +186,11 @@ def build_free_briefing(raw_items: list[dict[str, Any]], now_cst: datetime) -> d
             }
         )
 
+    items_out.sort(
+        key=lambda x: (str(x.get("publishedAt") or ""), float(x.get("score") or 0)),
+        reverse=True,
+    )
+
     return {
         "generatedAt": now_cst.isoformat(timespec="seconds"),
         "date": now_cst.strftime("%Y-%m-%d"),
@@ -253,6 +258,11 @@ def build_ai_briefing(
     items = parsed.get("items") or []
     if not items:
         raise RuntimeError("LLM returned empty items list")
+
+    items.sort(
+        key=lambda x: (str(x.get("publishedAt") or ""), float(x.get("score") or 0)),
+        reverse=True,
+    )
 
     sources = sorted({str(i.get("source") or "").split(" · ")[0] for i in items if i.get("source")})
     return {
