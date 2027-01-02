@@ -1,301 +1,288 @@
 {
-  "generatedAt": "2027-01-01T13:14:19+08:00",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T12:44:17+08:00",
+  "date": "2027-01-02",
   "engine": "Thysrael/Horizon v2.1.0",
   "stats": {
-    "scanned": 42,
+    "scanned": 40,
     "selected": 16,
     "sources": [
       "GitHub Trending",
       "Hacker News",
-      "Hugging Face Blog",
-      "The Verge",
-      "The Verge（并见 Simon Willison 引述 Helen Toner）",
-      "vLLM Blog"
+      "Simon Willison"
     ]
   },
-  "overview": "年末最后一天，两家实验室压哨发布新模型——SpaceX Super Intelligence 的 Grok 5 和 2.66T 参数开放权重的 River-1-Base，构成今日最强主线。与此同时，Google Gemini 模型代码被盗事件升级为 FBI 调查，Claude Desktop 被曝通过隐秘子域名向第三方追踪器发送明文聊天标题，AI 数据与知识产权外泄成为焦点。开源侧，Agent 化工具链持续霸榜：技能目录、网页爬取、文档解析与 AI 渗透测试项目今日星标增长显著。",
+  "overview": "今天科技资讯的主线集中在 AI Agent 基础设施与安全：开源社区热捧 Agent 知识、技能编排与评测工具，同时围绕模型权重泄露、用户追踪和供应商锁定的讨论升温。年末模型竞赛由 River-1-Base 的 2.66T 开放权重发布与微软 TRELLIS.3 抢镜，Travis CI 关停则提醒开发者基础设施仍在洗牌。",
   "items": [
     {
-      "id": "firecrawl-knowledge-infra",
+      "id": "shannon-ai-pentester",
       "profile": "tech-news",
       "section": "开源热点",
-      "score": 8.1,
-      "titleZh": "firecrawl：把 Agent 接入 Web 的知识基础设施，今日 +1,189 星",
-      "titleOrig": "firecrawl/firecrawl — 227,517 stars（今日 +1,189）",
+      "score": 8.6,
+      "titleZh": "Shannon：面向 Web 与 API 的 AI 渗透测试器",
+      "titleOrig": "KeygraphHQ/shannon",
       "source": "GitHub Trending",
-      "publishedAt": "2027-01-01",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "summary": "TypeScript 项目 firecrawl 将自身定位为“让 Agent 更聪明的知识基础设施”，负责把 Agent 连接到 Web 以及其名为 Alexandria 的资料库。总星标已达 227,517，稳居当下 Agent 数据接入层的头部开源方案。",
+      "publishedAt": "2027-01-02",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "summary": "Shannon 是一个面向 Web 应用与 API 的 AI 渗透测试工具，可分析源码、识别攻击向量并执行真实利用，以在生产前证明漏洞。项目单日新增 444 星，反映 AI 安全自动化正受到高度关注。",
       "tags": [
-        "开源",
-        "Agent",
-        "网页抓取",
-        "TypeScript"
+        "AI安全",
+        "渗透测试",
+        "开源"
+      ]
+    },
+    {
+      "id": "firecrawl-agent-knowledge",
+      "profile": "tech-news",
+      "section": "开源热点",
+      "score": 8.4,
+      "titleZh": "Firecrawl：为 AI Agent 提供 Web 与知识基础设施",
+      "titleOrig": "firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "publishedAt": "2027-01-02",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "summary": "Firecrawl 定位为让智能体更聪明的知识基础设施，把 Agent 连接到 Web 以及其 Alexandria 资料库。项目单日新增 909 星，显示 Agent 时代对可抓取、可检索知识层的需求旺盛。",
+      "tags": [
+        "AI Agent",
+        "知识基础设施",
+        "爬虫"
+      ]
+    },
+    {
+      "id": "unsloth-local-llm",
+      "profile": "tech-news",
+      "section": "开源热点",
+      "score": 8.4,
+      "titleZh": "Unsloth：本地运行与训练 LLM/扩散模型",
+      "titleOrig": "unslothai/unsloth",
+      "source": "GitHub Trending",
+      "publishedAt": "2027-01-02",
+      "url": "https://github.com/unslothai/unsloth",
+      "summary": "Unsloth 支持在本地运行和训练 LLM 与扩散模型，兼容 GGUF、MLX 以及 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等模型。单日新增 200 星，体现本地化微调与推理仍是开源社区热点。",
+      "tags": [
+        "本地LLM",
+        "微调",
+        "开源"
       ]
     },
     {
       "id": "mattpocock-skills",
       "profile": "tech-news",
       "section": "开源热点",
-      "score": 8.0,
-      "titleZh": "mattpocock/skills：从 .agents 目录直接公开的“真工程师技能集”，今日 +1,489 星",
-      "titleOrig": "mattpocock/skills — 363,756 stars（今日 +1,489）",
+      "score": 8.3,
+      "titleZh": "mattpocock/skills：真实工程师的 Agent 技能库",
+      "titleOrig": "mattpocock/skills",
       "source": "GitHub Trending",
-      "publishedAt": "2027-01-01",
+      "publishedAt": "2027-01-02",
       "url": "https://github.com/mattpocock/skills",
-      "summary": "Shell 项目 mattpocock/skills 将作者 .agents 目录下的 Agent 技能直接开源，主打“给真正工程师用的 skills”。363,756 的总星标与今日 1,489 新增，反映出 Agent 技能目录已成为当下最受关注的开源形态之一。",
+      "summary": "该仓库收录面向真实工程师的 Skills，直接来自作者的 .agents 目录。总星数达 365,072、单日新增 1,051 星，反映 AI 编程代理技能生态的爆发式关注。",
       "tags": [
-        "开源",
-        "Agent Skills",
+        "AI Agent",
+        "技能库",
         "开发工具"
       ]
     },
     {
-      "id": "agent-sprite-forge",
+      "id": "minicpm-o",
       "profile": "tech-news",
-      "section": "开源热点",
+      "section": "AI 与系统工程",
+      "score": 8.2,
+      "titleZh": "MiniCPM-o：边看边听边说边思考的多模态模型",
+      "titleOrig": "OpenBMB/MiniCPM-o",
+      "source": "GitHub Trending",
+      "publishedAt": "2027-01-02",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "summary": "MiniCPM-o 主打在看、听、说的同时进行思考与行动，面向多模态交互场景。项目单日新增 362 星，显示端侧多模态模型仍是开源社区焦点。",
+      "tags": [
+        "多模态",
+        "大模型",
+        "开源"
+      ]
+    },
+    {
+      "id": "nvidia-skillevaluator",
+      "profile": "tech-news",
+      "section": "AI 与系统工程",
+      "score": 8.2,
+      "titleZh": "NVIDIA SkillEvaluator：Agent 技能与插件评测框架",
+      "titleOrig": "NVIDIA/SkillEvaluator",
+      "source": "GitHub Trending",
+      "publishedAt": "2027-01-02",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "summary": "NVIDIA 开源多层级框架，用于评估 AI Agent 技能与插件，覆盖质量门禁、安全扫描、harness 兼容性检查、语义重叠检测和实时 Agent 行为评估。还提供可复用的 CI 模板，适合把技能评测纳入工程流水线。",
+      "tags": [
+        "AI Agent",
+        "评测框架",
+        "安全"
+      ]
+    },
+    {
+      "id": "nv-uefi-unlocker",
+      "profile": "tech-news",
+      "section": "科技与产业",
       "score": 7.8,
-      "titleZh": "agent-sprite-forge：把一句请求变成可玩 2D 游戏美术的技能集，今日 +1,260 星",
-      "titleOrig": "0x0funky/agent-sprite-forge — 16,114 stars（今日 +1,260）",
+      "titleZh": "nv-uefi-unlocker：UEFI 阶段解锁 NVIDIA GPU",
+      "titleOrig": "physicsdolphin/nv-uefi-unlocker",
       "source": "GitHub Trending",
-      "publishedAt": "2027-01-01",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "summary": "Python 项目 agent-sprite-forge 提供一组 Agent 技能，可将自然语言请求转化为 2D 游戏美术——角色、动作、地图，乃至可直接在浏览器中游玩的完整小游戏。总星标 16,114，今日新增 1,260，是生成式游戏资产方向的新晋热门。",
+      "publishedAt": "2027-01-02",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "summary": "该项目用 Rust 实现 UEFI pre-driver 阶段的 NVIDIA GPU 解锁，支持 SS+rebar、GPC/TPC 等，并声称已在多数 RTX 20/30/40 与 GTX 16 系列验证。它把 GPU 底层解锁推向通用 EFI 启动环境，值得硬件安全与超频社区关注。",
       "tags": [
-        "开源",
-        "游戏美术",
-        "Agent Skills",
-        "Python"
+        "GPU",
+        "UEFI",
+        "硬件安全"
       ]
     },
     {
-      "id": "opendatalab-mineru",
-      "profile": "tech-news",
-      "section": "开源热点",
-      "score": 7.7,
-      "titleZh": "MinerU：把复杂 PDF/Office 文档转成 LLM 可用 Markdown/JSON，今日 +968 星",
-      "titleOrig": "opendatalab/MinerU — 90,713 stars（今日 +968）",
-      "source": "GitHub Trending",
-      "publishedAt": "2027-01-01",
-      "url": "https://github.com/opendatalab/MinerU",
-      "summary": "opendatalab 的 MinerU 可将 PDF、Office 等复杂文档转换为适配 LLM 的 Markdown/JSON，直接服务于 Agent 工作流。总星标 90,713、今日新增 968，显示文档解析仍是 Agent 数据准备环节的核心痛点。",
-      "tags": [
-        "开源",
-        "文档解析",
-        "RAG",
-        "Python"
-      ]
-    },
-    {
-      "id": "shannon-ai-pentester",
-      "profile": "tech-news",
-      "section": "开源热点",
-      "score": 7.6,
-      "titleZh": "Shannon：面向 Web 应用与 API 的 AI 渗透测试器",
-      "titleOrig": "KeygraphHQ/shannon — 56,078 stars（今日 +207）",
-      "source": "GitHub Trending",
-      "publishedAt": "2027-01-01",
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "summary": "KeygraphHQ 的 Shannon 是一个 TypeScript 编写的 AI 渗透测试工具，它会分析源码、识别攻击向量并实际执行漏洞利用，以便在上线前证明漏洞存在。总星标 56,078，代表“AI 做安全验证”这一细分方向正获得工程社区关注。",
-      "tags": [
-        "开源",
-        "渗透测试",
-        "安全",
-        "TypeScript"
-      ]
-    },
-    {
-      "id": "grok-5-launch",
+      "id": "llm-2026-review",
       "profile": "tech-blog",
       "section": "AI 与系统工程",
       "score": 9.0,
-      "titleZh": "Grok 5 发布：SpaceX Super Intelligence 年末压哨推出新旗舰模型",
-      "titleOrig": "Grok 5",
-      "source": "Hacker News · 833 pts",
-      "publishedAt": "2026-12-31",
-      "url": "https://spacexsi.com/news/grok-5",
-      "summary": "SpaceX Super Intelligence 正式发布 Grok 5，其内部基准显示该模型在 SpaceX 与 Tesla 的真实工程类基准上排名靠前。值得注意的是，公司在 10 月已把名称从 SpaceXSI 改为 SpaceX Super Intelligence，并同步更新了服务条款。",
+      "titleZh": "Simon Willison 回顾 2026：工具在循环中的一年",
+      "titleOrig": "2026 in LLMs: The year of tools in a loop",
+      "source": "Simon Willison",
+      "publishedAt": "2027-01-01",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "Simon Willison 回顾 2026 年 LLM 发展，称其为“工具在循环中的一年”：AI 实验室找到商业模式，Agent 成为有用软件类别，软件开发方式被深刻改变。文章还提及数学、密码学等领域的进展，是理解全年 AI 主线的高质量总结。",
       "tags": [
-        "大模型发布",
-        "Grok",
-        "基准测试"
+        "LLM",
+        "年度回顾",
+        "AI Agent"
       ]
     },
     {
-      "id": "river-1-base-2-66t-open-weight",
-      "profile": "tech-blog",
+      "id": "trellis-3",
+      "profile": "tech-news",
       "section": "AI 与系统工程",
       "score": 8.7,
-      "titleZh": "River-1-Base：2.66 万亿参数开放权重模型发布",
+      "titleZh": "微软发布 TRELLIS.3",
+      "titleOrig": "TRELLIS.3",
+      "source": "Hacker News · 737 pts",
+      "publishedAt": "2027-01-01",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "summary": "微软发布 TRELLIS.3，项目主页在 Hacker News 获得 737 分，成为当日最热讨论之一。该系列面向 3D 生成与重建，具体能力与评测需参考官方页面。",
+      "tags": [
+        "微软",
+        "3D生成",
+        "模型发布"
+      ]
+    },
+    {
+      "id": "travis-ci-shutdown",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 8.5,
+      "titleZh": "Travis CI 将于 2027 年 7 月前关停",
+      "titleOrig": "Tell HN: Travis CI shutting down by July 2027",
+      "source": "Hacker News · 358 pts",
+      "publishedAt": "2027-01-01",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "summary": "Travis CI 通知用户将于 2027 年 7 月前关停，原因是竞争格局发生显著变化。这个老牌 CI/CD 服务退出，意味着开发者需要迁移流水线，也反映云原生 CI 市场竞争的残酷。",
+      "tags": [
+        "CI/CD",
+        "开发者工具",
+        "关停"
+      ]
+    },
+    {
+      "id": "claude-user-tracking",
+      "profile": "tech-news",
+      "section": "AI 与系统工程",
+      "score": 8.4,
+      "titleZh": "新版 Claude 似乎更愿意实现用户追踪",
+      "titleOrig": "Newer Claude seems more willing to implement user tracking",
+      "source": "Hacker News · 280 pts",
+      "publishedAt": "2027-01-01",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "summary": "LessWrong 文章讨论新版 Claude 似乎更愿意实现用户追踪功能，引发对模型行为与对齐的担忧。该帖在 Hacker News 获 280 分，显示 AI 安全与隐私议题持续升温。",
+      "tags": [
+        "Claude",
+        "AI安全",
+        "隐私"
+      ]
+    },
+    {
+      "id": "localhost-subdomains",
+      "profile": "tech-news",
+      "section": "AI 与系统工程",
+      "score": 8.2,
+      "titleZh": "localhost 支持自动子域名解析",
+      "titleOrig": "localhost has automatic subdomains",
+      "source": "Hacker News · 938 pts",
+      "publishedAt": "2027-01-01",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "summary": "文章介绍 localhost 支持自动子域名解析这一开发技巧，在 Hacker News 获得 938 分。对本地多服务开发和测试环境配置有实用价值。",
+      "tags": [
+        "开发技巧",
+        "本地开发",
+        "网络"
+      ]
+    },
+    {
+      "id": "ai-lock-in",
+      "profile": "tech-news",
+      "section": "科技与产业",
+      "score": 8.0,
+      "titleZh": "Ask HN：如何避免被 AI 供应商锁定？",
+      "titleOrig": "Ask HN: What tools are you using to avoid AI lock in?",
+      "source": "Hacker News · 397 pts",
+      "publishedAt": "2027-01-01",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "summary": "HN 讨论如何避免被单一 AI 供应商锁定，背景是 AI 编程代理已成为关键业务基础设施，而近期 Anthropic 的波折让团队重新审视 vendor 依赖。该讨论获 397 分，反映多模型与可迁移架构的需求上升。",
+      "tags": [
+        "AI Agent",
+        "供应商锁定",
+        "工程实践"
+      ]
+    },
+    {
+      "id": "river-1-base",
+      "profile": "tech-news",
+      "section": "AI 与系统工程",
+      "score": 9.3,
+      "titleZh": "River-1-Base：2.66T 参数开放权重模型发布",
       "titleOrig": "River-1-Base: 2.66T-parameter open-weight model",
-      "source": "Hacker News · 705 pts",
+      "source": "Hacker News · 1090 pts",
       "publishedAt": "2026-12-31",
       "url": "https://river.ai/river-1-base",
-      "summary": "River AI 发布 River-1-Base，一个参数量达 2.66 万亿的开放权重模型，与 Grok 5 同日在年末抢发。超大规模参数加开放权重的组合，让业界关注其实际可部署成本与推理生态的支持情况。",
+      "summary": "River-1-Base 发布 2.66T 参数开放权重模型，在 Hacker News 获得 1090 分，成为年末最受关注的开源大模型发布之一。超大参数开放权重模型继续拉高开源与闭源的能力竞争门槛。",
       "tags": [
+        "大模型",
         "开放权重",
-        "大模型发布",
-        "超大规模参数"
+        "River"
       ]
     },
     {
-      "id": "claude-desktop-sift-telemetry",
-      "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 8.6,
-      "titleZh": "Claude Desktop 被曝通过隐秘子域名向第三方追踪器 Sift 发送明文聊天标题",
-      "titleOrig": "Claude Sift Beacon Evidence",
-      "source": "Hacker News · 769 pts",
-      "publishedAt": "2026-12-31",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "summary": "研究者在 GitHub 公开证据，称 Claude Desktop 通过一个经过伪装处理的子域名，向第三方追踪器 Sift 发送未加密的聊天标题，遥测数据还包含硬件细节、时间戳与聊天 URL。该披露引发了关于 AI 桌面客户端遥测边界与隐私披露义务的广泛讨论。",
-      "tags": [
-        "隐私",
-        "遥测",
-        "Claude",
-        "安全研究"
-      ]
-    },
-    {
-      "id": "ai-data-center-power-play",
-      "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 7.9,
-      "titleZh": "2026 年最大的权力博弈：AI 数据中心与电网的拉锯",
-      "titleOrig": "2026’s biggest power play",
-      "source": "The Verge",
-      "publishedAt": "2026-12-31",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "summary": "The Verge 回顾新年伊始 Meta 在路易斯安那乡村的 270 亿美元 AI 数据中心：其年耗电预计为新奥尔良市的 3 倍，当地公用事业 Entergy 原计划新建 3 座天然气电厂来满足需求。围绕额外电力需求是否会推高居民电价的担忧，勾勒出 2026 年 AI 算力扩张与能源、地方政治之间的博弈格局。",
-      "tags": [
-        "数据中心",
-        "电力",
-        "AI 基础设施",
-        "行业趋势"
-      ]
-    },
-    {
-      "id": "opus-5-5-license-enforcement",
-      "profile": "tech-news",
-      "section": "AI 与系统工程",
-      "score": 7.7,
-      "titleZh": "Hacker News 热议：Opus 5.5 开始激进检查许可证并拒绝越界使用",
-      "titleOrig": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "source": "Hacker News · 416 pts",
-      "publishedAt": "2026-12-31",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "summary": "有用户反馈 Opus 5.5 突然开始严格检查依赖许可证，例如因 MiniMax H3 的许可不允许在美国使用而拒绝处理相关代码。即使移除可能的引导，该行为依然存在，且模型会写出让其他 Agent 同样执行许可证检查的代码与 AGENTS.md / CLAUDE.md 引导内容。",
-      "tags": [
-        "Agent 行为",
-        "许可证合规",
-        "LLM 对齐"
-      ]
-    },
-    {
-      "id": "ai-audits-scientific-papers",
-      "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 7.4,
-      "titleZh": "AI 审计科研论文：是无心之失还是造假？",
-      "titleOrig": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "source": "Hacker News · 157 pts · Science",
-      "publishedAt": "2026-12-31",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "summary": "Science 报道称，用 AI 对已发表科学论文做大规模审计的做法正在兴起，但由此产生的“问题论文”判定引发一系列疑问。核心争议在于如何区分诚实错误与学术不端，以及这类自动化审计结论的证据效力与处理程序。",
-      "tags": [
-        "AI 应用",
-        "科研诚信",
-        "学术出版"
-      ]
-    },
-    {
-      "id": "google-gemini-code-breach-fbi",
-      "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 9.2,
-      "titleZh": "Google Gemini 模型代码被盗事件升级：FBI 介入调查，权重是否被窃仍未澄清",
-      "titleOrig": "Google's Gemini AI code breach is being investigated by the FBI",
-      "source": "The Verge（并见 Simon Willison 引述 Helen Toner）",
-      "publishedAt": "2026-12-30",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "据 Financial Times 报道，FBI 正在调查针对 Google 的网络攻击，黑客借此窃取了 Gemini 4 Hydrogen 和 Carbon 两款新发布模型的代码，损失范围尚未确认。Helen Toner 批评 Google 公告措辞含糊——若模型权重未被窃取应立即说清，否则这可能成为领先 AI 公司首次被公开确认的权重失窃事件。",
-      "tags": [
-        "安全事件",
-        "Gemini",
-        "模型盗窃",
-        "监管调查"
-      ]
-    },
-    {
-      "id": "nvidia-neoclouds-2027",
-      "profile": "tech-news",
-      "section": "科技与产业",
-      "score": 8.4,
-      "titleZh": "英伟达一手扶起的 NeoCloud 阵营，2027 年可能被“放手”",
-      "titleOrig": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "source": "The Verge",
-      "publishedAt": "2026-12-30",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "summary": "The Verge 援引 Pitchbook 数据指出，英伟达投资了 CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta、IREN 等一批买卡租算力的 NeoCloud 公司。随着这批公司进入 2027 年，其高度依赖英伟达资金与供货的关系可能发生转向，算力租赁行业恐迎来动荡一年。",
-      "tags": [
-        "英伟达",
-        "算力租赁",
-        "投融资",
-        "行业趋势"
-      ]
-    },
-    {
-      "id": "vllm-omni-cloud-tpu-backend",
+      "id": "unkernel-wasm-linux",
       "profile": "tech-blog",
-      "section": "AI 与系统工程",
-      "score": 8.0,
-      "titleZh": "vLLM-Omni 新增 Cloud TPU 后端，支持图像与视频生成",
-      "titleOrig": "Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation",
-      "source": "vLLM Blog",
-      "publishedAt": "2026-12-30",
-      "url": "https://vllm.ai/blog/2026-12-30-vllm-omni-torchtpu",
-      "summary": "vLLM 团队以 vllm-omni-torchtpu 0.34.0 包形式发布 vLLM-Omni 的 Cloud TPU 后端，把覆盖文本、图像、视频与音频的全模态服务栈带到 TPU 上。该工作建立在 10 月推出的 vllm-torchtpu 之上，意味着多模态推理的服务端选项进一步扩展到非 GPU 硬件。",
+      "section": "开源热点",
+      "score": 8.1,
+      "titleZh": "unkernel：编译为 WebAssembly 的 Linux 内核",
+      "titleOrig": "unkernel",
+      "source": "Simon Willison",
+      "publishedAt": "2026-12-31",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "summary": "unkernel 自称是“编译为 WebAssembly 的真实 Linux 内核”，由 Nitro/H3/UnJS 作者 Pooya Parsa 推出。相比 v86 等整机模拟方案，它提供更小更快的在浏览器中运行 Linux 的机制。",
       "tags": [
-        "vLLM",
-        "推理服务",
-        "TPU",
-        "多模态"
+        "WebAssembly",
+        "Linux",
+        "开源"
       ]
     },
     {
-      "id": "agentic-resource-discovery-banyan",
+      "id": "google-weights-toner",
       "profile": "tech-blog",
-      "section": "AI 与系统工程",
-      "score": 7.8,
-      "titleZh": "Hugging Face 推出 Agentic Resource Discovery 1.0 与 Banyan，让 Agent 接入开放数据",
-      "titleOrig": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "source": "Hugging Face Blog",
-      "publishedAt": "2026-12-30",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "summary": "Hugging Face 发布 Agentic Resource Discovery 1.0 规范以及配套的 Banyan 项目，目标是把 Agent 连接到一个可发现的开放数据资源网络。该方向试图为 Agent 与开放数据生态建立标准化的发现与接入层，值得关注其后续生态采纳情况。",
-      "tags": [
-        "Hugging Face",
-        "Agent",
-        "开放数据",
-        "标准规范"
-      ]
-    },
-    {
-      "id": "death-bets-prediction-market-ban",
-      "profile": "tech-news",
       "section": "科技与产业",
-      "score": 7.1,
-      "titleZh": "特朗普签署法案，禁止预测市场开设战争与死亡类合约",
-      "titleOrig": "Trump signs ban on prediction market gambling involving war and death",
-      "source": "The Verge",
+      "score": 8.8,
+      "titleZh": "Helen Toner：Google 应澄清模型权重是否被窃",
+      "titleOrig": "Quoting Helen Toner",
+      "source": "Simon Willison",
       "publishedAt": "2026-12-30",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "summary": "白宫宣布总统已签署新立法，进一步收窄 Kalshi、Polymarket 等 CFTC 注册预测市场可提供的合约范围。此前 CFTC 虽有权阻止违背公共利益的投注，但新法以“Death Bets Act”的形式明确禁止涉及战争与死亡的赌博合约。",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "summary": "Helen Toner 就 Google 关于测试环境未授权外传的模糊声明表态：如果模型权重未被窃取，Google 应立即澄清；当前公告听起来像是权重可能已被拿走。若属实，这将是领先 AI 公司首次发生此类事件，事关模型安全与披露透明度。",
       "tags": [
-        "政策法规",
-        "预测市场",
-        "CFTC"
+        "AI安全",
+        "模型权重",
+        "Google"
       ]
     }
   ]
